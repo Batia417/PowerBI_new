@@ -534,9 +534,12 @@ table OperationsByBrush
 				    #"Filtered Rows4" = Table.SelectRows(#"Filtered Rows2", each true),
 				    #"Filtered Rows3" = Table.SelectRows(#"Filtered Rows4", each true),
 				    #"Added Conditional Column10" = Table.AddColumn(#"Filtered Rows3", "Fold Arm Status", each if [IsFinalFoldArmSuccess] = true then "Success" else if [IsFinalFoldArmSuccess] = false then "Failure" else null),
-				    #"Added Conditional Column9" = Table.AddColumn(#"Added Conditional Column10", "Motion Error Type", each if [MotionErrorType] = 0 then "None" else if [MotionErrorType] = 1 then "Timeout" else if [MotionErrorType] = 2 then "MotionControllerError" else if [MotionErrorType] = 3 then "ProgramError" else if [MotionErrorType] = 4 then "Other" else null)
+				    #"Added Conditional Column9" = Table.AddColumn(#"Added Conditional Column10", "Motion Error Type", each if [MotionErrorType] = 0 then "None" else if [MotionErrorType] = 1 then "Timeout" else if [MotionErrorType] = 2 then "MotionControllerError" else if [MotionErrorType] = 3 then "ProgramError" else if [MotionErrorType] = 4 then "Other" else null),
+				    #"Replaced Value" = Table.ReplaceValue(#"Added Conditional Column9","Non","None",Replacer.ReplaceText,{"Failure Reason"}),
+				    #"Replaced Value1" = Table.ReplaceValue(#"Replaced Value","Knows","Known",Replacer.ReplaceText,{"Cups Location"}),
+				    #"Replaced Value2" = Table.ReplaceValue(#"Replaced Value1","Faile","Fail",Replacer.ReplaceText,{"Brush Task Result"})
 				in
-				    #"Added Conditional Column9"
+				    #"Replaced Value2"
 				```
 
 	annotation PBI_NavigationStepName = Navigation
