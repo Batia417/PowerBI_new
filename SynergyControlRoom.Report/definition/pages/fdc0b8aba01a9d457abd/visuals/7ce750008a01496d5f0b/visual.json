@@ -1,0 +1,596 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "7ce750008a01496d5f0b",
+  "position": {
+    "x": 0,
+    "y": 112.5,
+    "z": 0,
+    "height": 607.69230769230762,
+    "width": 1280.7692307692307,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByAnimalAndSession"
+                    }
+                  },
+                  "Property": "AnimalId"
+                }
+              },
+              "queryRef": "OperationsByAnimalAndSession.AnimalId",
+              "nativeQueryRef": "Cow ID",
+              "displayName": "Cow ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByAnimalAndSession"
+                    }
+                  },
+                  "Property": "TotalAttachments"
+                }
+              },
+              "queryRef": "OperationsByAnimalAndSession.TotalAttachments",
+              "nativeQueryRef": "Total number of robotic attach tasks performed on cow",
+              "displayName": "Total number of robotic attach tasks performed on cow"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByAnimalAndSession"
+                    }
+                  },
+                  "Property": "SuccessAttachmentsPercent"
+                }
+              },
+              "queryRef": "OperationsByAnimalAndSession.SuccessAttachmentsPercent",
+              "nativeQueryRef": "Percent of Successful robotic attach tasks performed on cow",
+              "displayName": "Percent of Successful robotic attach tasks performed on cow"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByAnimalAndSession"
+                    }
+                  },
+                  "Property": "TotalBrushes"
+                }
+              },
+              "queryRef": "OperationsByAnimalAndSession.TotalBrushes",
+              "nativeQueryRef": "Total number of robotic brush tasks performed on cow",
+              "displayName": "Total number of robotic brush tasks performed on cow"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByAnimalAndSession"
+                    }
+                  },
+                  "Property": "SuccessBrushesPercent"
+                }
+              },
+              "queryRef": "OperationsByAnimalAndSession.SuccessBrushesPercent",
+              "nativeQueryRef": "Percent of Successful robotic brush tasks performed on cow",
+              "displayName": "Percent of Successful robotic brush tasks performed on cow"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByAnimalAndSession"
+                    }
+                  },
+                  "Property": "TotalDips"
+                }
+              },
+              "queryRef": "OperationsByAnimalAndSession.TotalDips",
+              "nativeQueryRef": "Total number of robotic dip tasks performed on cow",
+              "displayName": "Total number of robotic dip tasks performed on cow"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByAnimalAndSession"
+                    }
+                  },
+                  "Property": "SuccessDipsPercent"
+                }
+              },
+              "queryRef": "OperationsByAnimalAndSession.SuccessDipsPercent",
+              "nativeQueryRef": "Percent of Successful robotic dip tasks performed on cow",
+              "displayName": "Percent of Successful robotic dip tasks performed on cow"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnFormatting": [
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByAnimalAndSession.AnimalId"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByAnimalAndSession.TotalAttachments"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByAnimalAndSession.SuccessAttachmentsPercent"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByAnimalAndSession.SuccessBrushesPercent"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByAnimalAndSession.TotalDips"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByAnimalAndSession.SuccessDipsPercent"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByAnimalAndSession.TotalBrushes"
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "2677d90af2352fd32cba",
+        "ordinal": 0,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByAnimalAndSession"
+              }
+            },
+            "Property": "AnimalId"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "93f0138f1e7f2b0b601e",
+        "ordinal": 1,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByAnimalAndSession"
+              }
+            },
+            "Property": "SuccessAttachmentsPercent"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "b57ca3a404452747f331",
+        "ordinal": 2,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByAnimalAndSession"
+              }
+            },
+            "Property": "SuccessBrushesPercent"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "d5f359de7dc8e440e6c9",
+        "ordinal": 3,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByAnimalAndSession"
+              }
+            },
+            "Property": "SuccessDipsPercent"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3247fe520e00a9d0104a",
+        "ordinal": 4,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByAnimalAndSession"
+              }
+            },
+            "Property": "SlicerOperationByAnimal"
+          }
+        },
+        "type": "Advanced",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "o",
+              "Entity": "OperationsByAnimalAndSession",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Comparison": {
+                  "ComparisonKind": 0,
+                  "Left": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Source": "o"
+                        }
+                      },
+                      "Property": "SlicerOperationByAnimal"
+                    }
+                  },
+                  "Right": {
+                    "Literal": {
+                      "Value": "1L"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User"
+      },
+      {
+        "name": "8f838ad1d958e2dd76ba",
+        "ordinal": 5,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByAnimalAndSession"
+              }
+            },
+            "Property": "SessionDate"
+          }
+        },
+        "type": "RelativeDate",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "o",
+              "Entity": "OperationsByAnimalAndSession",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Between": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Source": "o"
+                        }
+                      },
+                      "Property": "SessionDate"
+                    }
+                  },
+                  "LowerBound": {
+                    "DateSpan": {
+                      "Expression": {
+                        "DateAdd": {
+                          "Expression": {
+                            "DateAdd": {
+                              "Expression": {
+                                "Now": {}
+                              },
+                              "Amount": 1,
+                              "TimeUnit": 0
+                            }
+                          },
+                          "Amount": -7,
+                          "TimeUnit": 0
+                        }
+                      },
+                      "TimeUnit": 0
+                    }
+                  },
+                  "UpperBound": {
+                    "DateSpan": {
+                      "Expression": {
+                        "Now": {}
+                      },
+                      "TimeUnit": 0
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User",
+        "objects": {
+          "general": [
+            {
+              "properties": {}
+            }
+          ]
+        }
+      },
+      {
+        "name": "91da0059741927ed938d",
+        "ordinal": 6,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByAnimalAndSession"
+              }
+            },
+            "Property": "SessionNumber"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "7f1927149b5a23bce9eb",
+        "ordinal": 7,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByAnimalAndSession"
+              }
+            },
+            "Property": "SuccessedAttachments"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "e72fe1451424baa4e379",
+        "ordinal": 8,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByAnimalAndSession"
+              }
+            },
+            "Property": "SuccessedBrushes"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "d93af634e80c1e135373",
+        "ordinal": 9,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByAnimalAndSession"
+              }
+            },
+            "Property": "SuccessedDips"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "b638dba4bd10ccc94a46",
+        "ordinal": 10,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByAnimalAndSession"
+              }
+            },
+            "Property": "TotalAttachments"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "fb4892585ea0886cc861",
+        "ordinal": 11,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByAnimalAndSession"
+              }
+            },
+            "Property": "TotalBrushes"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3bda5456b1b963ab2ae8",
+        "ordinal": 12,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByAnimalAndSession"
+              }
+            },
+            "Property": "TotalDips"
+          }
+        },
+        "type": "Advanced"
+      }
+    ],
+    "filterSortOrder": "Custom"
+  }
+}

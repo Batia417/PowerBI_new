@@ -1,0 +1,1275 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "6052aa23db9a6e81185e",
+  "position": {
+    "x": 0,
+    "y": 89.010773751224292,
+    "z": 0,
+    "height": 614.29970617042125,
+    "width": 1280,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByMilkStallAndSession"
+                    }
+                  },
+                  "Property": "LocationId"
+                }
+              },
+              "queryRef": "OperationsByMilkStallAndSession.LocationId",
+              "nativeQueryRef": "Stall Number",
+              "displayName": "Stall Number"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByMilkStallAndSession"
+                    }
+                  },
+                  "Property": "MeasureTotalBrushOperationWithFilter"
+                }
+              },
+              "queryRef": "OperationsByMilkStallAndSession.MeasureTotalReturnOperationWithFilterBrush",
+              "nativeQueryRef": "Number of Brushes",
+              "displayName": "Number of Brushes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByMilkStallAndSession"
+                    }
+                  },
+                  "Property": "MeasureTotalAttachOperationWithFilter"
+                }
+              },
+              "queryRef": "OperationsByMilkStallAndSession.MeasureTotalReturnOperationWithFilterAttach",
+              "nativeQueryRef": "Number of Attachments",
+              "displayName": "Number of Attachments"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByMilkStallAndSession"
+                    }
+                  },
+                  "Property": "MeasureTotalDipOperationWithFilter"
+                }
+              },
+              "queryRef": "OperationsByMilkStallAndSession.MeasureTotalReturnOperationWithFilterDip",
+              "nativeQueryRef": "Number of Dips",
+              "displayName": "Number of Dips"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByMilkStallAndSession"
+                    }
+                  },
+                  "Property": "MeasureSuccessPercenteOfBrushWithFilter"
+                }
+              },
+              "queryRef": "OperationsByMilkStallAndSession.MeasureSuccessPercenteofBrushWithFilter",
+              "nativeQueryRef": "Success percent of Brushes",
+              "displayName": "Success percent of Brushes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByMilkStallAndSession"
+                    }
+                  },
+                  "Property": "MeasureSuccessPercenteOfAttachWithFilter"
+                }
+              },
+              "queryRef": "OperationsByMilkStallAndSession.MeasureSuccessPercenteofAttachWithFilter",
+              "nativeQueryRef": "Success percent of Attachments",
+              "displayName": "Success percent of Attachments"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByMilkStallAndSession"
+                    }
+                  },
+                  "Property": "MeasureSuccessPercenteOfDipWithFilter"
+                }
+              },
+              "queryRef": "OperationsByMilkStallAndSession.MeasureSuccessPercenteofDiphWithFilter",
+              "nativeQueryRef": "Success percent of Dips",
+              "displayName": "Success percent of Dips"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByMilkStallAndSession"
+                    }
+                  },
+                  "Property": "MeasureBrushAverageWithFilter"
+                }
+              },
+              "queryRef": "OperationsByMilkStallAndSession.MeasureAverageWithFilterStalls",
+              "nativeQueryRef": "Average Time of Brush",
+              "displayName": "Average Time of Brush"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByMilkStallAndSession"
+                    }
+                  },
+                  "Property": "MeasureAttachAverageWithFilter"
+                }
+              },
+              "queryRef": "OperationsByMilkStallAndSession.MeasureAverageWithFilterAttachsStalls",
+              "nativeQueryRef": "Average Time of Attach",
+              "displayName": "Average Time of Attach"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByMilkStallAndSession"
+                    }
+                  },
+                  "Property": "MeasureDipAverageWithFilter"
+                }
+              },
+              "queryRef": "OperationsByMilkStallAndSession.MeasureAverageWithFilterDipStalls",
+              "nativeQueryRef": "Average Time of Dip",
+              "displayName": "Average Time of Dip"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByMilkStallAndSession"
+                    }
+                  },
+                  "Property": "MeasureMaxTimeOfBrushWithFilter"
+                }
+              },
+              "queryRef": "OperationsByMilkStallAndSession.MeasureMaxTimeOfBrushFilterStalls",
+              "nativeQueryRef": "Max Time of Brush",
+              "displayName": "Max Time of Brush"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByMilkStallAndSession"
+                    }
+                  },
+                  "Property": "MeasureMaxTimeOfAttachWithFilter"
+                }
+              },
+              "queryRef": "OperationsByMilkStallAndSession.MeasureMaxTime OfAttachFilterStalls",
+              "nativeQueryRef": "Max Time of Attach",
+              "displayName": "Max Time of Attach"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByMilkStallAndSession"
+                    }
+                  },
+                  "Property": "MeasureMaxTimeOfDipWithFilter"
+                }
+              },
+              "queryRef": "OperationsByMilkStallAndSession.MeasureMaxTimeofDipFilterStalls",
+              "nativeQueryRef": "Max Time of Dip",
+              "displayName": "Max Time of Dip"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByMilkStallAndSession"
+                    }
+                  },
+                  "Property": "MeasureMinTimeOfBrushWithFilter"
+                }
+              },
+              "queryRef": "OperationsByMilkStallAndSession.MeasureMinTimeOfBrushWithFilterStalls",
+              "nativeQueryRef": "Min Time of Brush",
+              "displayName": "Min Time of Brush"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByMilkStallAndSession"
+                    }
+                  },
+                  "Property": "MeasureMinTimeOfAttachWithFilter"
+                }
+              },
+              "queryRef": "OperationsByMilkStallAndSession.MeasureMinTimeOfAttachhWithFilterStalls",
+              "nativeQueryRef": "Min Time of Attach",
+              "displayName": "Min Time of Attach"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByMilkStallAndSession"
+                    }
+                  },
+                  "Property": "MeasureMinTimeOfDipWithFilter"
+                }
+              },
+              "queryRef": "OperationsByMilkStallAndSession.MeasureMinTimeOfDipWithFilterStall",
+              "nativeQueryRef": "Min Time of Dip",
+              "displayName": "Min Time of Dip"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "OperationsByMilkStallAndSession"
+                  }
+                },
+                "Property": "LocationId"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnFormatting": [
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByMilkStallAndSession.LocationId"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByMilkStallAndSession.MeasureTotalReturnOperationWithFilterBrush"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByMilkStallAndSession.MeasureTotalReturnOperationWithFilterAttach"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByMilkStallAndSession.MeasureTotalReturnOperationWithFilterDip"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByMilkStallAndSession.MeasureSuccessPercenteofBrushWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByMilkStallAndSession.MeasureSuccessPercenteofAttachWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByMilkStallAndSession.MeasureSuccessPercenteofDiphWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByMilkStallAndSession.MeasureAverageWithFilterStalls"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByMilkStallAndSession.MeasureAverageWithFilterAttachsStalls"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByMilkStallAndSession.MeasureAverageWithFilterDipStalls"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByMilkStallAndSession.MeasureMaxTimeOfBrushFilterStalls"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByMilkStallAndSession.MeasureMaxTimeofDipFilterStalls"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByMilkStallAndSession.MeasureMinTimeOfBrushWithFilterStalls"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByMilkStallAndSession.MeasureMinTimeOfAttachhWithFilterStalls"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByMilkStallAndSession.MeasureMinTimeOfDipWithFilterStall"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByMilkStallAndSession.MeasureMaxTime OfAttachFilterStalls"
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stylePreset": [
+        {
+          "properties": {
+            "name": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Minimal'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "d8259bbfad82fdd88719",
+        "ordinal": 0,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "TotalAttachments"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "fbe64e9c3827d84dfe03",
+        "ordinal": 1,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "TotalBrushes"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "d2a07da62d6fe8cf0979",
+        "ordinal": 2,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "TotalDips"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "133d2b8bd645dfb38b09",
+        "ordinal": 3,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "SessionDate"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "5944a657027315998b2a",
+        "ordinal": 4,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "LocationId"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "936d9bf9023d9cd59611",
+        "ordinal": 5,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "SlicerSessionFilterByMilkStallAndSession"
+          }
+        },
+        "type": "Advanced",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "o",
+              "Entity": "OperationsByMilkStallAndSession",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Comparison": {
+                  "ComparisonKind": 0,
+                  "Left": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Source": "o"
+                        }
+                      },
+                      "Property": "SlicerSessionFilterByMilkStallAndSession"
+                    }
+                  },
+                  "Right": {
+                    "Literal": {
+                      "Value": "1L"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User"
+      },
+      {
+        "name": "db1b9a15e3f4e5d05e35",
+        "ordinal": 6,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "SuccessAttachmentsPercent"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "d0e10175909eb821e982",
+        "ordinal": 7,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "SuccessBrushesPercent"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "2d1c1680ccf341237bfd",
+        "ordinal": 8,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "SuccessDipsPercent"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "1de0129e30abc0d3979b",
+        "ordinal": 9,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "SessionNumber"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "017e1cb0c9b823096dbc",
+        "ordinal": 10,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "AverageTimeOfBrushDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "9b28fba0d0408a28b405",
+        "ordinal": 11,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "AverageTimeOfAttachDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "bfc22154442b1ebb6ecb",
+        "ordinal": 12,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "AverageTimeOfDipDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "c0eb85727506633e7986",
+        "ordinal": 13,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MaxTimeOfBrushDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "fdc98791a0b444d24c10",
+        "ordinal": 14,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MaxTimeOfAttachDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "80ab2b790d8538748d20",
+        "ordinal": 15,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MaxTimeOfDipDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "4751b2f259b54ac9a741",
+        "ordinal": 16,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MinTimeOfBrushDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "ed853ea87802ec220ee2",
+        "ordinal": 17,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MinTimeOfAttachDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "36f89620ed41c43a9b8c",
+        "ordinal": 18,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MinTimeOfDipDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "454bc317aaaf58aab93e",
+        "ordinal": 19,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MeasureTotalBrushOperationWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "f977a269c14a601686c0",
+        "ordinal": 20,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MeasureTotalAttachOperationWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "03305fc6af813064ed13",
+        "ordinal": 21,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MeasureTotalDipOperationWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "23ccb9b8469a76f2a2ad",
+        "ordinal": 22,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MeasureBrushAverageWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3eee2bf8a58000c860ca",
+        "ordinal": 23,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MeasureDipAverageWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "b728980ebc3a7db7e289",
+        "ordinal": 24,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MeasureMaxTimeOfAttachWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "b7019a0e8af85fde7224",
+        "ordinal": 25,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MeasureMaxTimeOfBrushWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "373a79dae9faf8a81bdd",
+        "ordinal": 26,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MeasureMaxTimeOfDipWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "de42939b38a82ff7e9a6",
+        "ordinal": 27,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MeasureMinTimeOfBrushWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "d4588a33f917d19880c1",
+        "ordinal": 28,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MeasureMinTimeOfAttachWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "0ee6759874bf55f19d17",
+        "ordinal": 29,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MeasureAttachAverageWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "ef85347ebb9e95c8ec96",
+        "ordinal": 30,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MeasureMinTimeOfDipWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "0e0b5b375d23a42fdc9a",
+        "ordinal": 31,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MeasureSuccessPercenteOfAttachWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "2b483e9d961570987133",
+        "ordinal": 32,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MeasureSuccessPercenteOfBrushWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "44bc92196e9e1ef52bd7",
+        "ordinal": 33,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByMilkStallAndSession"
+              }
+            },
+            "Property": "MeasureSuccessPercenteOfDipWithFilter"
+          }
+        },
+        "type": "Advanced"
+      }
+    ],
+    "filterSortOrder": "Custom"
+  }
+}

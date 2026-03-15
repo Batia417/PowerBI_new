@@ -1,0 +1,156 @@
+table OperationsByAnimalAndDay
+	lineageTag: df3bc4c3-217f-471e-a857-e16e2dd01830
+
+	column Farm
+		dataType: int64
+		formatString: 0
+		lineageTag: 3ed00de6-1fcd-46d7-a331-d59d8dd9bef9
+		summarizeBy: none
+		sourceColumn: Farm
+
+		annotation SummarizationSetBy = User
+
+	column SiteId
+		dataType: string
+		lineageTag: 1e119927-949f-44df-8d34-3e7d3a5ae1af
+		summarizeBy: none
+		sourceColumn: SiteId
+
+		annotation SummarizationSetBy = Automatic
+
+	column SessionDate
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: c50c05a9-4936-4d72-9f79-d58f2d02e770
+		summarizeBy: none
+		sourceColumn: SessionDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column AnimalId
+		dataType: int64
+		formatString: 0
+		lineageTag: 8fd535cf-7213-45d7-9c9a-28513943826c
+		summarizeBy: none
+		sourceColumn: AnimalId
+
+		annotation SummarizationSetBy = User
+
+	column SuccessedBrushes
+		dataType: int64
+		formatString: 0
+		lineageTag: 1594c65b-9b8a-406f-8655-5cccb61ca7c8
+		summarizeBy: none
+		sourceColumn: SuccessedBrushes
+
+		annotation SummarizationSetBy = User
+
+	column TotalBrushes
+		dataType: int64
+		formatString: 0
+		lineageTag: 2205d644-89c0-4ec0-ae93-2b6b3020a40d
+		summarizeBy: none
+		sourceColumn: TotalBrushes
+
+		annotation SummarizationSetBy = Automatic
+
+	column SuccessedAttachments
+		dataType: int64
+		formatString: 0
+		lineageTag: 6ed29151-f72a-4bee-8dcc-39d05c4bbea8
+		summarizeBy: none
+		sourceColumn: SuccessedAttachments
+
+		annotation SummarizationSetBy = User
+
+	column TotalAttachments
+		dataType: int64
+		formatString: 0
+		lineageTag: 34387802-74e1-4676-8333-4c3feb6e9840
+		summarizeBy: none
+		sourceColumn: TotalAttachments
+
+		annotation SummarizationSetBy = Automatic
+
+	column SuccessedDips
+		dataType: int64
+		formatString: 0
+		lineageTag: 906f924f-2519-49b7-927b-cb3fa55bd35a
+		summarizeBy: none
+		sourceColumn: SuccessedDips
+
+		annotation SummarizationSetBy = User
+
+	column TotalDips
+		dataType: int64
+		formatString: 0
+		lineageTag: 20392006-438d-48ca-ad4e-12a615810f41
+		summarizeBy: none
+		sourceColumn: TotalDips
+
+		annotation SummarizationSetBy = Automatic
+
+	column SuccessBrushesPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 1e433045-5fc0-417d-a6ec-b8da029ada43
+		summarizeBy: none
+		sourceColumn: SuccessBrushesPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessAttachmentsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 2271851a-ddc2-4a58-8c9e-503df727ebab
+		summarizeBy: none
+		sourceColumn: SuccessAttachmentsPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessDipsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 97f8e97a-9904-49c3-9285-1edecd4f5542
+		summarizeBy: none
+		sourceColumn: SuccessDipsPercent
+
+		annotation SummarizationSetBy = User
+
+	column FarmSiteKey
+		dataType: string
+		lineageTag: 0fd21f10-2fe2-4d5f-8a7b-7e2b008d1334
+		summarizeBy: none
+		sourceColumn: FarmSiteKey
+
+		annotation SummarizationSetBy = Automatic
+
+	partition OperationsByAnimalAndDay = m
+		mode: import
+		source = ```
+				let
+				    Source = LoadTableFromFolder(Environment, "OperationsByAnimalAndDay"),
+				    #"Filtered Rows1" = Table.SelectRows(Source, each ([Farm] <> null)),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Filtered Rows1",{{"Farm", Int64.Type}, {"SiteId", type text}, {"SessionDate", type datetime}, {"AnimalId", Int64.Type}, {"SuccessedBrushes", Int64.Type}, {"TotalBrushes", Int64.Type}, {"SuccessedAttachments", Int64.Type}, {"TotalAttachments", Int64.Type}, {"SuccessedDips", Int64.Type}, {"TotalDips", Int64.Type}, {"SuccessBrushesPercent", type number}, {"SuccessAttachmentsPercent", type number}, {"SuccessDipsPercent", type number}}),
+				    #"Convert Percent Columns To Decimal" = Table.TransformColumns(
+				        #"Changed Type",
+				        List.Transform(
+				            List.Select(
+				                Table.ColumnNames(#"Changed Type"),
+				                each Text.Contains(_, "Percent")        // find all columns with "Ms" in name
+				            ),
+				            each { _, 
+				                (value) => if value <> null then value / 100 else null,
+				                type number
+				            }
+				        )
+				    ),
+				    #"Inserted Merged Column" = Table.AddColumn(#"Convert Percent Columns To Decimal", "FarmSiteKey", each Text.Combine({Text.From([Farm]), [SiteId]}, "_"), type text)
+				in
+				    #"Inserted Merged Column"
+				```
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

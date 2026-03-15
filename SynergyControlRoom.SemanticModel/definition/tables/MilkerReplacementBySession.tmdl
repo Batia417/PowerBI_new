@@ -1,0 +1,101 @@
+table MilkerReplacementBySession
+	lineageTag: a39efb0d-dc7a-43a2-abd2-ff3164a36303
+
+	column IsRobotReplaced
+		dataType: int64
+		formatString: 0
+		lineageTag: ef222b81-452f-434e-9f34-e76741736b95
+		summarizeBy: none
+		sourceColumn: IsRobotReplaced
+
+		annotation SummarizationSetBy = User
+
+	column Key
+		dataType: string
+		lineageTag: 0748fb88-adc2-4068-adda-d71e7fa402f6
+		summarizeBy: none
+		sourceColumn: Key
+
+		annotation SummarizationSetBy = Automatic
+
+	column Farm
+		dataType: int64
+		formatString: 0
+		lineageTag: ceb5b8db-6e9a-4702-929f-1fef3cb7a019
+		summarizeBy: none
+		sourceColumn: Farm
+
+		annotation SummarizationSetBy = User
+
+	column SiteId
+		dataType: string
+		lineageTag: 0d4f3807-ed04-4317-8ad9-1aad11d33492
+		summarizeBy: none
+		sourceColumn: SiteId
+
+		annotation SummarizationSetBy = Automatic
+
+	column SessionDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 0b96db5a-3878-4130-9429-60799019e698
+		summarizeBy: none
+		sourceColumn: SessionDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column SessionNumber
+		dataType: double
+		formatString: 0
+		lineageTag: dbf12497-df04-497b-a239-f6c9695aa5f8
+		summarizeBy: none
+		sourceColumn: SessionNumber
+
+		annotation SummarizationSetBy = User
+
+	column SessonDateAndNumberCombined
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 4d395cc3-b65a-450f-a173-ccf08d49a73e
+		summarizeBy: none
+		sourceColumn: SessonDateAndNumberCombined
+
+		annotation SummarizationSetBy = Automatic
+
+	column FarmSiteKey
+		dataType: string
+		lineageTag: 3152c5a8-e6b7-4621-9d7e-f42e916982a1
+		summarizeBy: none
+		sourceColumn: FarmSiteKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Milker Replacement'
+		dataType: string
+		lineageTag: 3010d6c6-77f0-4116-a115-c4a54e4de210
+		summarizeBy: none
+		sourceColumn: Milker Replacement
+
+		annotation SummarizationSetBy = Automatic
+
+	partition MilkerReplacementBySession = m
+		mode: import
+		source =
+				let
+				    Source = LoadTableFromFolder(Environment, "MilkerReplacementBySession"),
+				    #"Filtered Rows1" = Table.SelectRows(Source, each ([Farm] <> null)),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Filtered Rows1",{{"Farm", Int64.Type}, {"SiteId", type text}, {"SessionDate", type datetime}, {"SessionNumber", Int64.Type}, {"IsRobotReplaced", Int64.Type}}),
+				    #"Added to Column" = Table.TransformColumns(#"Changed Type", {{"SessionNumber", each _ + 1, type number}}),
+				    #"Filtered Rows" = Table.SelectRows(#"Added to Column", each [Farm] <> null),
+				    #"Inserted Merged Column" = Table.AddColumn(#"Filtered Rows", "Key", each Text.Combine({Text.From([Farm], ""),[SiteId], Date.ToText(DateTime.Date([SessionDate]),[Format="yyyyMMdd", Culture=""]), Text.From([SessionNumber], "")}, "_"), type text),
+				    #"Added Conditional Column" = Table.AddColumn(#"Inserted Merged Column", "Milker Replacement", each if [IsRobotReplaced] = 0 then "No" else if [IsRobotReplaced] = 1 then "Yes" else null),
+				    #"Added Custom" = Table.AddColumn(#"Added Conditional Column", "SessonDateAndNumberCombined", each #datetime(Date.Year([SessionDate]), Date.Month([SessionDate]), Date.Day([SessionDate]), [SessionNumber],0,0)),
+				    #"Changed Type2" = Table.TransformColumnTypes(#"Added Custom",{{"SessonDateAndNumberCombined", type datetime}}),
+				    #"Inserted Merged Column1" = Table.AddColumn(#"Changed Type2", "FarmSiteKey", each Text.Combine({Text.From([Farm]), [SiteId]}, "_"), type text)
+				in
+				    #"Inserted Merged Column1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

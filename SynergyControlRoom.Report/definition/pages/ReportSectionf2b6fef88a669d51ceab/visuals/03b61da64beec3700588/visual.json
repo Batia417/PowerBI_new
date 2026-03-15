@@ -1,0 +1,2195 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "03b61da64beec3700588",
+  "position": {
+    "x": 0,
+    "y": 101.25840880458296,
+    "z": 0,
+    "height": 599.76134445791445,
+    "width": 1279.3610497040577,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "RobotSerialNumber"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.RobotSerialNumber",
+              "nativeQueryRef": "Robot Serial Number",
+              "displayName": "Robot Serial Number"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionTotalBrushOperationsWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureTotalBrushsOperationWithFilter",
+              "nativeQueryRef": "Number of Brushes",
+              "displayName": "Number of Brushes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionTotalAttachOperationsWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureTotalAttachesOperationWithFilter",
+              "nativeQueryRef": "Number of Attachments",
+              "displayName": "Number of Attachments"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionTotalDipOperationsWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureTotalDipsOperationWithFilter",
+              "nativeQueryRef": "Number of Dips",
+              "displayName": "Number of Dips"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionTotalSuccessTakeOperationsWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureTotalSuccessTakeOperationWithFilter",
+              "nativeQueryRef": "Number of Tool Take operations",
+              "displayName": "Number of Tool Take operations"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionSuccessPercentOfBrushWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureSuccessPercenteOfBrushsWithFilter",
+              "nativeQueryRef": "Success percent of Brushes",
+              "displayName": "Success percent of Brushes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionPercentOfAttachWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureSuccessPercenteOfAttachsWithFilter",
+              "nativeQueryRef": "Success percent of Attachments",
+              "displayName": "Success percent of Attachments"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionSuccessPercentOfDipWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureSuccessPercenteOfDipsWithFilter",
+              "nativeQueryRef": "Success percent of Dips",
+              "displayName": "Success percent of Dips"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionSuccessPercentOfTakeOperationsWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureSuccessPercenteOfTakeOperationsWithFilter",
+              "nativeQueryRef": "Success percent of Tool Take operations",
+              "displayName": "Success percent of Tool Take operations"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasuerRobotAndSessionBrushAverageTimeWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasurBrushAverageWithFilter",
+              "nativeQueryRef": "Average Time of Brush",
+              "displayName": "Average Time of Brush"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionAttachAverageTimeWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureRobotAndSessionAttachAverageTimeWithFilter",
+              "nativeQueryRef": "Average Time of Attach",
+              "displayName": "Average Time of Attach"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionDipAverageTimeWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureDipsAverageWithFilter",
+              "nativeQueryRef": "Average Time of Dip",
+              "displayName": "Average Time of Dip"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionToolTakeAverageWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureToolTakeDurationAverageWithFilter",
+              "nativeQueryRef": "Average Time of Tool Take",
+              "displayName": "Average Time of Tool Take"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionMaxTimeOfBrushWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureMaxTimeOfBrushsWithFilter",
+              "nativeQueryRef": "Max Time of Brush",
+              "displayName": "Max Time of Brush"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionMaxTimeOfAttachWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureMaxTimeOfAttachsWithFilter",
+              "nativeQueryRef": "Max Time of Attach",
+              "displayName": "Max Time of Attach"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionMaxTimeOfDipWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureMaxTimeOfDipsWithFilter",
+              "nativeQueryRef": "Max Time of Dip",
+              "displayName": "Max Time of Dip"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionMaxTimeOfToolTakeWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureMaxTimeOfToolTakeDurationWithFilter",
+              "nativeQueryRef": "Max Time of Tool Take",
+              "displayName": "Max Time of Tool Take"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionMinTimeOfBrushWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureMinTimeOfBrusheshWithFilter",
+              "nativeQueryRef": "Min Time of Brush",
+              "displayName": "Min Time of Brush"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionMinTimeOfAttachWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureMinTimeOfAttacshWithFilter",
+              "nativeQueryRef": "Min Time of Attach",
+              "displayName": "Min Time of Attach"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionMinTimeOfDiphWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureMinTimeOfDipshWithFilter",
+              "nativeQueryRef": "Min Time of Dip",
+              "displayName": "Min Time of Dip"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionMinTimeOfTakeOperationsWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureMinTimeOfTakeOperationsWithFilter",
+              "nativeQueryRef": "Min Time of Tool Take",
+              "displayName": "Min Time of Tool Take"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionTotalGoingToOperationsWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureTotalGoingToOperationWithFilter",
+              "nativeQueryRef": "Number of Goto operations1",
+              "displayName": "Number of Goto operations"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionTotalStallsTravelledOperationsWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureTotalStallsTravelledOperationWithFilter",
+              "nativeQueryRef": "Number of stalls travelled",
+              "displayName": "Number of stalls travelled"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionSuccessPercentOfTotalGoToOperationsWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureSuccessPercenteOfToOperationssWithFilter",
+              "nativeQueryRef": "Success percent of Goto operations",
+              "displayName": "Success percent of Goto operations"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionTotalGoingToOperationWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureRobotAndSessionTotalGoingToOperationWithFilter",
+              "nativeQueryRef": "Total Time of Goto",
+              "displayName": "Total Time of Goto"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionSuccessPercentOfTotalWashOperationsWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureTotalWashOperationsWithFilter",
+              "nativeQueryRef": "Number of Wash operations",
+              "displayName": "Number of Wash operations"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByRobotAndSession"
+                    }
+                  },
+                  "Property": "MeasureRobotAndSessionSuccessPercentOfTotalWashOperationWithFilter"
+                }
+              },
+              "queryRef": "OperationsByRobotAndSession.MeasureSuccessPercenteOfTotalWashOperationsWithFilter",
+              "nativeQueryRef": "Success percent of Wash operations",
+              "displayName": "Success percent of Wash operations"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "OperationsByRobotAndSession"
+                  }
+                },
+                "Property": "MeasureRobotAndSessionSuccessPercentOfTotalGoToOperationsWithFilter"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "58.73576309794989D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "scopeId": {
+                  "Comparison": {
+                    "ComparisonKind": 0,
+                    "Left": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "Milker-Robots"
+                          }
+                        },
+                        "Property": "robotSerialNumber"
+                      }
+                    },
+                    "Right": {
+                      "Literal": {
+                        "Value": "null"
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {}
+        }
+      ],
+      "columnFormatting": [
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            },
+            "styleTotal": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "All Data.Attach Avg Time"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "All Data.Session Number"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "All Data.robotName"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "All Data.robotSerialNumber"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            },
+            "styleTotal": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "All Data.Attachments"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            },
+            "styleTotal": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "All Data.Brushes"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            },
+            "styleTotal": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "All Data.Attach success% Farm111&5"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            },
+            "styleTotal": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "All Data.Dip Avg Time"
+          }
+        },
+        {
+          "properties": {
+            "styleTotal": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "All Data.Dips"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.RobotSerialNumber"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureTotalBrushsOperationWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureTotalDipsOperationWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureTotalAttachesOperationWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureTotalSuccessTakeOperationWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureSuccessPercenteOfBrushsWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureSuccessPercenteOfAttachsWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureSuccessPercenteOfDipsWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureSuccessPercenteOfTakeOperationsWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasurBrushAverageWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureDipsAverageWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureToolTakeDurationAverageWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureMaxTimeOfBrushsWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureMaxTimeOfDipsWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureMaxTimeOfToolTakeDurationWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureMinTimeOfBrusheshWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureMinTimeOfAttacshWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureMinTimeOfDipshWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureTotalGoingToOperationWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureTotalWashOperationsWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureSuccessPercenteOfTotalWashOperationsWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureMaxTimeOfAttachsWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            },
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureMinTimeOfTakeOperationsWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            },
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureTotalStallsTravelledOperationWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            },
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByRobotAndSession.MeasureSuccessPercenteOfToOperationssWithFilter"
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "divider": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stylePreset": [
+        {
+          "properties": {
+            "name": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Minimal'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "78536e44ae205806d7c8",
+        "ordinal": 0,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "TotalAttachments"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "547b6cfd997749ba2508",
+        "ordinal": 1,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "TotalBrushes"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "24c11013755112dd78ac",
+        "ordinal": 2,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "TotalDips"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "b818809a4b3789a14144",
+        "ordinal": 3,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "TotalStallsTravelled"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "4e0e46a4007d87e8395e",
+        "ordinal": 4,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "SlicerOperationsByRobotAndSession"
+          }
+        },
+        "type": "Advanced",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "o",
+              "Entity": "OperationsByRobotAndSession",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Comparison": {
+                  "ComparisonKind": 0,
+                  "Left": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Source": "o"
+                        }
+                      },
+                      "Property": "SlicerOperationsByRobotAndSession"
+                    }
+                  },
+                  "Right": {
+                    "Literal": {
+                      "Value": "1L"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User"
+      },
+      {
+        "name": "5af5c5ef26d47ff99707",
+        "ordinal": 5,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "SuccessedTakeOperations"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "cc2ac213eb0c6e61ad80",
+        "ordinal": 6,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "TotalWashOperations"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "cae7eb9f2a9bcd73885a",
+        "ordinal": 7,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "RobotSerialNumber"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "6535c15a01e42a405d80",
+        "ordinal": 8,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "SuccessBrushesPercent"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "922dedfba6c76e0630e9",
+        "ordinal": 9,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "SuccessDipsPercent"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "31c477f815f2406b49f6",
+        "ordinal": 10,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "SuccessAttachmentsPercent"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "7efd0c22164293e7238f",
+        "ordinal": 11,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "SuccessGoingToOperationsPercent"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "b1b03156ad9d98a0326d",
+        "ordinal": 12,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "SuccessTakeOperationsPercent"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "93219470dad6b613e59e",
+        "ordinal": 13,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "SuccessWashOperationsPercent"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "31e925919757b262f26e",
+        "ordinal": 14,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "TotalGoingToOperation"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "091af2897355aaff9c17",
+        "ordinal": 15,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "SessionDate"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "78b5082834895e7c931b",
+        "ordinal": 16,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "SessionNumber"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "367afe55b066266485e3",
+        "ordinal": 17,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "AverageTimeOfBrushDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "912ad86a56de9d9da707",
+        "ordinal": 18,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "AverageTimeOfAttachDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "f7158fff4409d02d70a1",
+        "ordinal": 19,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "AverageTimeOfDipDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "d46f5df856ad9902e98b",
+        "ordinal": 20,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "AverageTimeOfTakeOperationsDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "881846074d0e552d2a5d",
+        "ordinal": 21,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MaxTimeOfBrushDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "4022b80d4dad50e59573",
+        "ordinal": 22,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MaxTimeOfAttachDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "1d162945087b474beb90",
+        "ordinal": 23,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MaxTimeOfDipDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "f332603dc94ca6ad6e97",
+        "ordinal": 24,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MaxTimeOfTakeOperationsDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "c1c8af1922c7e0bbbb52",
+        "ordinal": 25,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MinTimeOfBrushDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "154f53d800de78ac1d8d",
+        "ordinal": 26,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MinTimeOfAttachDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "8f4c68a43c405e606515",
+        "ordinal": 27,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MinTimeOfDipDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "277aab167773262139a0",
+        "ordinal": 28,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MinTimeOfTakeOperationsDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "0ae5435d602d313e56ab",
+        "ordinal": 29,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionTotalBrushOperationsWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "e1f8554c490aa447abf8",
+        "ordinal": 30,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionTotalDipOperationsWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "5cf2ede6741762fd8e5e",
+        "ordinal": 31,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionTotalSuccessTakeOperationsWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "5cad8a455762ca577081",
+        "ordinal": 32,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionSuccessPercentOfBrushWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "6bf4c995a045196bcfcf",
+        "ordinal": 33,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionPercentOfAttachWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "89119b156130f29c41a5",
+        "ordinal": 34,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionSuccessPercentOfDipWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c086009b0108be61939f",
+        "ordinal": 35,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionSuccessPercentOfTakeOperationsWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "ef5be1443d5f0988cfbf",
+        "ordinal": 36,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasuerRobotAndSessionBrushAverageTimeWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "98ff4d7b428fc409cb1d",
+        "ordinal": 37,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionDipAverageTimeWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "071cd789eda77bffc4c2",
+        "ordinal": 38,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionToolTakeAverageWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "6527034544aa7c7ebc5f",
+        "ordinal": 39,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionMinTimeOfAttachWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3504a7485a2ad1caef01",
+        "ordinal": 40,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionMinTimeOfBrushWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c313d2a171c844bc208f",
+        "ordinal": 41,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionMinTimeOfDiphWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "17ebc20a44858d794831",
+        "ordinal": 42,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionMinTimeOfTakeOperationsWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c8e13028530a5d6992ce",
+        "ordinal": 43,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionMaxTimeOfBrushWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "a12b24fdda203eccfeab",
+        "ordinal": 44,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionMaxTimeOfDipWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c0fe5fa3b6cca3e35dc3",
+        "ordinal": 45,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionMaxTimeOfToolTakeWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "cb2a493237319e335271",
+        "ordinal": 46,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionTotalGoingToOperationsWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "92ee9031a71f3905f5fc",
+        "ordinal": 47,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionTotalStallsTravelledOperationsWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "ddd9ec1890cd340a2183",
+        "ordinal": 48,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionSuccessPercentOfTotalGoToOperationsWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "39ec83a0809609c64afa",
+        "ordinal": 49,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionTotalAttachOperationsWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3ce9e41b96533474a9a9",
+        "ordinal": 50,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureTotalGoingToOperationsWithFilter"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "92cdd5a255de6e9d1648",
+        "ordinal": 51,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionSuccessPercentOfTotalWashOperationsWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "726ff90248ad83c1d35f",
+        "ordinal": 52,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionSuccessPercentOfTotalWashOperationWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "59f9bd762345f26353cc",
+        "ordinal": 53,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByRobotAndSession"
+              }
+            },
+            "Property": "MeasureRobotAndSessionMaxTimeOfAttachWithFilter"
+          }
+        },
+        "type": "Advanced"
+      }
+    ],
+    "filterSortOrder": "Custom"
+  }
+}

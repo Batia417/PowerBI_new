@@ -1,0 +1,133 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "cc832ae0795b4d0690c3",
+  "position": {
+    "x": 37.933130699088146,
+    "y": 205.22796352583586,
+    "z": 0,
+    "height": 493.13069908814595,
+    "width": 1218.7234042553191,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsBySession"
+                    }
+                  },
+                  "Property": "SessionDate"
+                }
+              },
+              "queryRef": "OperationsBySession.SessionDate",
+              "nativeQueryRef": "SessionDate",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "OperationsBySession"
+                        }
+                      },
+                      "Property": "SuccessAttachmentsPercent"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "CountNonNull(OperationsBySession.SuccessAttachmentsPercent)",
+              "nativeQueryRef": "Average of SuccessAttachmentsPercent"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "OperationsBySession"
+                        }
+                      },
+                      "Property": "SuccessBrushesPercent"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "CountNonNull(OperationsBySession.SuccessBrushesPercent)",
+              "nativeQueryRef": "Average of SuccessBrushesPercent"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "OperationsBySession"
+                        }
+                      },
+                      "Property": "SuccessDipsPercent"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "CountNonNull(OperationsBySession.SuccessDipsPercent)",
+              "nativeQueryRef": "Average of SuccessDipsPercent"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "OperationsBySession"
+                  }
+                },
+                "Property": "SessionDate"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

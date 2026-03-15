@@ -1,0 +1,20 @@
+table OperationsByDockingStationsAndSessionStartSessionSelector
+	lineageTag: 9fc0757c-1a1e-4f21-bbd2-101dc4aaff4d
+
+	column StartDateTime
+		formatString: dd/mm/yyyy h
+		lineageTag: 80561520-b5b0-420e-867f-7a8d5cf58add
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [StartDateTime]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	partition OperationsByDockingStationsAndSessionStartSessionSelector = calculated
+		mode: import
+		source = DISTINCT ( SELECTCOLUMNS ( 'OperationsByDockingStationsAndSession', "StartDateTime", 'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] ) )
+
+	annotation PBI_Id = eff19890330d4eebac67832fcf781980
+

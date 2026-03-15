@@ -1,0 +1,1704 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "ac3d2809547d14f90832",
+  "position": {
+    "x": 0,
+    "y": 110.76923076923076,
+    "z": 0,
+    "height": 609.23076923076917,
+    "width": 1280,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "SessionDate"
+                }
+              },
+              "queryRef": "OperationsByBrush.SessionDate",
+              "nativeQueryRef": "Session Start Date",
+              "displayName": "Session Start Date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "SessionNumber"
+                }
+              },
+              "queryRef": "OperationsByBrush.SessionNumber",
+              "nativeQueryRef": "Session Number",
+              "displayName": "Session Number"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FarmsSiteName"
+                    }
+                  },
+                  "Property": "FarmSiteName"
+                }
+              },
+              "queryRef": "FarmsSiteName.FarmSiteName",
+              "nativeQueryRef": "Site Name",
+              "displayName": "Site Name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "LocationId"
+                }
+              },
+              "queryRef": "OperationsByBrush.LocationId",
+              "nativeQueryRef": "Stall Number",
+              "displayName": "Stall Number"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "RobotName"
+                }
+              },
+              "queryRef": "OperationsByBrush.RobotName",
+              "nativeQueryRef": "Robot Role",
+              "displayName": "Robot Role"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "RobotSerialNumber"
+                }
+              },
+              "queryRef": "OperationsByBrush.RobotSerialNumber",
+              "nativeQueryRef": "Robot Serial Number",
+              "displayName": "Robot Serial Number"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "AnimalId"
+                }
+              },
+              "queryRef": "OperationsByBrush.AnimalId",
+              "nativeQueryRef": "Animal ID",
+              "displayName": "Animal ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "Brush Task Result"
+                }
+              },
+              "queryRef": "OperationsByBrush.Brush Task Result",
+              "nativeQueryRef": "Brush Task Result"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "Failure Reason"
+                }
+              },
+              "queryRef": "OperationsByBrush.Failure Reason",
+              "nativeQueryRef": "Task Failure Reason",
+              "displayName": "Task Failure Reason"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "StartTimeInRobot"
+                }
+              },
+              "queryRef": "OperationsByBrush.StartTimeInRobot",
+              "nativeQueryRef": "Robot Task Start Time",
+              "displayName": "Robot Task Start Time"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "EndTimeInRobot"
+                }
+              },
+              "queryRef": "OperationsByBrush.EndTimeInRobot",
+              "nativeQueryRef": "Robot Task End Time",
+              "displayName": "Robot Task End Time"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "TaskId"
+                }
+              },
+              "queryRef": "OperationsByBrush.TaskId",
+              "nativeQueryRef": "Task ID",
+              "displayName": "Task ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "Cups Location"
+                }
+              },
+              "queryRef": "OperationsByBrush.Cups Location",
+              "nativeQueryRef": "Cups Location1"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "Udder Data"
+                }
+              },
+              "queryRef": "OperationsByBrush.Udder Data",
+              "nativeQueryRef": "Udder Data"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "TimeToCupsLearningEndDuration"
+                }
+              },
+              "queryRef": "OperationsByBrush.TimeToCupsLearningEndDuration",
+              "nativeQueryRef": "Learn Cups End Time",
+              "displayName": "Learn Cups End Time"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "TimeToBrusherSanitationEndDuration"
+                }
+              },
+              "queryRef": "OperationsByBrush.TimeToBrusherSanitationEndDuration",
+              "nativeQueryRef": "Sanitize Brusher End Time",
+              "displayName": "Sanitize Brusher End Time"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "TimeToCameraWashEndDuration"
+                }
+              },
+              "queryRef": "OperationsByBrush.TimeToCameraWashEndDuration",
+              "nativeQueryRef": "Wash Camera End Time",
+              "displayName": "Wash Camera End Time"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "TimeToUdderLearningEndDuration"
+                }
+              },
+              "queryRef": "OperationsByBrush.TimeToUdderLearningEndDuration",
+              "nativeQueryRef": "Learn Udder End Time",
+              "displayName": "Learn Udder End Time"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "Learn Udder End State"
+                }
+              },
+              "queryRef": "OperationsByBrush.Learn Udder End State",
+              "nativeQueryRef": "Learn Udder End State"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "FirstCuppingTimeToBrushEndDuration"
+                }
+              },
+              "queryRef": "OperationsByBrush.FirstCuppingTimeToBrushEndDuration",
+              "nativeQueryRef": "Time of first teat brush",
+              "displayName": "Time of first teat brush"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "SecondCuppingTimeToBrushEndDuration"
+                }
+              },
+              "queryRef": "OperationsByBrush.SecondCuppingTimeToBrushEndDuration",
+              "nativeQueryRef": "Time of second teat brush1",
+              "displayName": "Time of second teat brush"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "ThirdCuppingTimeToBrushEndDuration"
+                }
+              },
+              "queryRef": "OperationsByBrush.ThirdCuppingTimeToBrushEndDuration",
+              "nativeQueryRef": "Time of third teat brush",
+              "displayName": "Time of third teat brush"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "FourthCuppingTimeToBrushEndDuration"
+                }
+              },
+              "queryRef": "OperationsByBrush.FourthCuppingTimeToBrushEndDuration",
+              "nativeQueryRef": "Time of fourth teat brush1",
+              "displayName": "Time of fourth teat brush"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "Teat of first brush"
+                }
+              },
+              "queryRef": "OperationsByBrush.Teat of first brush",
+              "nativeQueryRef": "Teat of first brush"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "Teat of second brush"
+                }
+              },
+              "queryRef": "OperationsByBrush.Teat of second brush",
+              "nativeQueryRef": "Teat of second brush1"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "teat of third brush"
+                }
+              },
+              "queryRef": "OperationsByBrush.teat of third brush",
+              "nativeQueryRef": "Teat of third brush",
+              "displayName": "Teat of third brush"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "teat of fourth brush"
+                }
+              },
+              "queryRef": "OperationsByBrush.teat of fourth brush",
+              "nativeQueryRef": "Teat of fourth brush",
+              "displayName": "Teat of fourth brush"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "TimeToMotionErrorDuration"
+                }
+              },
+              "queryRef": "OperationsByBrush.TimeToMotionErrorDuration",
+              "nativeQueryRef": "Time of motion error",
+              "displayName": "Time of motion error"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "MotionErrorId"
+                }
+              },
+              "queryRef": "OperationsByBrush.MotionErrorId",
+              "nativeQueryRef": "Number of motion error",
+              "displayName": "Number of motion error"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "Motion Error Type"
+                }
+              },
+              "queryRef": "OperationsByBrush.Motion Error Type",
+              "nativeQueryRef": "Motion Error Type"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByBrush"
+                    }
+                  },
+                  "Property": "Fold Arm Status"
+                }
+              },
+              "queryRef": "OperationsByBrush.Fold Arm Status",
+              "nativeQueryRef": "Fold Arm Status"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnFormatting": [
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.SessionDate"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "FarmsSiteName.FarmSiteName"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.SessionNumber"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.LocationId"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.RobotName"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.RobotSerialNumber"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.Failure Reason"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.StartTimeInRobot"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.EndTimeInRobot"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.AnimalId"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.TimeToCupsLearningEndDuration"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.TimeToBrusherSanitationEndDuration"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.TimeToCameraWashEndDuration"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.FirstCuppingTimeToBrushEndDuration"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.ThirdCuppingTimeToBrushEndDuration"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.TimeToMotionErrorDuration"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.MotionErrorId"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.Brush Task Result"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.TaskId"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.Cups Location"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.Udder Data"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.Teat of first brush"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.teat of third brush"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.FourthCuppingTimeToBrushEndDuration"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.SecondCuppingTimeToBrushEndDuration"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.TimeToUdderLearningEndDuration"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByBrush.Learn Udder End State"
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "b88964beb2ebba323d98",
+        "ordinal": 0,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "AnimalId"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "9b83ac1dae0b85be4595",
+        "ordinal": 1,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "Brush Task Result"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "3c6aa254117020e460e7",
+        "ordinal": 2,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "Cups Location"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "86bd87ae84b8950e8447",
+        "ordinal": 3,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "IsFinalFoldArmSuccess"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "096867040bac61a2a59a",
+        "ordinal": 4,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "SlicerSessionFilterByOperationsBybrushEndSession"
+          }
+        },
+        "type": "Advanced",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "o",
+              "Entity": "OperationsByBrush",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Comparison": {
+                  "ComparisonKind": 0,
+                  "Left": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Source": "o"
+                        }
+                      },
+                      "Property": "SlicerSessionFilterByOperationsBybrushEndSession"
+                    }
+                  },
+                  "Right": {
+                    "Literal": {
+                      "Value": "1L"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User"
+      },
+      {
+        "name": "33ea77806005e84154c4",
+        "ordinal": 5,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "TimeToCupsLearningEndDuration"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "63db06e3e53218e92350",
+        "ordinal": 6,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "Learn Udder End State"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "1bd816ee50a05a3992c4",
+        "ordinal": 7,
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "OperationsByBrush"
+                  }
+                },
+                "Property": "UdderLearningState"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "2198d97184545843cd9d",
+        "ordinal": 8,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "TimeToUdderLearningEndDuration"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "c143a093ae47be266a07",
+        "ordinal": 9,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "MotionErrorId"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "f677e9027a2db90d96d7",
+        "ordinal": 10,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "RobotName"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "ee7172d82e8b6a97694b",
+        "ordinal": 11,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "RobotSerialNumber"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "d496c670e19be04adb92",
+        "ordinal": 12,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "EndTimeInRobot"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "fc351bec57b3179e52b5",
+        "ordinal": 13,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "StartTimeInRobot"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "72613b2122583cea11ce",
+        "ordinal": 14,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "TimeToBrusherSanitationEndDuration"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "22644a41e0a07804422b",
+        "ordinal": 15,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "SessionDate"
+          }
+        },
+        "type": "RelativeDate",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "o",
+              "Entity": "OperationsByBrush",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Between": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Source": "o"
+                        }
+                      },
+                      "Property": "SessionDate"
+                    }
+                  },
+                  "LowerBound": {
+                    "DateSpan": {
+                      "Expression": {
+                        "DateAdd": {
+                          "Expression": {
+                            "DateAdd": {
+                              "Expression": {
+                                "DateAdd": {
+                                  "Expression": {
+                                    "Now": {}
+                                  },
+                                  "Amount": -1,
+                                  "TimeUnit": 0
+                                }
+                              },
+                              "Amount": 1,
+                              "TimeUnit": 0
+                            }
+                          },
+                          "Amount": -7,
+                          "TimeUnit": 0
+                        }
+                      },
+                      "TimeUnit": 0
+                    }
+                  },
+                  "UpperBound": {
+                    "DateSpan": {
+                      "Expression": {
+                        "DateAdd": {
+                          "Expression": {
+                            "Now": {}
+                          },
+                          "Amount": -1,
+                          "TimeUnit": 0
+                        }
+                      },
+                      "TimeUnit": 0
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "183c084d6473aa2ea9c1",
+        "ordinal": 16,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "SessionNumber"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c087ba02ecdd0015e122",
+        "ordinal": 17,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "FarmsSiteName"
+              }
+            },
+            "Property": "FarmSiteName"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "cad6d63e6d290ba06d88",
+        "ordinal": 18,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "LocationId"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "e8e1c72049eb7a979cc2",
+        "ordinal": 19,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "Failure Reason"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "8593c86078d5aeed66ee",
+        "ordinal": 20,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "TaskId"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "978875a508822d5a33c0",
+        "ordinal": 21,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "Teat of first brush"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "3775c2164580eca09021",
+        "ordinal": 22,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "teat of fourth brush"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "2c273d952939d8155063",
+        "ordinal": 23,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "FourthCuppingTeatQuarter"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "7f366f5035b0e8b18b00",
+        "ordinal": 24,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "Teat of second brush"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "486245d5200dc038e3c8",
+        "ordinal": 25,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "SecondCuppingTeatQuarter"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "f56cd8e456258c008217",
+        "ordinal": 26,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "teat of third brush"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "7519ec1d308d6263a678",
+        "ordinal": 27,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "FirstCuppingTimeToBrushEndDuration"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "33c39c0cac5474b06cc1",
+        "ordinal": 28,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "TimeToMotionErrorDuration"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "674a87c0e928e4342299",
+        "ordinal": 29,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "ThirdCuppingTimeToBrushEndDuration"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "02acce5cee308460c727",
+        "ordinal": 30,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "MotionErrorType"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "d0e9c273627c34da565a",
+        "ordinal": 31,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "Udder Data"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "a2c0177322a9ca798315",
+        "ordinal": 32,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "TimeToCameraWashEndDuration"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "cd6591173b00a1c7e3a5",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "SecondCuppingTimeToBrushEndDuration"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "4897d4ff660ba5bb6047",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "FourthCuppingTimeToBrushEndDuration"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "74f7caa9796e4e8c87e6",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "Fold Arm Status"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "528d124b26b48996058a",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByBrush"
+              }
+            },
+            "Property": "Motion Error Type"
+          }
+        },
+        "type": "Categorical"
+      }
+    ],
+    "filterSortOrder": "Custom"
+  }
+}

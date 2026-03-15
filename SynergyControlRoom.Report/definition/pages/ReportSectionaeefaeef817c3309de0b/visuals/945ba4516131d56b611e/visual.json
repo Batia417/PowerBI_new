@@ -1,0 +1,977 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "945ba4516131d56b611e",
+  "position": {
+    "x": 0,
+    "y": 118.69674185463658,
+    "z": 1000,
+    "height": 600.969089390142,
+    "width": 1280,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDockingStationsAndSession"
+                    }
+                  },
+                  "Property": "StationName"
+                }
+              },
+              "queryRef": "OperationsByDockingStationsAndSession.StationName",
+              "nativeQueryRef": "Station Name",
+              "displayName": "Station Name"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDockingStationsAndSession"
+                    }
+                  },
+                  "Property": "MeasureTotalTakeOperationWithFilter"
+                }
+              },
+              "queryRef": "OperationsByDockingStationsAndSession.TotalTakeOperationMeasure",
+              "nativeQueryRef": "Number of Take Operations",
+              "displayName": "Number of Take Operations"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDockingStationsAndSession"
+                    }
+                  },
+                  "Property": "MeasureTotalReturnOperationWithFilter"
+                }
+              },
+              "queryRef": "OperationsByDockingStationsAndSession.MeasureTotalReturnOperationWithFilter",
+              "nativeQueryRef": "Number of Return Operations",
+              "displayName": "Number of Return Operations"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDockingStationsAndSession"
+                    }
+                  },
+                  "Property": "MeasureTakeSuccessPercentAverageWithFilter"
+                }
+              },
+              "queryRef": "OperationsByDockingStationsAndSession.MeasureSuccessPercentAverageWithFilter",
+              "nativeQueryRef": "Success percent of Take",
+              "displayName": "Success percent of Take"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDockingStationsAndSession"
+                    }
+                  },
+                  "Property": "MeasureReturnSuccessPercentAverageWithFilter"
+                }
+              },
+              "queryRef": "OperationsByDockingStationsAndSession.MeasureReturnSuccessPercentAverageWithFilter",
+              "nativeQueryRef": "Success percent of Return",
+              "displayName": "Success percent of Return"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDockingStationsAndSession"
+                    }
+                  },
+                  "Property": "MeasureTakeTimeAverageWithFilter"
+                }
+              },
+              "queryRef": "OperationsByDockingStationsAndSession.MeasureTakeTimeAverageWithFilter",
+              "nativeQueryRef": "Average Time of Take",
+              "displayName": "Average Time of Take"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDockingStationsAndSession"
+                    }
+                  },
+                  "Property": "MeasureReturnTimeAverageWithFilter"
+                }
+              },
+              "queryRef": "OperationsByDockingStationsAndSession.MeasureReturnTimeAverageWithFilter",
+              "nativeQueryRef": "Average Time of Return",
+              "displayName": "Average Time of Return"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDockingStationsAndSession"
+                    }
+                  },
+                  "Property": "MeasureMaxTakeTimeWithFilter"
+                }
+              },
+              "queryRef": "OperationsByDockingStationsAndSession.MeasureMaxTakeTimeWithFilter",
+              "nativeQueryRef": "Max Time of Take",
+              "displayName": "Max Time of Take"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDockingStationsAndSession"
+                    }
+                  },
+                  "Property": "MeasureMaxReturnTimeWithFilter"
+                }
+              },
+              "queryRef": "OperationsByDockingStationsAndSession.MeasureMaxReturnTimeWithFilter",
+              "nativeQueryRef": "Max Time of Return",
+              "displayName": "Max Time of Return"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDockingStationsAndSession"
+                    }
+                  },
+                  "Property": "MeasureMinTakeTimeWithFilter"
+                }
+              },
+              "queryRef": "OperationsByDockingStationsAndSession.MeasureMinTakeTimeWithFilter",
+              "nativeQueryRef": "Min Time of Take",
+              "displayName": "Min Time of Take"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDockingStationsAndSession"
+                    }
+                  },
+                  "Property": "MeasureMinReturnTimeWithFilter"
+                }
+              },
+              "queryRef": "OperationsByDockingStationsAndSession.MeasureMinReturnTimeWithFilter",
+              "nativeQueryRef": "Min Time of Return",
+              "displayName": "Min Time of Return"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnFormatting": [
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDockingStationsAndSession.StationName"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDockingStationsAndSession.TotalTakeOperationMeasure"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDockingStationsAndSession.MeasureTotalReturnOperationWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDockingStationsAndSession.MeasureSuccessPercentAverageWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDockingStationsAndSession.MeasureReturnSuccessPercentAverageWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDockingStationsAndSession.MeasureTakeTimeAverageWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDockingStationsAndSession.MeasureReturnTimeAverageWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDockingStationsAndSession.MeasureMaxTakeTimeWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDockingStationsAndSession.MeasureMaxReturnTimeWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDockingStationsAndSession.MeasureMinTakeTimeWithFilter"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDockingStationsAndSession.MeasureMinReturnTimeWithFilter"
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "stylePreset": [
+        {
+          "properties": {
+            "name": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Minimal'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "bf416695a0a215b07707",
+        "ordinal": 0,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "TotalReturnOperations"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "f9ff09a64771e1adecd1",
+        "ordinal": 1,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "TotalTakeOperations"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "0237f299e2be7b355150",
+        "ordinal": 2,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "StationName"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "5229e78ec6e7e1522582",
+        "ordinal": 3,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "SuccessReturnOperationsPercent"
+          }
+        },
+        "type": "Advanced",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "o",
+              "Entity": "OperationsByDockingStationsAndSession",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Comparison": {
+                  "ComparisonKind": 0,
+                  "Left": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Source": "o"
+                        }
+                      },
+                      "Property": "SuccessReturnOperationsPercent"
+                    }
+                  },
+                  "Right": {
+                    "Literal": {
+                      "Value": "1L"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User"
+      },
+      {
+        "name": "2d445eb79d02b2a788e0",
+        "ordinal": 4,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "SlicerOperationsByDockingStationsAndSession"
+          }
+        },
+        "type": "Advanced",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "o",
+              "Entity": "OperationsByDockingStationsAndSession",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Comparison": {
+                  "ComparisonKind": 0,
+                  "Left": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Source": "o"
+                        }
+                      },
+                      "Property": "SlicerOperationsByDockingStationsAndSession"
+                    }
+                  },
+                  "Right": {
+                    "Literal": {
+                      "Value": "1L"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User"
+      },
+      {
+        "name": "4444b490d88942e70c8e",
+        "ordinal": 5,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "StationCapacityFilter"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "5fa22756da30b120cba8",
+        "ordinal": 6,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "SuccessTakeOperationsPercent"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "0f9b0f23b8d437c142a4",
+        "ordinal": 7,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "FarmsSiteName"
+              }
+            },
+            "Property": "FarmSiteName"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "ed552e42d03057089680",
+        "ordinal": 8,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "SessionDate"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "4a547dc98040180cee60",
+        "ordinal": 9,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "SessionNumber"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "01d3ff50a47a7ec4050d",
+        "ordinal": 10,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "AverageTimeOfTakeOperationsDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "e7e3e122571edb28403e",
+        "ordinal": 11,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "AverageTimeOfReturnOperationsDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "41c1e65e4061505cc060",
+        "ordinal": 12,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "MaxTimeOfTakeOperationsDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "3150bc8d743438026300",
+        "ordinal": 13,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "MaxTimeOfReturnOperationsDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "a8b0cefe4208e20976e0",
+        "ordinal": 14,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "MinTimeOfReturnOperationsDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "2f4ddc7cde966b006375",
+        "ordinal": 15,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "MinTimeOfTakeOperationsDuration"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "6ed023988d563db860d0",
+        "ordinal": 16,
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "OperationsByDockingStationsAndSession"
+                  }
+                },
+                "Property": "TotalTakeOperations"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "e367ce90c6d4da7369a6",
+        "ordinal": 17,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "MeasureTotalTakeOperationWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "87beb000027566b52ca8",
+        "ordinal": 18,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "MeasureTotalReturnOperationWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "4dbaae3b6077aa78155a",
+        "ordinal": 19,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "MeasureTakeSuccessPercentAverageWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c15813d300e566c4860e",
+        "ordinal": 20,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "MeasureReturnSuccessPercentAverageWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "520faa97c69e0660b6e1",
+        "ordinal": 21,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "MeasureTakeTimeAverageWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "a8c245059056c20d2137",
+        "ordinal": 22,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "MeasureReturnTimeAverageWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "02b3fc3907d1925a9d1b",
+        "ordinal": 23,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "MeasureMaxTakeTimeWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "bdd1e55e1eb084ab73d4",
+        "ordinal": 24,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "MeasureMaxReturnTimeWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c55cfc00902c14d6e17b",
+        "ordinal": 25,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "MeasureMinTakeTimeWithFilter"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "630dfea0b3a501305b36",
+        "ordinal": 26,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDockingStationsAndSession"
+              }
+            },
+            "Property": "MeasureMinReturnTimeWithFilter"
+          }
+        },
+        "type": "Advanced"
+      }
+    ],
+    "filterSortOrder": "Custom"
+  }
+}

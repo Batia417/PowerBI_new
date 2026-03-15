@@ -1,0 +1,22 @@
+table OperationsByAnimalAndSessionEndSessionSelector
+	lineageTag: c31f569e-f0cd-425b-950b-f13554019765
+
+	column EndDateTime
+		formatString: dd/mm/yyyy h
+		lineageTag: c22954d5-6471-456f-969a-2054b10360e8
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [EndDateTime]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	partition OperationsByAnimalAndSessionEndSessionSelector = calculated
+		mode: import
+		source = ```
+				DISTINCT ( SELECTCOLUMNS ( 'OperationsByAnimalAndSession', "EndDateTime", 'OperationsByAnimalAndSession'[SessonDateAndNumberCombined] ) ) 
+				```
+
+	annotation PBI_Id = b1a7b4bd383f49298d1cd1f70e037f89
+

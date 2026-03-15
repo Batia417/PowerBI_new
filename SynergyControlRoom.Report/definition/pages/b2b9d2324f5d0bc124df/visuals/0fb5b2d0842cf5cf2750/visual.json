@@ -1,0 +1,1720 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "0fb5b2d0842cf5cf2750",
+  "position": {
+    "x": 0,
+    "y": 158.05217391304348,
+    "z": 0,
+    "height": 562.08695652173913,
+    "width": 1280,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FarmsSiteName"
+                    }
+                  },
+                  "Property": "FarmSiteName"
+                }
+              },
+              "queryRef": "FarmsSiteName.FarmSiteName",
+              "nativeQueryRef": "Site Name",
+              "displayName": "Site Name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MilkingBySession"
+                    }
+                  },
+                  "Property": "SessionDate"
+                }
+              },
+              "queryRef": "MilkingBySession.SessionDate",
+              "nativeQueryRef": "Date of Session",
+              "displayName": "Date of Session"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsBySession"
+                    }
+                  },
+                  "Property": "SessionNumber"
+                }
+              },
+              "queryRef": "OperationsBySession.SessionNumber",
+              "nativeQueryRef": "Session Number",
+              "displayName": "Session Number"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MilkingBySession"
+                    }
+                  },
+                  "Property": "StartTime"
+                }
+              },
+              "queryRef": "ParlorBySession.StartTime",
+              "nativeQueryRef": "Start Time",
+              "displayName": "Start Time"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MilkingBySession"
+                    }
+                  },
+                  "Property": "EndTime"
+                }
+              },
+              "queryRef": "ParlorBySession.EndTime",
+              "nativeQueryRef": "End Time",
+              "displayName": "End Time"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsBySession"
+                    }
+                  },
+                  "Property": "SuccessAttachmentsPercent"
+                }
+              },
+              "queryRef": "OperationsBySession.SuccessAttachmentsPercent",
+              "nativeQueryRef": "Attach Success Rate",
+              "displayName": "Attach Success Rate"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsBySession"
+                    }
+                  },
+                  "Property": "SuccessBrushesPercent"
+                }
+              },
+              "queryRef": "OperationsBySession.SuccessBrushesPercent",
+              "nativeQueryRef": "Brush Success Rate",
+              "displayName": "Brush Success Rate"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsBySession"
+                    }
+                  },
+                  "Property": "SuccessDipsPercent"
+                }
+              },
+              "queryRef": "OperationsBySession.SuccessDipsPercent",
+              "nativeQueryRef": "Dip Success Rate",
+              "displayName": "Dip Success Rate"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsBySession"
+                    }
+                  },
+                  "Property": "AverageTimeOfAttachDuration"
+                }
+              },
+              "queryRef": "OperationsBySession.AverageTimeOfAttachDuration",
+              "nativeQueryRef": "Average Attach Time1",
+              "displayName": "Average Attach Time"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsBySession"
+                    }
+                  },
+                  "Property": "AverageTimeOfBrushDuration"
+                }
+              },
+              "queryRef": "OperationsBySession.AverageTimeOfBrushDuration",
+              "nativeQueryRef": "Average Brush Time1",
+              "displayName": "Average Brush Time"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsBySession"
+                    }
+                  },
+                  "Property": "AverageTimeOfDipDuration"
+                }
+              },
+              "queryRef": "OperationsBySession.AverageTimeOfDipDuration",
+              "nativeQueryRef": "Average Dip Time1",
+              "displayName": "Average Dip Time"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MilkingBySession"
+                    }
+                  },
+                  "Property": "TotalMilkedCows"
+                }
+              },
+              "queryRef": "MilkingBySession.TotalMilkedCows",
+              "nativeQueryRef": "Number of Cows Milked",
+              "displayName": "Number of Cows Milked"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MilkingBySession"
+                    }
+                  },
+                  "Property": "TotalRoboticMilkedCows"
+                }
+              },
+              "queryRef": "MilkingBySession.TotalRoboticMilkedCows",
+              "nativeQueryRef": "Number of cows attached by robot",
+              "displayName": "Number of cows attached by robot"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MilkingBySession"
+                    }
+                  },
+                  "Property": "TotalNotForRoboticMilkingCows"
+                }
+              },
+              "queryRef": "MilkingBySession.TotalNotForRoboticMilkingCows",
+              "nativeQueryRef": "Code 9",
+              "displayName": "Code 9"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MilkingBySession"
+                    }
+                  },
+                  "Property": "TotalRejectedMilkingCows"
+                }
+              },
+              "queryRef": "MilkingBySession.TotalRejectedMilkingCows",
+              "nativeQueryRef": "Reject Milk",
+              "displayName": "Reject Milk"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MilkingBySession"
+                    }
+                  },
+                  "Property": "TotalEligibleCows"
+                }
+              },
+              "queryRef": "MilkingBySession.TotalEligibleCows",
+              "nativeQueryRef": "Number of Eligible Cows",
+              "displayName": "Number of Eligible Cows"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MilkingBySession"
+                    }
+                  },
+                  "Property": "AutomationPercent"
+                }
+              },
+              "queryRef": "MilkingBySession.AutomationPercent",
+              "nativeQueryRef": "Automation Rate",
+              "displayName": "Automation Rate"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsBySession"
+                    }
+                  },
+                  "Property": "SuccessTakeOperationsPercent"
+                }
+              },
+              "queryRef": "OperationsBySession.SuccessTakeOperationsPercent",
+              "nativeQueryRef": "Tool Take Success Rate",
+              "displayName": "Tool Take Success Rate"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsBySession"
+                    }
+                  },
+                  "Property": "SuccessReturnOperationsPercent"
+                }
+              },
+              "queryRef": "OperationsBySession.SuccessReturnOperationsPercent",
+              "nativeQueryRef": "Tool Return Success Rate1",
+              "displayName": "Tool Return Success Rate"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsBySession"
+                    }
+                  },
+                  "Property": "TotalAttachments"
+                }
+              },
+              "queryRef": "OperationsBySession.TotalAttachments",
+              "nativeQueryRef": "Number of Robotic Attach Actions",
+              "displayName": "Number of Robotic Attach Actions"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsBySession"
+                    }
+                  },
+                  "Property": "TotalBrushes"
+                }
+              },
+              "queryRef": "OperationsBySession.TotalBrushes",
+              "nativeQueryRef": "Number of Robotic Brush Actions",
+              "displayName": "Number of Robotic Brush Actions"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsBySession"
+                    }
+                  },
+                  "Property": "TotalDips"
+                }
+              },
+              "queryRef": "OperationsBySession.TotalDips",
+              "nativeQueryRef": "Number of Robotic Dip Actions",
+              "displayName": "Number of Robotic Dip Actions"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsBySession"
+                    }
+                  },
+                  "Property": "TotalTakeOperations"
+                }
+              },
+              "queryRef": "OperationsBySession.TotalTakeOperations",
+              "nativeQueryRef": "Number of Tool Takes",
+              "displayName": "Number of Tool Takes"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsBySession"
+                    }
+                  },
+                  "Property": "TotalReturnOperations"
+                }
+              },
+              "queryRef": "OperationsBySession.TotalReturnOperations",
+              "nativeQueryRef": "Number of Tool Returns",
+              "displayName": "Number of Tool Returns"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MilkingBySession"
+                    }
+                  },
+                  "Property": "RoboticFirstAttachPercent"
+                }
+              },
+              "queryRef": "MilkingBySession.RoboticFirstAttachPercent",
+              "nativeQueryRef": "First Attach Success",
+              "displayName": "First Attach Success"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MilkingBySession"
+                    }
+                  },
+                  "Property": "RoboticAnyAttachPercent"
+                }
+              },
+              "queryRef": "MilkingBySession.RoboticAnyAttachPercent",
+              "nativeQueryRef": "Final Attach Success",
+              "displayName": "Final Attach Success"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MilkerReplacementBySession"
+                    }
+                  },
+                  "Property": "Milker Replacement"
+                }
+              },
+              "queryRef": "MilkerReplacementBySession.Milker Replacement",
+              "nativeQueryRef": "Milker Replacement"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsBySession"
+                    }
+                  },
+                  "Property": "Robot Shutdown"
+                }
+              },
+              "queryRef": "OperationsBySession.Robot Shutdown",
+              "nativeQueryRef": "Milker Shutdown",
+              "displayName": "Milker Shutdown"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnFormatting": [
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "ParlorBySession.StartTime"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "ParlorBySession.EndTime"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            },
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsBySession.SuccessAttachmentsPercent"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            },
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsBySession.SuccessBrushesPercent"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsBySession.SuccessDipsPercent"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "MilkingBySession.TotalMilkedCows"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "MilkingBySession.TotalNotForRoboticMilkingCows"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "MilkingBySession.TotalRejectedMilkingCows"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "MilkingBySession.TotalEligibleCows"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "MilkingBySession.AutomationPercent"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsBySession.TotalAttachments"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsBySession.TotalBrushes"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            },
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsBySession.TotalDips"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "MilkingBySession.TotalRoboticMilkedCows"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "MilkingBySession.RoboticFirstAttachPercent"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "FarmsSiteName.FarmSiteName"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "MilkingBySession.SessionDate"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsBySession.SessionNumber"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsBySession.AverageTimeOfAttachDuration"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsBySession.AverageTimeOfDipDuration"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsBySession.AverageTimeOfBrushDuration"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsBySession.SuccessTakeOperationsPercent"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsBySession.SuccessReturnOperationsPercent"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsBySession.TotalTakeOperations"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsBySession.TotalReturnOperations"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "MilkingBySession.RoboticAnyAttachPercent"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "MilkerReplacementBySession.Milker Replacement"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsBySession.Robot Shutdown"
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "stylePreset": [
+        {
+          "properties": {
+            "name": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Minimal'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "divider": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "5a306961ddba9f37bb5a",
+        "ordinal": 0,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySession"
+              }
+            },
+            "Property": "SuccessAttachmentsPercent"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "d62e88bdfff1efac00fa",
+        "ordinal": 1,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySession"
+              }
+            },
+            "Property": "SlicerOperationsBySession"
+          }
+        },
+        "type": "Advanced",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "o",
+              "Entity": "OperationsBySession",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Comparison": {
+                  "ComparisonKind": 0,
+                  "Left": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Source": "o"
+                        }
+                      },
+                      "Property": "SlicerOperationsBySession"
+                    }
+                  },
+                  "Right": {
+                    "Literal": {
+                      "Value": "1L"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User"
+      },
+      {
+        "name": "a05b704f32fe7ab982f9",
+        "ordinal": 2,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "MilkingBySession"
+              }
+            },
+            "Property": "AutomationPercent"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "48797059477db6f842b0",
+        "ordinal": 3,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySession"
+              }
+            },
+            "Property": "SuccessBrushesPercent"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "6022dfc59f468a870185",
+        "ordinal": 4,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "MilkingBySession"
+              }
+            },
+            "Property": "TotalNotForRoboticMilkingCows"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "83bb2b0f2c3d8e693be5",
+        "ordinal": 5,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySession"
+              }
+            },
+            "Property": "SessionDate"
+          }
+        },
+        "type": "TopN",
+        "howCreated": "User",
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "ca2060c3d887766c8ce4",
+        "ordinal": 6,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySession"
+              }
+            },
+            "Property": "SuccessDipsPercent"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "bb7c9396f099636fedb4",
+        "ordinal": 7,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "MilkingBySession"
+              }
+            },
+            "Property": "EndTime"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "5d6544d8683e9305bca0",
+        "ordinal": 8,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "MilkingBySession"
+              }
+            },
+            "Property": "RoboticFirstAttachPercent"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "130dae681082b46fa306",
+        "ordinal": 9,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "MilkingBySession"
+              }
+            },
+            "Property": "TotalRoboticMilkedCows"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c9072b0349c2eb856b04",
+        "ordinal": 10,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "MilkingBySession"
+              }
+            },
+            "Property": "TotalMilkedCows"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c471658af9dbc7828861",
+        "ordinal": 11,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "MilkingBySession"
+              }
+            },
+            "Property": "TotalEligibleCows"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "6d02dd6ceaa26cd5dc5b",
+        "ordinal": 12,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySession"
+              }
+            },
+            "Property": "TotalAttachments"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "b3ea951acb0c6e168865",
+        "ordinal": 13,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySession"
+              }
+            },
+            "Property": "TotalBrushes"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "fb839db73335c5685892",
+        "ordinal": 14,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySession"
+              }
+            },
+            "Property": "TotalDips"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "b4445e3fea48adbe679f",
+        "ordinal": 15,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "MilkingBySession"
+              }
+            },
+            "Property": "TotalRejectedMilkingCows"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "faf334f8be9416502b47",
+        "ordinal": 16,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "MilkingBySession"
+              }
+            },
+            "Property": "TotalRoboticAnyAttach"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "fe8d396d98bb3a4985c8",
+        "ordinal": 17,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "MilkingBySession"
+              }
+            },
+            "Property": "StartTime"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "85877ef42b36c7941853",
+        "ordinal": 18,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySession"
+              }
+            },
+            "Property": "SuccessReturnOperationsPercent"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "13ee6a5ce1e9ee1671c3",
+        "ordinal": 19,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySession"
+              }
+            },
+            "Property": "SessionNumber"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "540008e6373d9c26ba4a",
+        "ordinal": 20,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySessionEndSessionSelector"
+              }
+            },
+            "Property": "EndDateTime"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "779fed79d3481c7802da",
+        "ordinal": 21,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySessionEndSessionSelector"
+              }
+            },
+            "Property": "EndDateTime"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "f050f669d12696b27bf3",
+        "ordinal": 22,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySessionEndSessionSelector"
+              }
+            },
+            "Property": "EndDateTime"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "c93b4605e1dd1b9db16d",
+        "ordinal": 23,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySessionEndSessionSelector"
+              }
+            },
+            "Property": "EndDateTime"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "1ee1fd92b7fe591ca165",
+        "ordinal": 24,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "MilkingBySession"
+              }
+            },
+            "Property": "RoboticAnyAttachPercent"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "e1e8f3cb64623102483a",
+        "ordinal": 25,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySession"
+              }
+            },
+            "Property": "Robot Shutdown"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "cb0b1d50307bb69b7db5",
+        "ordinal": 26,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySession"
+              }
+            },
+            "Property": "TotalTakeOperations"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "0d69a2cb9b03003205e9",
+        "ordinal": 27,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySession"
+              }
+            },
+            "Property": "TotalReturnOperations"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c544063021100b66838e",
+        "ordinal": 28,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "FarmsSiteName"
+              }
+            },
+            "Property": "FarmSiteName"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "40c6f4b080b5cb7244c3",
+        "ordinal": 29,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "MilkerReplacementBySession"
+              }
+            },
+            "Property": "Milker Replacement"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "3245b759a0884c910b61",
+        "ordinal": 30,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySession"
+              }
+            },
+            "Property": "AverageTimeOfAttachDuration"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "56ae4480d4b49ca50e0b",
+        "ordinal": 31,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySession"
+              }
+            },
+            "Property": "AverageTimeOfBrushDuration"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "322befe2205a2a0e7cc2",
+        "ordinal": 32,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySession"
+              }
+            },
+            "Property": "AverageTimeOfDipDuration"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "75354edfe81e49e63478",
+        "ordinal": 33,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsBySession"
+              }
+            },
+            "Property": "SuccessTakeOperationsPercent"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "8708d65a9c6dd4d8b2a1",
+        "ordinal": 34,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "MilkingBySession"
+              }
+            },
+            "Property": "SessionDate"
+          }
+        },
+        "type": "Categorical"
+      }
+    ],
+    "filterSortOrder": "Custom"
+  }
+}

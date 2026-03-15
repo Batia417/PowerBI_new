@@ -1,0 +1,206 @@
+table OperationsByAnimalAndSession
+	lineageTag: a832ecdc-a9b2-4789-acb2-156b6a3cb188
+
+	measure SlicerOperationByAnimal =
+			
+			VAR _start = SELECTEDVALUE('OperationsByAnimalAndSessionStartSessionSelector'[StartDateTime])
+			VAR _end = SELECTEDVALUE('OperationsByAnimalAndSessionEndSessionSelector'[EndDateTime])
+			RETURN
+			IF(
+			    ISBLANK(_start) || ISBLANK(_end),
+			    1,
+			    IF(
+			    COUNTROWS(
+			        FILTER(
+			            VALUES('OperationsByAnimalAndSession'[SessonDateAndNumberCombined]),
+			            'OperationsByAnimalAndSession'[SessonDateAndNumberCombined] >= _start &&
+			            'OperationsByAnimalAndSession'[SessonDateAndNumberCombined] <= _end
+			        )
+			    ) > 0, 1, 0)
+			)
+		formatString: 0
+		lineageTag: b2b52343-e8f5-46b4-afec-3c34a7a4f7a4
+
+	column Farm
+		dataType: int64
+		formatString: 0
+		lineageTag: d3a12416-e4b9-4e40-bdb6-451a80642648
+		summarizeBy: none
+		sourceColumn: Farm
+
+		annotation SummarizationSetBy = Automatic
+
+	column SiteId
+		dataType: string
+		lineageTag: c2ce2069-dec8-4bf5-8bc6-6c23e2ef5f86
+		summarizeBy: none
+		sourceColumn: SiteId
+
+		annotation SummarizationSetBy = Automatic
+
+	column SessionDate
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: e49855d5-ccf0-4e20-8188-40bf6b1c8795
+		summarizeBy: none
+		sourceColumn: SessionDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column SessionNumber
+		dataType: double
+		formatString: 0
+		lineageTag: e3fedde4-f4d4-4c4d-96f3-06e17253cb86
+		summarizeBy: none
+		sourceColumn: SessionNumber
+
+		annotation SummarizationSetBy = User
+
+	column AnimalId
+		dataType: int64
+		formatString: 0
+		lineageTag: 6ec09ae3-2120-425c-9d66-c51adda4d166
+		summarizeBy: none
+		sourceColumn: AnimalId
+
+		annotation SummarizationSetBy = User
+
+	column SuccessedBrushes
+		dataType: int64
+		formatString: 0
+		lineageTag: 3710ce9d-ab71-4c37-a298-a0e9d207657b
+		summarizeBy: none
+		sourceColumn: SuccessedBrushes
+
+		annotation SummarizationSetBy = User
+
+	column TotalBrushes
+		dataType: int64
+		formatString: 0
+		lineageTag: 546d33e6-bcbb-4981-a6a9-25a0286d1168
+		summarizeBy: none
+		sourceColumn: TotalBrushes
+
+		annotation SummarizationSetBy = User
+
+	column SuccessedAttachments
+		dataType: int64
+		formatString: 0
+		lineageTag: 87cf6f09-297f-4955-b7a5-bc9ce013ec4b
+		summarizeBy: none
+		sourceColumn: SuccessedAttachments
+
+		annotation SummarizationSetBy = User
+
+	column TotalAttachments
+		dataType: int64
+		formatString: 0
+		lineageTag: ef10316f-5e1a-4044-a3d0-546e5c238bde
+		summarizeBy: none
+		sourceColumn: TotalAttachments
+
+		annotation SummarizationSetBy = User
+
+	column SuccessedDips
+		dataType: int64
+		formatString: 0
+		lineageTag: bd3728c3-ebc5-4614-85b5-14ef40574c24
+		summarizeBy: none
+		sourceColumn: SuccessedDips
+
+		annotation SummarizationSetBy = User
+
+	column TotalDips
+		dataType: int64
+		formatString: 0
+		lineageTag: eccbadd3-552c-4302-b19c-dfa286d16fa6
+		summarizeBy: none
+		sourceColumn: TotalDips
+
+		annotation SummarizationSetBy = User
+
+	column SuccessBrushesPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: d0509ea6-c6b6-4869-83b6-2908e5691c4c
+		summarizeBy: none
+		sourceColumn: SuccessBrushesPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessAttachmentsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 1e97f737-a9d9-48f8-aa96-bdf9e0237842
+		summarizeBy: none
+		sourceColumn: SuccessAttachmentsPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessDipsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: bd5ec306-6c5c-4128-bd06-c61cb57a6078
+		summarizeBy: none
+		sourceColumn: SuccessDipsPercent
+
+		annotation SummarizationSetBy = User
+
+	column FarmSiteKey
+		dataType: string
+		lineageTag: 24b6235f-dea1-4013-8000-f678d7f5a3a7
+		summarizeBy: none
+		sourceColumn: FarmSiteKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column SessonDateAndNumberCombined
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: ce927ddd-64d8-4b3f-8c0f-8793ca2f9df9
+		summarizeBy: none
+		sourceColumn: SessonDateAndNumberCombined
+
+		annotation SummarizationSetBy = Automatic
+
+	partition OperationsByAnimalAndSession = m
+		mode: import
+		source = ```
+				let
+				    Source = LoadTableFromFolder(Environment, "OperationsByAnimalAndSession"),
+				    #"Filtered Rows1" = Table.SelectRows(Source, each ([Farm] <> null)),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Filtered Rows1",{{"Farm", Int64.Type}, {"SiteId", type text}, {"SessionDate", type datetime}, {"SessionNumber", Int64.Type}, {"AnimalId", Int64.Type}, {"SuccessedBrushes", Int64.Type}, {"TotalBrushes", Int64.Type}, {"SuccessedAttachments", Int64.Type}, {"TotalAttachments", Int64.Type}, {"SuccessedDips", Int64.Type}, {"TotalDips", Int64.Type}, {"SuccessBrushesPercent", Int64.Type}, {"SuccessAttachmentsPercent", Int64.Type}, {"SuccessDipsPercent", Int64.Type}}),
+				    #"Added to Column" = Table.TransformColumns(#"Changed Type", {{"SessionNumber", each _ + 1, type number}}),
+				    #"Convert Percent Columns To Decimal" = Table.TransformColumns(
+				        #"Added to Column",
+				        List.Transform(
+				            List.Select(
+				                Table.ColumnNames(#"Added to Column"),
+				                each Text.Contains(_, "Percent")
+				            ),
+				            each { _, 
+				                (value) => if value <> null then value / 100 else null,
+				                type number
+				            }
+				        )
+				    ),
+				    #"Inserted Merged Column" = Table.AddColumn(#"Convert Percent Columns To Decimal", "FarmSiteKey", each Text.Combine({Text.From([Farm]), [SiteId]}, "_"), type text),
+				    
+				    // CHANGED: Referenced #"Inserted Merged Column" instead of #"Convert Percent Columns To Decimal" 
+				    // to keep the FarmSiteKey column in the table.
+				    #"Extracted Date" = Table.TransformColumns(#"Inserted Merged Column",{{"SessionDate", DateTime.Date, type date}}),
+				    
+				    #"Added Custom1" = Table.AddColumn(#"Extracted Date", "SessonDateAndNumberCombined", each #datetime(Date.Year([SessionDate]), Date.Month([SessionDate]), Date.Day([SessionDate]), [SessionNumber],0,0)),
+				    #"Changed Type2" = Table.TransformColumnTypes(#"Added Custom1",{{"SessonDateAndNumberCombined", type datetime}})
+				   
+				in
+				    // CHANGED: Pointing to the final step in the sequence
+				    #"Changed Type2"
+				```
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

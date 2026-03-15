@@ -1,0 +1,1197 @@
+table OperationsByRobotAndLoad
+	lineageTag: 38e93421-65f8-41de-8e8c-8de8b601ec66
+
+	column SuccessedBrushes
+		dataType: int64
+		formatString: 0
+		lineageTag: 0f54cf99-2310-4595-b1ac-0d71164cc684
+		summarizeBy: none
+		sourceColumn: SuccessedBrushes
+
+		annotation SummarizationSetBy = User
+
+	column TotalBrushes
+		dataType: int64
+		formatString: 0
+		lineageTag: 0a77f907-d9b6-40c3-86ee-ecaecc39a913
+		summarizeBy: none
+		sourceColumn: TotalBrushes
+
+		annotation SummarizationSetBy = User
+
+	column SuccessedAttachments
+		dataType: int64
+		formatString: 0
+		lineageTag: bf95a4aa-60ee-4534-997b-2687f8dbc551
+		summarizeBy: none
+		sourceColumn: SuccessedAttachments
+
+		annotation SummarizationSetBy = User
+
+	column TotalAttachments
+		dataType: int64
+		formatString: 0
+		lineageTag: a3461b54-aa2c-4907-990f-d987b1ad7a3a
+		summarizeBy: none
+		sourceColumn: TotalAttachments
+
+		annotation SummarizationSetBy = User
+
+	column SuccessedDips
+		dataType: int64
+		formatString: 0
+		lineageTag: be0a1ff7-932c-4ed0-8c25-7ff0a366caf4
+		summarizeBy: none
+		sourceColumn: SuccessedDips
+
+		annotation SummarizationSetBy = User
+
+	column TotalDips
+		dataType: int64
+		formatString: 0
+		lineageTag: c237cef5-9055-425a-9a6f-32e182681c99
+		summarizeBy: none
+		sourceColumn: TotalDips
+
+		annotation SummarizationSetBy = Automatic
+
+	column SuccessedTakeOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 88e5725f-c4a3-4c52-bc5c-c19dd507ba4f
+		summarizeBy: none
+		sourceColumn: SuccessedTakeOperations
+
+		annotation SummarizationSetBy = User
+
+	column TotalTakeOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 971a5885-515c-44a7-91bf-d0d54537ea83
+		summarizeBy: none
+		sourceColumn: TotalTakeOperations
+
+		annotation SummarizationSetBy = Automatic
+
+	column SuccessedReturnOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 845203cb-d989-4f66-aae1-4ac26e3b62ad
+		summarizeBy: none
+		sourceColumn: SuccessedReturnOperations
+
+		annotation SummarizationSetBy = User
+
+	column TotalReturnOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 5ac35365-eb74-45c7-b0b9-1d94930248f7
+		summarizeBy: none
+		sourceColumn: TotalReturnOperations
+
+		annotation SummarizationSetBy = Automatic
+
+	column SuccessedToolsTakeAndReturn
+		dataType: int64
+		formatString: 0
+		lineageTag: 21561b95-05ac-4383-ab1c-a8f659cb393e
+		summarizeBy: none
+		sourceColumn: SuccessedToolsTakeAndReturn
+
+		annotation SummarizationSetBy = User
+
+	column TotalToolsTakeAndReturn
+		dataType: int64
+		formatString: 0
+		lineageTag: 1f449953-534b-42cf-8aa9-10f32e301d3c
+		summarizeBy: none
+		sourceColumn: TotalToolsTakeAndReturn
+
+		annotation SummarizationSetBy = User
+
+	column SuccessedWashOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 6785839d-427b-44d4-8e7e-e44ea026cbd0
+		summarizeBy: none
+		sourceColumn: SuccessedWashOperations
+
+		annotation SummarizationSetBy = User
+
+	column TotalWashOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 4899d5a0-cd59-4afc-9ec2-c8700339dcd4
+		summarizeBy: none
+		sourceColumn: TotalWashOperations
+
+		annotation SummarizationSetBy = Automatic
+
+	column SuccessedGoingToStallOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: b12bf2e7-5b35-4acd-8147-e4da462cbc4f
+		summarizeBy: none
+		sourceColumn: SuccessedGoingToStallOperations
+
+		annotation SummarizationSetBy = User
+
+	column TotalGoingToStallOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 7ad7abf0-53f9-44c6-bb31-e8199fd9102a
+		summarizeBy: none
+		sourceColumn: TotalGoingToStallOperations
+
+		annotation SummarizationSetBy = Automatic
+
+	column SuccessedGoingToParkingOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 432f51f5-f329-462a-96ba-3acbb1b5a422
+		summarizeBy: none
+		sourceColumn: SuccessedGoingToParkingOperations
+
+		annotation SummarizationSetBy = User
+
+	column TotalGoingToParkingOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 9fd90561-fec6-4dfb-aa27-44b350255ef7
+		summarizeBy: none
+		sourceColumn: TotalGoingToParkingOperations
+
+		annotation SummarizationSetBy = Automatic
+
+	column SuccessedGoingToBrushOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 0a41c7c2-6350-4524-a817-7a07b0feadb3
+		summarizeBy: none
+		sourceColumn: SuccessedGoingToBrushOperations
+
+		annotation SummarizationSetBy = User
+
+	column TotalGoingToBrushOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 4914ffa1-d27b-43da-a79c-da0bd3f86c62
+		summarizeBy: none
+		sourceColumn: TotalGoingToBrushOperations
+
+		annotation SummarizationSetBy = Automatic
+
+	column SuccessedGoingToDipperOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 883049ec-9f9a-49d8-b3ab-c4b7da44e835
+		summarizeBy: none
+		sourceColumn: SuccessedGoingToDipperOperations
+
+		annotation SummarizationSetBy = User
+
+	column TotalGoingToDipperOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: bdf5f1c1-e8d8-4ff7-b353-ad35c3a285f9
+		summarizeBy: none
+		sourceColumn: TotalGoingToDipperOperations
+
+		annotation SummarizationSetBy = Automatic
+
+	column SuccessedGoingToWashOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: a06ebf54-7dfe-4f58-952c-6769f618db6e
+		summarizeBy: none
+		sourceColumn: SuccessedGoingToWashOperations
+
+		annotation SummarizationSetBy = User
+
+	column TotalGoingToWashOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 6b0c11e8-1d5f-443d-83a2-f189540b07ea
+		summarizeBy: none
+		sourceColumn: TotalGoingToWashOperations
+
+		annotation SummarizationSetBy = Automatic
+
+	column TotalGoingToStallStallsTravelled
+		dataType: int64
+		formatString: 0
+		lineageTag: b9d8111e-cb61-478c-873a-5cab0c1e7f45
+		summarizeBy: none
+		sourceColumn: TotalGoingToStallStallsTravelled
+
+		annotation SummarizationSetBy = Automatic
+
+	column TotalGoingToParkingStallsTravelled
+		dataType: int64
+		formatString: 0
+		lineageTag: f094ef67-7d6d-44a7-b3df-b21b1214a82a
+		summarizeBy: none
+		sourceColumn: TotalGoingToParkingStallsTravelled
+
+		annotation SummarizationSetBy = Automatic
+
+	column TotalGoingToBrushStallsTravelled
+		dataType: int64
+		formatString: 0
+		lineageTag: 1315df61-915e-417e-91f7-9605ec8471ef
+		summarizeBy: none
+		sourceColumn: TotalGoingToBrushStallsTravelled
+
+		annotation SummarizationSetBy = Automatic
+
+	column TotalGoingToDipperStallsTravelled
+		dataType: int64
+		formatString: 0
+		lineageTag: a603f9d5-03de-4b14-9b0e-3c8c75bafae6
+		summarizeBy: none
+		sourceColumn: TotalGoingToDipperStallsTravelled
+
+		annotation SummarizationSetBy = Automatic
+
+	column TotalGoingToWashStallsTravelled
+		dataType: int64
+		formatString: 0
+		lineageTag: 19e5d706-26d8-4c7a-b407-2ae7d0405abc
+		summarizeBy: none
+		sourceColumn: TotalGoingToWashStallsTravelled
+
+		annotation SummarizationSetBy = Automatic
+
+	column TotalStallsTravelled
+		dataType: int64
+		formatString: 0
+		lineageTag: 872238e0-5c64-4e6b-9ab5-206f8605f2df
+		summarizeBy: none
+		sourceColumn: TotalStallsTravelled
+
+		annotation SummarizationSetBy = Automatic
+
+	column SuccessedTakeBrusherOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 43c40154-55f3-4102-9780-067ea70d17f7
+		summarizeBy: none
+		sourceColumn: SuccessedTakeBrusherOperations
+
+		annotation SummarizationSetBy = User
+
+	column TotalTakeBrusherOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 66cb0e52-0feb-4005-9485-56b2e50bc27f
+		summarizeBy: none
+		sourceColumn: TotalTakeBrusherOperations
+
+		annotation SummarizationSetBy = User
+
+	column SuccessedReturnBrusherOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 25d31e05-1e6d-4b30-bcc7-458d3fe5be1b
+		summarizeBy: none
+		sourceColumn: SuccessedReturnBrusherOperations
+
+		annotation SummarizationSetBy = User
+
+	column TotalReturnBrusherOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 2a02a050-d736-49e5-abe1-a476f36e56a6
+		summarizeBy: none
+		sourceColumn: TotalReturnBrusherOperations
+
+		annotation SummarizationSetBy = Automatic
+
+	column SuccessedTakeDipperOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 26ab71f1-9fe4-4b14-98d4-f16fbafd2f87
+		summarizeBy: none
+		sourceColumn: SuccessedTakeDipperOperations
+
+		annotation SummarizationSetBy = User
+
+	column TotalTakeDipperOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 15c26445-351a-47bc-a3db-db5998945aa0
+		summarizeBy: none
+		sourceColumn: TotalTakeDipperOperations
+
+		annotation SummarizationSetBy = Automatic
+
+	column SuccessedReturnDipperOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: ea06617d-bc27-4061-9a23-8fb95c0cd53b
+		summarizeBy: none
+		sourceColumn: SuccessedReturnDipperOperations
+
+		annotation SummarizationSetBy = User
+
+	column TotalReturnDipperOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: b25a737b-fa94-4500-8498-48939740a551
+		summarizeBy: none
+		sourceColumn: TotalReturnDipperOperations
+
+		annotation SummarizationSetBy = Automatic
+
+	column SuccessedGoingToOperation
+		dataType: int64
+		formatString: 0
+		lineageTag: 31b54974-baf3-48a1-89f6-4cabcf882e1b
+		summarizeBy: none
+		sourceColumn: SuccessedGoingToOperation
+
+		annotation SummarizationSetBy = User
+
+	column TotalGoingToOperation
+		dataType: int64
+		formatString: 0
+		lineageTag: 264916a0-fbe6-41b3-a89e-0e41623c318b
+		summarizeBy: none
+		sourceColumn: TotalGoingToOperation
+
+		annotation SummarizationSetBy = Automatic
+
+	column TotalHomingOperation
+		dataType: int64
+		formatString: 0
+		lineageTag: a6168e56-7d34-4d4f-b4eb-f6c9c6b1344e
+		summarizeBy: none
+		sourceColumn: TotalHomingOperation
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsRobotShutdown
+		dataType: int64
+		formatString: 0
+		lineageTag: 396cea08-7304-4d94-b409-e3370245503f
+		summarizeBy: none
+		sourceColumn: IsRobotShutdown
+
+		annotation SummarizationSetBy = Automatic
+
+	column Farm
+		dataType: int64
+		formatString: 0
+		lineageTag: 11a324c6-67b1-46b2-84f3-3b1226dca530
+		summarizeBy: none
+		sourceColumn: Farm
+
+		annotation SummarizationSetBy = Automatic
+
+	column SiteId
+		dataType: string
+		lineageTag: c6f42d0b-0a38-49e5-b84b-2665116fff14
+		summarizeBy: none
+		sourceColumn: SiteId
+
+		annotation SummarizationSetBy = Automatic
+
+	column RobotSerialNumber
+		dataType: double
+		formatString: 0
+		lineageTag: 078e09f1-e8ce-4c63-b2cb-faf8e65688af
+		summarizeBy: none
+		sourceColumn: RobotSerialNumber
+
+		annotation SummarizationSetBy = User
+
+	column SessionDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 7043a681-9ed5-4468-9482-4f0a47da732c
+		summarizeBy: none
+		sourceColumn: SessionDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column SessionNumber
+		dataType: double
+		formatString: 0
+		lineageTag: 6ef94c29-72d3-4d2d-be79-79f4e77a2ef9
+		summarizeBy: none
+		sourceColumn: SessionNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column PlatformNumber
+		dataType: int64
+		formatString: 0
+		lineageTag: c232a84b-fe66-4f87-a62d-bc0876897dee
+		summarizeBy: none
+		sourceColumn: PlatformNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column LoadNumber
+		dataType: int64
+		formatString: 0
+		lineageTag: 7060b8de-3449-4669-b39d-58b0226c4177
+		summarizeBy: none
+		sourceColumn: LoadNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column RobotName
+		dataType: string
+		lineageTag: b796b171-7f6c-4967-b760-0580d0acde63
+		summarizeBy: none
+		sourceColumn: RobotName
+
+		annotation SummarizationSetBy = Automatic
+
+	column SuccessBrushesPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 44370fe2-ca9e-4708-bab8-26e1f33a3135
+		summarizeBy: none
+		sourceColumn: SuccessBrushesPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessAttachmentsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: b1425f78-b68c-4bbb-b6e3-89b095480654
+		summarizeBy: none
+		sourceColumn: SuccessAttachmentsPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessDipsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 7175aac5-67b6-49d8-ab7e-c428158442a8
+		summarizeBy: none
+		sourceColumn: SuccessDipsPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessTakeBrusherPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: f01c93e1-7bad-48a0-80db-1105b3afd819
+		summarizeBy: none
+		sourceColumn: SuccessTakeBrusherPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessReturnBrusherPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 03b36cf3-9fea-4568-88f6-344c191651d9
+		summarizeBy: none
+		sourceColumn: SuccessReturnBrusherPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessTakeDipperPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 498e7717-696f-4683-bb98-010038bf0d0a
+		summarizeBy: none
+		sourceColumn: SuccessTakeDipperPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessReturnDipperPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 993ee1ca-9783-4ca4-8b92-fb821477cee2
+		summarizeBy: none
+		sourceColumn: SuccessReturnDipperPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessTakeOperationsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: c7d7ddf9-752c-42ec-b767-ed33e1b4f1b8
+		summarizeBy: none
+		sourceColumn: SuccessTakeOperationsPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessReturnOperationsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 0036bbff-c5da-4585-9d0e-0668e07d6583
+		summarizeBy: none
+		sourceColumn: SuccessReturnOperationsPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessToolTakeAndReturnPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: dc660018-2fc9-4727-9e53-f767ed747c9b
+		summarizeBy: none
+		sourceColumn: SuccessToolTakeAndReturnPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessWashOperationsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: d8bda35e-6cdf-443d-b8a5-32b003b55ab8
+		summarizeBy: none
+		sourceColumn: SuccessWashOperationsPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessGoingToStallOperationsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 23e058fa-d762-4a4b-bc87-b8a2e325ad64
+		summarizeBy: none
+		sourceColumn: SuccessGoingToStallOperationsPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessGoingToParkingOperationsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 97c1f3e4-f025-46c2-8831-55553ec2e435
+		summarizeBy: none
+		sourceColumn: SuccessGoingToParkingOperationsPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessGoingToBrushOperationsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: b09c36c8-3cd5-4d79-8160-58dda5039955
+		summarizeBy: none
+		sourceColumn: SuccessGoingToBrushOperationsPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessGoingToDipperOperationsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 5b9da9ef-d34a-4eaf-ba64-a92d44789565
+		summarizeBy: none
+		sourceColumn: SuccessGoingToDipperOperationsPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessGoingToWashOperationsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 107369cb-452a-421b-a533-382dca1379bc
+		summarizeBy: none
+		sourceColumn: SuccessGoingToWashOperationsPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessGoingToOperationsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 849597d7-09b6-465d-a2d8-fd3ed9489be2
+		summarizeBy: none
+		sourceColumn: SuccessGoingToOperationsPercent
+
+		annotation SummarizationSetBy = User
+
+	column FarmSiteKey
+		dataType: string
+		lineageTag: 8ea44d3a-4d12-4085-8366-6541daedb44f
+		summarizeBy: none
+		sourceColumn: FarmSiteKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column AverageTimeOfBrushDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 4b719a49-260b-4c29-b6c5-f3373e5665e9
+		summarizeBy: none
+		sourceColumn: AverageTimeOfBrushDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MinTimeOfBrushDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 1db11c21-e61c-4c91-a05d-7065e357386f
+		summarizeBy: none
+		sourceColumn: MinTimeOfBrushDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MaxTimeOfBrushDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: b216a945-ea5c-4187-9a0c-4480aed4f88e
+		summarizeBy: none
+		sourceColumn: MaxTimeOfBrushDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column AverageTimeOfAttachDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 32237960-0ffa-4b68-bf2b-e741fadb3445
+		summarizeBy: none
+		sourceColumn: AverageTimeOfAttachDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MinTimeOfAttachDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 306748fe-69e4-4438-8270-f74c8221bf7f
+		summarizeBy: none
+		sourceColumn: MinTimeOfAttachDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MaxTimeOfAttachDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 818d9ae2-9675-44a8-a0b1-219e9df3be42
+		summarizeBy: none
+		sourceColumn: MaxTimeOfAttachDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column AverageTimeOfDipDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: a2cc4c49-afd6-48b1-974a-8358956536dc
+		summarizeBy: none
+		sourceColumn: AverageTimeOfDipDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MinTimeOfDipDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 471a9a7e-b378-4afb-bbac-b7643078ccc6
+		summarizeBy: none
+		sourceColumn: MinTimeOfDipDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MaxTimeOfDipDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 61ae5742-658b-4279-ba05-1a6d11ebd869
+		summarizeBy: none
+		sourceColumn: MaxTimeOfDipDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column AverageTimeOfTakeBrusherOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: c4b52fa1-7948-4c44-a61a-7b4c66a487bb
+		summarizeBy: none
+		sourceColumn: AverageTimeOfTakeBrusherOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MinTimeOfTakeBrusherOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: fd52d72b-795a-4321-bb7d-5170f67f9a6d
+		summarizeBy: none
+		sourceColumn: MinTimeOfTakeBrusherOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MaxTimeOfTakeBrusherOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 0900f689-df04-4691-a741-c2d7513c42e4
+		summarizeBy: none
+		sourceColumn: MaxTimeOfTakeBrusherOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column AverageTimeOfReturnBrusherOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: ce398e99-45b0-4e0b-a778-ddbde2e0d307
+		summarizeBy: none
+		sourceColumn: AverageTimeOfReturnBrusherOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MinTimeOfReturnBrusherOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: ddf6960d-9fc4-4027-83a5-5529c20dd128
+		summarizeBy: none
+		sourceColumn: MinTimeOfReturnBrusherOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MaxTimeOfReturnBrusherOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 8e6e9e63-dc6f-448c-9bbf-c03d544fd432
+		summarizeBy: none
+		sourceColumn: MaxTimeOfReturnBrusherOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column AverageTimeOfTakeDipperOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 2d0b4b1b-4d75-4416-9486-d8fe49b5e502
+		summarizeBy: none
+		sourceColumn: AverageTimeOfTakeDipperOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MinTimeOfTakeDipperOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: bf876fc2-db08-47f4-add2-4ea8f3858299
+		summarizeBy: none
+		sourceColumn: MinTimeOfTakeDipperOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MaxTimeOfTakeDipperOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 93988ed2-2e39-4cb3-bdee-3f72d499062f
+		summarizeBy: none
+		sourceColumn: MaxTimeOfTakeDipperOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column AverageTimeOfReturnDipperOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: f2809b29-9944-4640-adaa-db6a2e1461b3
+		summarizeBy: none
+		sourceColumn: AverageTimeOfReturnDipperOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MinTimeOfReturnDipperOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 40c07041-1079-45ca-a722-45082b6ca643
+		summarizeBy: none
+		sourceColumn: MinTimeOfReturnDipperOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MaxTimeOfReturnDipperOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: bc051b58-9189-49c9-851b-602bb56e9b4f
+		summarizeBy: none
+		sourceColumn: MaxTimeOfReturnDipperOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column AverageTimeOfTakeOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: c33c2013-a43c-412a-9bf2-d6d7cb9cd6ff
+		summarizeBy: none
+		sourceColumn: AverageTimeOfTakeOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MinTimeOfTakeOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: dfd75268-a2e6-4e3b-8bf1-cf16dd0b0e61
+		summarizeBy: none
+		sourceColumn: MinTimeOfTakeOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MaxTimeOfTakeOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 191863c3-deb8-4359-b2bf-8aea2eec99cb
+		summarizeBy: none
+		sourceColumn: MaxTimeOfTakeOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column AverageTimeOfReturnOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 6f02463e-df6b-4c1d-adfb-60a27f551e13
+		summarizeBy: none
+		sourceColumn: AverageTimeOfReturnOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MinTimeOfReturnOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: d99f4b1c-d8cc-4ba7-aedc-dbfd7e5c98bd
+		summarizeBy: none
+		sourceColumn: MinTimeOfReturnOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MaxTimeOfReturnOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: c599c9c6-e913-4293-a46f-6bb634a3d664
+		summarizeBy: none
+		sourceColumn: MaxTimeOfReturnOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column AverageTimeOfToolsTakeAndReturnDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: ad25faa8-8791-4bdb-a01a-49da2f4646ce
+		summarizeBy: none
+		sourceColumn: AverageTimeOfToolsTakeAndReturnDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MinTimeOfToolsTakeAndReturnDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: e8e06c76-0168-4ef1-9e51-421455770574
+		summarizeBy: none
+		sourceColumn: MinTimeOfToolsTakeAndReturnDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MaxTimeOfToolsTakeAndReturnDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 72895fe3-122c-4db3-8937-a3b57a53628a
+		summarizeBy: none
+		sourceColumn: MaxTimeOfToolsTakeAndReturnDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column TotalGoingToStallTimeDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: c11a3da2-93b3-42d7-ba52-925933adc18b
+		summarizeBy: none
+		sourceColumn: TotalGoingToStallTimeDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column TotalGoingToParkingTimeDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 2b35f4fc-45a6-4455-99be-6c81a07c618d
+		summarizeBy: none
+		sourceColumn: TotalGoingToParkingTimeDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column TotalGoingToBrushTimeDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: a57ac0be-6fab-4425-9fdd-9681f48c824b
+		summarizeBy: none
+		sourceColumn: TotalGoingToBrushTimeDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column TotalGoingToDipperTimeDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: cc67707b-7868-4a98-9eff-8e87385eb3ca
+		summarizeBy: none
+		sourceColumn: TotalGoingToDipperTimeDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column TotalGoingToWashTimeDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: f7a31e02-3875-46a2-a535-1fc51d7b0b70
+		summarizeBy: none
+		sourceColumn: TotalGoingToWashTimeDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column TotalGoingToOperationTimeDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: df1aa0a7-3d94-42ae-9343-6a3079da159b
+		summarizeBy: none
+		sourceColumn: TotalGoingToOperationTimeDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	partition OperationsByRobotAndLoad = m
+		mode: import
+		source = ```
+				let
+				    Source = LoadTableFromFolder(Environment, "OperationsByRobotAndLoad"),
+				    #"Filtered Rows1" = Table.SelectRows(Source, each ([Farm] <> null)),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Filtered Rows1",{{"Farm", Int64.Type}, {"SiteId", type text}, {"RobotSerialNumber", type number}, {"SessionDate", type datetime}, {"SessionNumber", Int64.Type}, {"PlatformNumber", Int64.Type}, {"LoadNumber", Int64.Type}, {"RobotName", type text}, {"SuccessedBrushes", Int64.Type}, {"TotalBrushes", Int64.Type}, {"SuccessedAttachments", Int64.Type}, {"TotalAttachments", Int64.Type}, {"SuccessedDips", Int64.Type}, {"TotalDips", Int64.Type}, {"AverageTimeOfBrushInMs", Int64.Type}, {"MinTimeOfBrushInMs", Int64.Type}, {"MaxTimeOfBrushInMs", Int64.Type}, {"AverageTimeOfAttachInMs", Int64.Type}, {"MinTimeOfAttachInMs", Int64.Type}, {"MaxTimeOfAttachInMs", Int64.Type}, {"AverageTimeOfDipInMs", Int64.Type}, {"MinTimeOfDipInMs", Int64.Type}, {"MaxTimeOfDipInMs", Int64.Type}, {"SuccessedTakeBrusherOperations", Int64.Type}, {"TotalTakeBrusherOperations", Int64.Type}, {"AverageTimeOfTakeBrusherOperationsInMs", Int64.Type}, {"MinTimeOfTakeBrusherOperationsInMs", Int64.Type}, {"MaxTimeOfTakeBrusherOperationsInMs", Int64.Type}, {"SuccessedReturnBrusherOperations", Int64.Type}, {"TotalReturnBrusherOperations", Int64.Type}, {"AverageTimeOfReturnBrusherOperationsInMs", Int64.Type}, {"MinTimeOfReturnBrusherOperationsInMs", Int64.Type}, {"MaxTimeOfReturnBrusherOperationsInMs", Int64.Type}, {"SuccessedTakeDipperOperations", Int64.Type}, {"TotalTakeDipperOperations", Int64.Type}, {"AverageTimeOfTakeDipperOperationsInMs", Int64.Type}, {"MinTimeOfTakeDipperOperationsInMs", Int64.Type}, {"MaxTimeOfTakeDipperOperationsInMs", Int64.Type}, {"SuccessedReturnDipperOperations", Int64.Type}, {"TotalReturnDipperOperations", Int64.Type}, {"AverageTimeOfReturnDipperOperationsInMs", Int64.Type}, {"MinTimeOfReturnDipperOperationsInMs", Int64.Type}, {"MaxTimeOfReturnDipperOperationsInMs", Int64.Type}, {"SuccessedTakeOperations", Int64.Type}, {"TotalTakeOperations", Int64.Type}, {"SuccessedReturnOperations", Int64.Type}, {"TotalReturnOperations", Int64.Type}, {"AverageTimeOfTakeOperationsInMs", Int64.Type}, {"MinTimeOfTakeOperationsInMs", Int64.Type}, {"MaxTimeOfTakeOperationsInMs", Int64.Type}, {"AverageTimeOfReturnOperationsInMs", Int64.Type}, {"MinTimeOfReturnOperationsInMs", Int64.Type}, {"MaxTimeOfReturnOperationsInMs", Int64.Type}, {"SuccessedToolsTakeAndReturn", Int64.Type}, {"TotalToolsTakeAndReturn", Int64.Type}, {"AverageTimeOfToolsTakeAndReturnInMs", Int64.Type}, {"MinTimeOfToolsTakeAndReturnInMs", Int64.Type}, {"MaxTimeOfToolsTakeAndReturnInMs", Int64.Type}, {"SuccessedWashOperations", Int64.Type}, {"TotalWashOperations", Int64.Type}, {"SuccessedGoingToStallOperations", Int64.Type}, {"TotalGoingToStallOperations", Int64.Type}, {"SuccessedGoingToParkingOperations", Int64.Type}, {"TotalGoingToParkingOperations", Int64.Type}, {"SuccessedGoingToBrushOperations", Int64.Type}, {"TotalGoingToBrushOperations", Int64.Type}, {"SuccessedGoingToDipperOperations", Int64.Type}, {"TotalGoingToDipperOperations", Int64.Type}, {"SuccessedGoingToWashOperations", Int64.Type}, {"TotalGoingToWashOperations", Int64.Type}, {"SuccessedGoingToOperation", Int64.Type}, {"TotalGoingToOperation", Int64.Type}, {"TotalGoingToStallStallsTravelled", Int64.Type}, {"TotalGoingToParkingStallsTravelled", Int64.Type}, {"TotalGoingToBrushStallsTravelled", Int64.Type}, {"TotalGoingToDipperStallsTravelled", Int64.Type}, {"TotalGoingToWashStallsTravelled", Int64.Type}, {"TotalStallsTravelled", Int64.Type}, {"TotalGoingToStallTimeInMs", Int64.Type}, {"TotalGoingToParkingTimeInMs", Int64.Type}, {"TotalGoingToBrushTimeInMs", Int64.Type}, {"TotalGoingToDipperTimeInMs", Int64.Type}, {"TotalGoingToWashTimeInMs", Int64.Type}, {"TotalGoingToOperationTimeInMs", Int64.Type}, {"TotalHomingOperation", Int64.Type}, {"SuccessBrushesPercent", type number}, {"SuccessAttachmentsPercent", type number}, {"SuccessDipsPercent", type number}, {"SuccessTakeBrusherPercent", Int64.Type}, {"SuccessReturnBrusherPercent", Int64.Type}, {"SuccessTakeDipperPercent", Int64.Type}, {"SuccessReturnDipperPercent", Int64.Type}, {"SuccessTakeOperationsPercent", type number}, {"SuccessReturnOperationsPercent", Int64.Type}, {"SuccessToolTakeAndReturnPercent", type number}, {"SuccessWashOperationsPercent", Int64.Type}, {"SuccessGoingToStallOperationsPercent", type number}, {"SuccessGoingToParkingOperationsPercent", Int64.Type}, {"SuccessGoingToBrushOperationsPercent", type number}, {"SuccessGoingToDipperOperationsPercent", type number}, {"SuccessGoingToWashOperationsPercent", Int64.Type}, {"SuccessGoingToOperationsPercent", type number}, {"IsRobotShutdown", Int64.Type}}),
+				    #"Added to Column" = Table.TransformColumns(#"Changed Type", {{"SessionNumber", each _ + 1, type number}}),
+				    #"Filtered Rows" = Table.SelectRows(#"Added to Column", each ([Farm] <> null) and ([RobotSerialNumber] <> 0)),
+				    #"Convert Ms Columns To Duration" = Table.TransformColumns(
+				    #"Filtered Rows",
+				    List.Transform(
+				        List.Select(
+				            Table.ColumnNames(#"Filtered Rows"),
+				            each Text.Contains(_, "Ms")        // find all columns with "Ms" in name
+				        ),
+				        each { _, 
+				            (value) => if value <> null then #duration(0,0,0, value / 1000) else null,
+				            type duration
+				        }
+				    )
+				    ),
+				    #"Rename Ms to Duration" = Table.TransformColumnNames(#"Convert Ms Columns To Duration", each Text.Replace(_, "InMs", "Duration")),
+				    #"Convert Percent Columns To Decimal" = Table.TransformColumns(
+				        #"Rename Ms to Duration",
+				        List.Transform(
+				            List.Select(
+				                Table.ColumnNames(#"Rename Ms to Duration"),
+				                each Text.Contains(_, "Percent")        // find all columns with "Ms" in name
+				            ),
+				            each { _, 
+				                (value) => if value <> null then value / 100 else null,
+				                type number
+				            }
+				        )
+				    ),
+				    #"Inserted Merged Column" = Table.AddColumn(#"Convert Percent Columns To Decimal", "FarmSiteKey", each Text.Combine({Text.From([Farm]), [SiteId]}, "_"), type text)
+				in
+				    #"Inserted Merged Column"
+				```
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

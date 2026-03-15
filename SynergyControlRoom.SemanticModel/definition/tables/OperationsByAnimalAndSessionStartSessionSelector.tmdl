@@ -1,0 +1,22 @@
+table OperationsByAnimalAndSessionStartSessionSelector
+	lineageTag: faa30e87-9d80-4f3b-9e98-a38c7249b5ce
+
+	column StartDateTime
+		formatString: dd/mm/yyyy h
+		lineageTag: 8ecc9f06-ae77-427c-be04-cd65738ff11b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [StartDateTime]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	partition OperationsByAnimalAndSessionStartSessionSelector = calculated
+		mode: import
+		source = ```
+				DISTINCT ( SELECTCOLUMNS ( 'OperationsByAnimalAndSession', "StartDateTime", 'OperationsByAnimalAndSession'[SessonDateAndNumberCombined] ) ) 
+				```
+
+	annotation PBI_Id = 4b697b4d4504482287408c2a761510f2
+

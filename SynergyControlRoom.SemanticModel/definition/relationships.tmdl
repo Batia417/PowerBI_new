@@ -1,0 +1,60 @@
+relationship 21753370-1007-16a7-7c90-08d6674bee0c
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: MilkingBySession.Key
+	toColumn: OperationsBySession.Key
+
+relationship d413bcfa-40bd-a6fb-2f97-ecd5eb6b5b6c
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: MilkerReplacementBySession.Key
+	toColumn: MilkingBySession.Key
+
+relationship AutoDetected_0cbeb556-4692-4a7b-8b2e-3054e60331d5
+	fromColumn: OperationsByDockingStationsAndSession.FarmSiteKey
+	toColumn: FarmsSiteName.FarmSiteKey
+
+relationship AutoDetected_7f9f92a7-64e7-44b3-b00b-59676b9f571d
+	fromColumn: OperationsByMilkStallAndSession.FarmSiteKey
+	toColumn: FarmsSiteName.FarmSiteKey
+
+relationship AutoDetected_8b325535-5573-4894-9cd4-50e29e4de374
+	fromColumn: MilkingByLoad.FarmSiteKey
+	toColumn: FarmsSiteName.FarmSiteKey
+
+relationship AutoDetected_dd2dbad1-7d8b-40e5-84ba-c6ab30fd13a9
+	fromColumn: MilkingBySession.FarmSiteKey
+	toColumn: FarmsSiteName.FarmSiteKey
+
+relationship AutoDetected_5db70c79-3652-4086-aae6-4a1c81187261
+	fromColumn: OperationsByRobotAndLoad.FarmSiteKey
+	toColumn: FarmsSiteName.FarmSiteKey
+
+relationship AutoDetected_cdab8d40-c37b-43cf-86c6-7cdc732c8bfb
+	fromColumn: OperationsByRobotAndSession.FarmSiteKey
+	toColumn: FarmsSiteName.FarmSiteKey
+
+relationship AutoDetected_daf8c5d4-633c-4605-91a7-00d5b9635454
+	fromColumn: OperationsByWashStationsAndSession.FarmSiteKey
+	toColumn: FarmsSiteName.FarmSiteKey
+
+relationship AutoDetected_d6079fc4-ee06-47ac-8a73-3feea1a10c53
+	fromColumn: OperationsByAttach.FarmSiteKey
+	toColumn: FarmsSiteName.FarmSiteKey
+
+relationship AutoDetected_1c984c9b-1618-48d3-954b-2a1a2badd7b0
+	fromColumn: OperationsByBrush.FarmSiteKey
+	toColumn: FarmsSiteName.FarmSiteKey
+
+relationship AutoDetected_b3c9ae77-bc2a-4513-8a36-559060b45bad
+	fromColumn: OperationsByDip.FarmSiteKey
+	toColumn: FarmsSiteName.FarmSiteKey
+
+relationship AutoDetected_e82de487-696c-44d6-bcee-c3b29e546c1a
+	fromColumn: OperationsByAnimalAndSession.FarmSiteKey
+	toColumn: FarmsSiteName.FarmSiteKey
+
+relationship AutoDetected_40be2575-a292-49c5-a411-3d30072f7bc0
+	fromColumn: OperationsByAnimalAndDay.FarmSiteKey
+	toColumn: FarmsSiteName.FarmSiteKey
+

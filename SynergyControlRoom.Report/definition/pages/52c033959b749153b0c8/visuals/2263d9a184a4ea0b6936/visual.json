@@ -1,0 +1,1628 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "2263d9a184a4ea0b6936",
+  "position": {
+    "x": 0,
+    "y": 90.769230769230759,
+    "z": 0,
+    "height": 629.23076923076917,
+    "width": 1215.3846153846152,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "SessionDate"
+                }
+              },
+              "queryRef": "OperationsByDip.SessionDate",
+              "nativeQueryRef": "Session Start Date",
+              "displayName": "Session Start Date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "SessionNumber"
+                }
+              },
+              "queryRef": "OperationsByDip.SessionNumber",
+              "nativeQueryRef": "Session Number",
+              "displayName": "Session Number"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FarmsSiteName"
+                    }
+                  },
+                  "Property": "FarmSiteName"
+                }
+              },
+              "queryRef": "FarmsSiteName.FarmSiteName",
+              "nativeQueryRef": "Site Name",
+              "displayName": "Site Name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "LocationId"
+                }
+              },
+              "queryRef": "OperationsByDip.LocationId",
+              "nativeQueryRef": "Stall Number",
+              "displayName": "Stall Number"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "RobotName"
+                }
+              },
+              "queryRef": "OperationsByDip.RobotName",
+              "nativeQueryRef": "Robot Role",
+              "displayName": "Robot Role"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "RobotSerialNumber"
+                }
+              },
+              "queryRef": "OperationsByDip.RobotSerialNumber",
+              "nativeQueryRef": "Robot Serial Number",
+              "displayName": "Robot Serial Number"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "AnimalId"
+                }
+              },
+              "queryRef": "OperationsByDip.AnimalId",
+              "nativeQueryRef": "Animal ID",
+              "displayName": "Animal ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "Dip Task Result"
+                }
+              },
+              "queryRef": "OperationsByDip.Dip Task Result",
+              "nativeQueryRef": "Dip Task Result"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "Failure Reason"
+                }
+              },
+              "queryRef": "OperationsByDip.Failure Reason",
+              "nativeQueryRef": "Task Failure Reason",
+              "displayName": "Task Failure Reason"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "StartTimeInRobot"
+                }
+              },
+              "queryRef": "OperationsByDip.StartTimeInRobot",
+              "nativeQueryRef": "Robot Task Start Time",
+              "displayName": "Robot Task Start Time"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "EndTimeInRobot"
+                }
+              },
+              "queryRef": "OperationsByDip.EndTimeInRobot",
+              "nativeQueryRef": "Robot Task End Time",
+              "displayName": "Robot Task End Time"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "TaskId"
+                }
+              },
+              "queryRef": "OperationsByDip.TaskId",
+              "nativeQueryRef": "Task ID",
+              "displayName": "Task ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "Cups Location"
+                }
+              },
+              "queryRef": "OperationsByDip.Cups Location",
+              "nativeQueryRef": "Cups Location1"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "Udder Data"
+                }
+              },
+              "queryRef": "OperationsByDip.Udder Data",
+              "nativeQueryRef": "Udder Data1"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "TimeToCupsLearningEndDuration"
+                }
+              },
+              "queryRef": "OperationsByDip.TimeToCupsLearningEndDuration",
+              "nativeQueryRef": "Learn Cups End Time",
+              "displayName": "Learn Cups End Time"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "TimeToCameraWashEndDuration"
+                }
+              },
+              "queryRef": "OperationsByDip.TimeToCameraWashEndDuration",
+              "nativeQueryRef": "Wash Camera End Time",
+              "displayName": "Wash Camera End Time"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "TimeToUdderLearningEndDuration"
+                }
+              },
+              "queryRef": "OperationsByDip.TimeToUdderLearningEndDuration",
+              "nativeQueryRef": "Learn Udder End Time",
+              "displayName": "Learn Udder End Time"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "Udder Learining End State"
+                }
+              },
+              "queryRef": "OperationsByDip.Udder Learining End State",
+              "nativeQueryRef": "Learn Udder End State",
+              "displayName": "Learn Udder End State"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "FirstCuppingTimeToDipEndDuration"
+                }
+              },
+              "queryRef": "OperationsByDip.FirstCuppingTimeToDipEndDuration",
+              "nativeQueryRef": "Time of first teat dip",
+              "displayName": "Time of first teat dip"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "SecondCuppingTimeToDipEndDuration"
+                }
+              },
+              "queryRef": "OperationsByDip.SecondCuppingTimeToDipEndDuration",
+              "nativeQueryRef": "Time of second teat dip",
+              "displayName": "Time of second teat dip"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "ThirdCuppingTimeToDipEndDuration"
+                }
+              },
+              "queryRef": "OperationsByDip.ThirdCuppingTimeToDipEndDuration",
+              "nativeQueryRef": "Time of third teat dip",
+              "displayName": "Time of third teat dip"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "FourthCuppingTimeToDipEndDuration"
+                }
+              },
+              "queryRef": "OperationsByDip.FourthCuppingTimeToDipEndDuration",
+              "nativeQueryRef": "Time of fourth teat dip",
+              "displayName": "Time of fourth teat dip"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "Teat of first dip"
+                }
+              },
+              "queryRef": "OperationsByDip.Teat of first dip",
+              "nativeQueryRef": "Teat of first dip"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "Teat of second dip"
+                }
+              },
+              "queryRef": "OperationsByDip.Teat of second dip",
+              "nativeQueryRef": "Teat of second dip"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "Teat of third dip"
+                }
+              },
+              "queryRef": "OperationsByDip.Teat of third dip",
+              "nativeQueryRef": "Teat of third dip"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "Teat of fourth dip"
+                }
+              },
+              "queryRef": "OperationsByDip.Teat of fourth dip",
+              "nativeQueryRef": "Teat of fourth dip"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "TimeToMotionErrorDuration"
+                }
+              },
+              "queryRef": "OperationsByDip.TimeToMotionErrorDuration",
+              "nativeQueryRef": "Time of motion error",
+              "displayName": "Time of motion error"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "MotionErrorType"
+                }
+              },
+              "queryRef": "OperationsByDip.MotionErrorType",
+              "nativeQueryRef": "Number of motion error",
+              "displayName": "Number of motion error"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "Type of Motion Error"
+                }
+              },
+              "queryRef": "OperationsByDip.Type of Motion Error",
+              "nativeQueryRef": "Type of motion error",
+              "displayName": "Type of motion error"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "OperationsByDip"
+                    }
+                  },
+                  "Property": "Fold Arm status"
+                }
+              },
+              "queryRef": "OperationsByDip.Fold Arm status",
+              "nativeQueryRef": "Fold Arm status"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "OperationsByDip"
+                  }
+                },
+                "Property": "RobotSerialNumber"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnFormatting": [
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.SessionDate"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "FarmsSiteName.FarmSiteName"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.LocationId"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.RobotName"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.RobotSerialNumber"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.AnimalId"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.Failure Reason"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.TaskId"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.StartTimeInRobot"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.EndTimeInRobot"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.TimeToCameraWashEndDuration"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.TimeToCupsLearningEndDuration"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.TimeToUdderLearningEndDuration"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.FirstCuppingTimeToDipEndDuration"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.SecondCuppingTimeToDipEndDuration"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.ThirdCuppingTimeToDipEndDuration"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.FourthCuppingTimeToDipEndDuration"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.TimeToMotionErrorDuration"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.Fold Arm status"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.Type of Motion Error"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.Dip Task Result"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.Cups Location"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.Udder Data"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.Teat of first dip"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.Teat of second dip"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.Teat of fourth dip"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.Teat of third dip"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.MotionErrorType"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "OperationsByDip.Udder Learining End State"
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "c3bcbaa6020731690b02",
+        "ordinal": 0,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "AnimalId"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c75e32bb8872ae03c130",
+        "ordinal": 1,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "Cups Location"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "0c89338400a453c9bc33",
+        "ordinal": 2,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "SlicerSessionFilterByOperationsByDip"
+          }
+        },
+        "type": "Advanced",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "o",
+              "Entity": "OperationsByDip",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Comparison": {
+                  "ComparisonKind": 0,
+                  "Left": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Source": "o"
+                        }
+                      },
+                      "Property": "SlicerSessionFilterByOperationsByDip"
+                    }
+                  },
+                  "Right": {
+                    "Literal": {
+                      "Value": "1L"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User"
+      },
+      {
+        "name": "525ea1aba42416816589",
+        "ordinal": 3,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "Dip Task Result"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "b0136d0f0de69403a0b6",
+        "ordinal": 4,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "Fold Arm status"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "f69302aa0090a4d1cee6",
+        "ordinal": 5,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "TimeToCupsLearningEndDuration"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "bff7c94b137670e0cc49",
+        "ordinal": 6,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "TimeToUdderLearningEndDuration"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "e1737ab982c16644e3e2",
+        "ordinal": 7,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "UdderLearningState"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "25100413311789ee054b",
+        "ordinal": 8,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "MotionErrorType"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "50d7fb9aa9e256d4eda7",
+        "ordinal": 9,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "RobotName"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "346dfa96818d2ba0a860",
+        "ordinal": 10,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "RobotSerialNumber"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "89491f1a51e804a90621",
+        "ordinal": 11,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "EndTimeInRobot"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "17127319eb51329b5397",
+        "ordinal": 12,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "StartTimeInRobot"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "2bc5711541aa6873d1d0",
+        "ordinal": 13,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "SessionDate"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "dd3416d1c6a3a14ee9a6",
+        "ordinal": 14,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "FarmsSiteName"
+              }
+            },
+            "Property": "FarmSiteName"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "3d117f91ea3c156decde",
+        "ordinal": 15,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "LocationId"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "b294a0008e890c30eeb0",
+        "ordinal": 16,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "Failure Reason"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "c5063d2f2097d9301b3c",
+        "ordinal": 17,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "TaskId"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "32dba74d66b0ae09213c",
+        "ordinal": 18,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "Teat of first dip"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "a242d1e91217e2c8389a",
+        "ordinal": 19,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "Teat of fourth dip"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "5c25b9c77293589d8d1d",
+        "ordinal": 20,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "Teat of second dip"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "a45dd88017840e3a0a90",
+        "ordinal": 21,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "Teat of third dip"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "f14909ae7251e0111024",
+        "ordinal": 22,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "FirstCuppingTimeToDipEndDuration"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "1540dd80cbc52e6809b0",
+        "ordinal": 23,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "FourthCuppingTimeToDipEndDuration"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "6212b7692cc0494d4852",
+        "ordinal": 24,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "TimeToMotionErrorDuration"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "b00eb08b52bb447680a8",
+        "ordinal": 25,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "SecondCuppingTimeToDipEndDuration"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "51f267a957700be00c5b",
+        "ordinal": 26,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "ThirdCuppingTimeToDipEndDuration"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "ba689437c0803be9a342",
+        "ordinal": 27,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "Type of Motion Error"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "d99cbe6a1ba88c07b5c2",
+        "ordinal": 28,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "Udder Data"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "aa262fe8dbeba6e002b0",
+        "ordinal": 29,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "TimeToCameraWashEndDuration"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "0118cea28b50a0d93b3d",
+        "ordinal": 30,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "OperationsByDip"
+              }
+            },
+            "Property": "Udder Learining End State"
+          }
+        },
+        "type": "Categorical"
+      }
+    ],
+    "filterSortOrder": "Custom"
+  }
+}

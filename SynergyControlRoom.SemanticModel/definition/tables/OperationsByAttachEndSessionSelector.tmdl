@@ -1,0 +1,22 @@
+table OperationsByAttachEndSessionSelector
+	lineageTag: 882b3672-97f8-44ea-aeeb-883075445d61
+
+	column EndDateTime
+		formatString: dd/mm/yyyy  h
+		lineageTag: b5eb7cc3-4985-491c-93fd-bdf7ebbcf632
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [EndDateTime]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	partition OperationsByAttachEndSessionSelector = calculated
+		mode: import
+		source = ```
+				DISTINCT ( SELECTCOLUMNS ( 'OperationsByAttach', "EndDateTime", 'OperationsByAttach'[SessonDateAndNumberCombined] ) ) 
+				```
+
+	annotation PBI_Id = 193defce74294a2b82567f5a8764d57e
+

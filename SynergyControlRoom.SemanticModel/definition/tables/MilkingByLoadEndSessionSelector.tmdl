@@ -1,0 +1,22 @@
+table MilkingByLoadEndSessionSelector
+	lineageTag: 5a1cd0a0-3ef1-4f6a-9b5d-2192fc0608e8
+
+	column EndDateTime
+		formatString: dd/mm/yyyy h
+		lineageTag: f889e240-4e67-4500-ad51-905efcc11f47
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [EndDateTime]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	partition MilkingByLoadEndSessionSelector = calculated
+		mode: import
+		source = ```
+				DISTINCT ( SELECTCOLUMNS ( 'MilkingByLoad', "EndDateTime", 'MilkingByLoad'[SessonDateAndNumberCombined] ) ) 
+				```
+
+	annotation PBI_Id = 9c4c057fcdf1465cb63fa789e4fe75b2
+

@@ -1,0 +1,23 @@
+table OperationsByRobotAndSessionEndSessionSelector
+	lineageTag: 52663e93-eb79-4445-b965-7f2a21bff972
+
+	column EndDateTime
+		formatString: dd/mm/yyyy h
+		lineageTag: 1cf9aeb4-4ee5-46bb-a84d-03a020fe073c
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [EndDateTime]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	partition OperationsByRobotAndSessionEndSessionSelector = calculated
+		mode: import
+		source = ```
+				DISTINCT ( SELECTCOLUMNS ( 'OperationsByRobotAndSession', "EndDateTime", 'OperationsByRobotAndSession'[SessonDateAndNumberCombined] ) )
+				
+				```
+
+	annotation PBI_Id = 8182d8db80244fad99a3bf3ae6988407
+

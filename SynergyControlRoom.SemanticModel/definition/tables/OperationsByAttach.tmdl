@@ -1,0 +1,660 @@
+table OperationsByAttach
+	lineageTag: 84bbff08-1e52-4710-af42-7f2126a7017b
+
+	measure SlicerSessionFilterByMilkOperationsByAttach = ```
+			
+			VAR _start = SELECTEDVALUE('OperationsByAttachStartSessionSelector'[StartDateTime])
+			VAR _end = SELECTEDVALUE('OperationsByAttachEndSessionSelector'[EndDateTime])
+			RETURN
+			IF(
+			    ISBLANK(_start) || ISBLANK(_end),
+			    1,
+			    IF(
+			    COUNTROWS(
+			        FILTER(
+			            VALUES('OperationsByAttach'[SessonDateAndNumberCombined]),
+			            'OperationsByAttach'[SessonDateAndNumberCombined] >= _start &&
+			            'OperationsByAttach'[SessonDateAndNumberCombined] <= _end
+			        )
+			    ) > 0, 1, 0)
+			)
+			
+			
+			
+			
+			```
+		formatString: 0
+		lineageTag: 0764d810-26d0-4c53-87cf-a19b6aa64ff3
+
+	column Farm
+		dataType: int64
+		formatString: 0
+		lineageTag: a5e15e41-8169-448e-89cc-7788107273b8
+		summarizeBy: none
+		sourceColumn: Farm
+
+		annotation SummarizationSetBy = User
+
+	column SiteId
+		dataType: string
+		lineageTag: f38f03ab-11b6-4289-8514-4b3766190d40
+		summarizeBy: none
+		sourceColumn: SiteId
+
+		annotation SummarizationSetBy = Automatic
+
+	column RobotSerialNumber
+		dataType: double
+		formatString: 0
+		lineageTag: 3ec3228a-5759-4082-a017-e7fa808ddfac
+		summarizeBy: none
+		sourceColumn: RobotSerialNumber
+
+		annotation SummarizationSetBy = User
+
+	column SessionDate
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 18510660-6ed9-45fa-a241-952f1d3e7f8b
+		summarizeBy: none
+		sourceColumn: SessionDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column SessionNumber
+		dataType: double
+		formatString: 0
+		lineageTag: fabd4d08-3122-4fc7-a2ff-6d23dce78cb2
+		summarizeBy: none
+		sourceColumn: SessionNumber
+
+		annotation SummarizationSetBy = User
+
+	column PlatformNumber
+		dataType: int64
+		formatString: 0
+		lineageTag: f1816add-aa5a-43ab-a688-89910be0a035
+		summarizeBy: none
+		sourceColumn: PlatformNumber
+
+		annotation SummarizationSetBy = User
+
+	column LocationId
+		dataType: int64
+		formatString: 0
+		lineageTag: aa97c168-f32d-4429-bd13-9856aa11fc0a
+		summarizeBy: none
+		sourceColumn: LocationId
+
+		annotation SummarizationSetBy = User
+
+	column RobotName
+		dataType: string
+		lineageTag: 67986053-a0a9-4352-a0f0-a10574c6ab0c
+		summarizeBy: none
+		sourceColumn: RobotName
+
+		annotation SummarizationSetBy = Automatic
+
+	column TaskType
+		dataType: int64
+		formatString: 0
+		lineageTag: 4379d78c-1b3e-40dc-8820-6e2a57965e17
+		summarizeBy: none
+		sourceColumn: TaskType
+
+		annotation SummarizationSetBy = User
+
+	column FailureReason
+		dataType: int64
+		formatString: 0
+		lineageTag: 4d45854f-e33b-431d-8b8e-16b02288a69f
+		summarizeBy: none
+		sourceColumn: FailureReason
+
+		annotation SummarizationSetBy = User
+
+	column TaskId
+		dataType: int64
+		formatString: 0
+		lineageTag: 9f0b554e-4ba3-47b3-be50-209d8892fc7d
+		summarizeBy: none
+		sourceColumn: TaskId
+
+		annotation SummarizationSetBy = User
+
+	column WasCupsLocationKnown
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 046073c3-1bdd-44c7-b4c8-49528a912f25
+		summarizeBy: none
+		sourceColumn: WasCupsLocationKnown
+
+		annotation SummarizationSetBy = Automatic
+
+	column WasUdderDataKnown
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: dd4c1fed-70ea-43ec-9ccb-064ba9e441af
+		summarizeBy: none
+		sourceColumn: WasUdderDataKnown
+
+		annotation SummarizationSetBy = Automatic
+
+	column UdderLearningState
+		dataType: int64
+		formatString: 0
+		lineageTag: cdd7ab66-ee06-4c8f-8de6-b4e83a1533cd
+		summarizeBy: none
+		sourceColumn: UdderLearningState
+
+		annotation SummarizationSetBy = User
+
+	column FirstCuppingCuppingType
+		dataType: int64
+		formatString: 0
+		lineageTag: 9b9c3482-fd21-42d7-aaaa-91d145c99cd1
+		summarizeBy: none
+		sourceColumn: FirstCuppingCuppingType
+
+		annotation SummarizationSetBy = User
+
+	column FirstCuppingTeatQuarter
+		dataType: int64
+		formatString: 0
+		lineageTag: c85a0edb-404d-4aac-9cc2-fe2b7422283d
+		summarizeBy: none
+		sourceColumn: FirstCuppingTeatQuarter
+
+		annotation SummarizationSetBy = User
+
+	column SecondCuppingCuppingType
+		dataType: int64
+		formatString: 0
+		lineageTag: 7abc2438-adee-499e-be8a-276dcd585e34
+		summarizeBy: none
+		sourceColumn: SecondCuppingCuppingType
+
+		annotation SummarizationSetBy = User
+
+	column SecondCuppingTeatQuarter
+		dataType: int64
+		formatString: 0
+		lineageTag: b2ba4146-4f78-4f6a-9645-389e80d1eec4
+		summarizeBy: none
+		sourceColumn: SecondCuppingTeatQuarter
+
+		annotation SummarizationSetBy = User
+
+	column ThirdCuppingCuppingType
+		dataType: int64
+		formatString: 0
+		lineageTag: d29d26fa-0536-479e-8e37-bfaa074cc5e2
+		summarizeBy: none
+		sourceColumn: ThirdCuppingCuppingType
+
+		annotation SummarizationSetBy = User
+
+	column ThirdCuppingTeatQuarter
+		dataType: int64
+		formatString: 0
+		lineageTag: eef643c7-0ca8-488f-84f3-943561a138b9
+		summarizeBy: none
+		sourceColumn: ThirdCuppingTeatQuarter
+
+		annotation SummarizationSetBy = User
+
+	column FourthCuppingCuppingType
+		dataType: int64
+		formatString: 0
+		lineageTag: e18c1249-94b6-4abf-ad7a-2238bdd3bd3a
+		summarizeBy: none
+		sourceColumn: FourthCuppingCuppingType
+
+		annotation SummarizationSetBy = User
+
+	column FourthCuppingTeatQuarter
+		dataType: int64
+		formatString: 0
+		lineageTag: 93dd94c2-a815-4108-b06d-f1ccd01f67df
+		summarizeBy: none
+		sourceColumn: FourthCuppingTeatQuarter
+
+		annotation SummarizationSetBy = User
+
+	column MotionErrorId
+		dataType: int64
+		formatString: 0
+		lineageTag: 1db16ad2-41d1-4b4a-97c2-d17a0f3b93e3
+		summarizeBy: none
+		sourceColumn: MotionErrorId
+
+		annotation SummarizationSetBy = User
+
+	column MotionErrorType
+		dataType: int64
+		formatString: 0
+		lineageTag: e8ab7d78-9eec-483b-bd25-686f914d9d70
+		summarizeBy: none
+		sourceColumn: MotionErrorType
+
+		annotation SummarizationSetBy = User
+
+	column IsFinalFoldArmSuccess
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 69e9f78f-713a-4394-a8bd-d543d88b38a9
+		summarizeBy: none
+		sourceColumn: IsFinalFoldArmSuccess
+
+		annotation SummarizationSetBy = Automatic
+
+	column MPCAttachmentNumber
+		dataType: int64
+		formatString: 0
+		lineageTag: cf77fbde-764b-4b03-ad8e-6c8f8671449f
+		summarizeBy: none
+		sourceColumn: MPCAttachmentNumber
+
+		annotation SummarizationSetBy = User
+
+	column AnimalId
+		dataType: int64
+		formatString: 0
+		lineageTag: d5e943d8-8e50-40a9-8b71-238b5ab0fd1b
+		summarizeBy: none
+		sourceColumn: AnimalId
+
+		annotation SummarizationSetBy = User
+
+	column AttachmentYieldInKg
+		dataType: int64
+		formatString: 0
+		lineageTag: b0d58285-53b4-4f81-9992-bd30661d69b2
+		summarizeBy: none
+		sourceColumn: AttachmentYieldInKg
+
+		annotation SummarizationSetBy = User
+
+	column LoadNumber
+		dataType: int64
+		formatString: 0
+		lineageTag: 544ac92f-dcc2-495b-876b-67b39dbcac91
+		summarizeBy: none
+		sourceColumn: LoadNumber
+
+		annotation SummarizationSetBy = User
+
+	column StartTimeInRobot
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 1767522c-a6ce-4a13-9351-7860b28941ec
+		summarizeBy: none
+		sourceColumn: StartTimeInRobot
+
+		annotation SummarizationSetBy = Automatic
+
+	column EndTimeInRobot
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: aba2b9e9-c5ea-4365-999d-18bcce2276f4
+		summarizeBy: none
+		sourceColumn: EndTimeInRobot
+
+		annotation SummarizationSetBy = Automatic
+
+	column FarmSiteKey
+		dataType: string
+		lineageTag: aa78dbda-6d61-49ab-9d0d-ac277eab9fd7
+		summarizeBy: none
+		sourceColumn: FarmSiteKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column TimeToCupsLearningEndDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 37803b32-d4e6-46f2-8cff-9fd2eb85b1cc
+		summarizeBy: none
+		sourceColumn: TimeToCupsLearningEndDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column TimeToCameraWashEndDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: d87b3a7b-f7b7-49a1-aef2-c1bc2f6bc21c
+		summarizeBy: none
+		sourceColumn: TimeToCameraWashEndDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column TimeToUdderLearningEndDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 4d04163d-8397-45d9-a71b-8494b0b7d938
+		summarizeBy: none
+		sourceColumn: TimeToUdderLearningEndDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MPCOpenVacuumTimeDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 79d1ec24-42dc-4bef-8903-0f2694f8cac8
+		summarizeBy: none
+		sourceColumn: MPCOpenVacuumTimeDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column FirstCuppingTimeToCuppingEndDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 02dfd1ad-8c3b-4482-8c0d-ecf6a2215830
+		summarizeBy: none
+		sourceColumn: FirstCuppingTimeToCuppingEndDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column SecondCuppingTimeToCuppingEndDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 68e01d0e-aff7-4fe7-b226-35dd45935c19
+		summarizeBy: none
+		sourceColumn: SecondCuppingTimeToCuppingEndDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column ThirdCuppingTimeToCuppingEndDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 82874fcf-b3f8-4fe0-96d3-a0abbe0a8d1b
+		summarizeBy: none
+		sourceColumn: ThirdCuppingTimeToCuppingEndDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column FourthCuppingTimeToCuppingEndDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: b6ffe67c-3f2c-4f9c-aad1-95cc0b216f9f
+		summarizeBy: none
+		sourceColumn: FourthCuppingTimeToCuppingEndDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column TimeToMotionErrorDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: f17f1ab3-74b7-40f0-a76d-82975243ca00
+		summarizeBy: none
+		sourceColumn: TimeToMotionErrorDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column AttachmentMilkingTimeDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: e64205b8-0139-4a81-9a9e-abb4edae1d43
+		summarizeBy: none
+		sourceColumn: AttachmentMilkingTimeDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column 'Attach Task Result'
+		dataType: string
+		lineageTag: 33357f64-c112-493b-8741-1ba4de18e8da
+		summarizeBy: none
+		sourceColumn: Attach Task Result
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Attach Failure Reason'
+		dataType: string
+		lineageTag: 874d35d8-f3a7-45c2-b229-791af3f9c6af
+		summarizeBy: none
+		sourceColumn: Attach Failure Reason
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cups Location'
+		dataType: string
+		lineageTag: 36c1acbe-03c6-4026-9305-6debdcb99444
+		summarizeBy: none
+		sourceColumn: Cups Location
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Udder Data'
+		dataType: string
+		lineageTag: 35680a7e-e0cb-4b13-8c46-4a1f35e17a51
+		summarizeBy: none
+		sourceColumn: Udder Data
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'learn Udder End State'
+		dataType: string
+		lineageTag: 05a8b10d-5bf1-4da8-8cf3-8db6ce4a76db
+		summarizeBy: none
+		sourceColumn: learn Udder End State
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Type of first cupping'
+		dataType: string
+		lineageTag: 60d9f2d6-030b-4e29-a75a-2ebcb6226eb0
+		summarizeBy: none
+		sourceColumn: Type of first cupping
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Type of second cupping '
+		dataType: string
+		lineageTag: 06dddbcb-7304-4fb2-84bc-e27b7891d538
+		summarizeBy: none
+		sourceColumn: "Type of second cupping "
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Type of fourth cupping'
+		dataType: string
+		lineageTag: f530bbbc-f71a-4002-a47e-03568b9e49f7
+		summarizeBy: none
+		sourceColumn: Type of fourth cupping
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Type of third cupping'
+		dataType: string
+		lineageTag: b98f691f-716c-4ebb-ac85-c9fc70f53125
+		summarizeBy: none
+		sourceColumn: Type of third cupping
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Teat of first cupping '
+		dataType: string
+		lineageTag: d27aff90-8770-462e-851f-766c20922bbc
+		summarizeBy: none
+		sourceColumn: "Teat of first cupping "
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Teat of second cupping '
+		dataType: string
+		lineageTag: 3c7dc559-0df7-474a-99c4-f30fe01f6e1a
+		summarizeBy: none
+		sourceColumn: "Teat of second cupping "
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Teat of third cupping '
+		dataType: string
+		lineageTag: 3f5a7482-a0b4-4e6c-935b-dec43f8871ee
+		summarizeBy: none
+		sourceColumn: "Teat of third cupping "
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Teat of fourth cupping '
+		dataType: string
+		lineageTag: 7b41319a-4a73-4c0c-8304-0ea52cdff133
+		summarizeBy: none
+		sourceColumn: "Teat of fourth cupping "
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fold Arm status'
+		dataType: string
+		lineageTag: 7e392bc4-2b8a-45a8-8a80-ee9905aa40ff
+		summarizeBy: none
+		sourceColumn: Fold Arm status
+
+		annotation SummarizationSetBy = Automatic
+
+	column SessonDateAndNumberCombined
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 95c7c0ea-e459-43fa-a4fc-b9ef4028047d
+		summarizeBy: none
+		sourceColumn: SessonDateAndNumberCombined
+
+		annotation SummarizationSetBy = Automatic
+
+	partition OperationsByAttach = m
+		mode: import
+		source = ```
+				let
+				    Source = LoadTableFromFolder(Environment, "OperationsByAttach"),
+				    #"Filtered Rows1" = Table.SelectRows(Source, each ([Farm] <> null)),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Filtered Rows1",{{"Farm", Int64.Type}, {"SiteId", type text}, {"RobotSerialNumber", type number}, {"SessionDate", type datetime}, {"SessionNumber", Int64.Type}, {"PlatformNumber", Int64.Type}, {"LocationId", Int64.Type}, {"RobotName", type text}, {"TaskType", Int64.Type}, {"FailureReason", Int64.Type}, {"StartTimeInRobot", type datetime}, {"EndTimeInRobot", type datetime}, {"TaskId", Int64.Type}, {"WasCupsLocationKnown", type logical}, {"WasUdderDataKnown", type logical}, {"TimeToCupsLearningEndInMs", Int64.Type}, {"TimeToCameraWashEndInMs", Int64.Type}, {"TimeToUdderLearningEndInMs", Int64.Type}, {"UdderLearningState", Int64.Type}, {"MPCOpenVacuumTimeInMs", Int64.Type}, {"FirstCuppingTimeToCuppingEndInMs", Int64.Type}, {"FirstCuppingCuppingType", Int64.Type}, {"FirstCuppingTeatQuarter", Int64.Type}, {"SecondCuppingTimeToCuppingEndInMs", Int64.Type}, {"SecondCuppingCuppingType", Int64.Type}, {"SecondCuppingTeatQuarter", Int64.Type}, {"ThirdCuppingTimeToCuppingEndInMs", Int64.Type}, {"ThirdCuppingCuppingType", Int64.Type}, {"ThirdCuppingTeatQuarter", Int64.Type}, {"FourthCuppingTimeToCuppingEndInMs", Int64.Type}, {"FourthCuppingCuppingType", Int64.Type}, {"FourthCuppingTeatQuarter", Int64.Type}, {"TimeToMotionErrorInMs", Int64.Type}, {"MotionErrorId", Int64.Type}, {"MotionErrorType", Int64.Type}, {"IsFinalFoldArmSuccess", type logical}, {"MPCAttachmentNumber", Int64.Type}, {"AnimalId", Int64.Type}, {"AttachmentMilkingTimeInSeconds", Int64.Type}, {"AttachmentYieldInGrams", Int64.Type}, {"LoadNumber", Int64.Type}}),
+				    #"Added to Column" = Table.TransformColumns(#"Changed Type", {{"SessionNumber", each _ + 1, type number}}),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Added to Column",{{"SessionDate", type date}}),
+				    #"Convert Ms Columns To Duration" = Table.TransformColumns(
+				    #"Changed Type1",
+				    List.Transform(
+				        List.Select(
+				            Table.ColumnNames(#"Changed Type1"),
+				            each Text.Contains(_, "Ms")        // find all columns with "Ms" in name
+				        ),
+				        each { _, 
+				            (value) => if value <> null then #duration(0,0,0, value / 1000) else null,
+				            type duration
+				        }
+				    )
+				    ),
+				    #"Rename Ms to Duration" = Table.TransformColumnNames(#"Convert Ms Columns To Duration", each Text.Replace(_, "InMs", "Duration")),
+				    #"Convert Seconds Columns To Duration" = Table.TransformColumns(
+				    #"Rename Ms to Duration",
+				    List.Transform(
+				        List.Select(
+				            Table.ColumnNames(#"Rename Ms to Duration"),
+				            each Text.Contains(_, "InSeconds")        // find all columns with "Ms" in name
+				        ),
+				        each { _, 
+				            (value) => if value <> null then #duration(0,0,0, value) else null,
+				            type duration
+				        }
+				    )
+				    ),
+				    #"Rename Seconds to Duration" = Table.TransformColumnNames(#"Convert Seconds Columns To Duration", each Text.Replace(_, "InSeconds", "Duration")),
+				    #"ConvertGramsToKg" = Table.TransformColumns(#"Rename Seconds to Duration", {{"AttachmentYieldInGrams", each _ / 1000, type number}}),
+				    #"Rounded Up8" = Table.TransformColumns(#"ConvertGramsToKg",{{"AttachmentYieldInGrams", Number.RoundUp, Int64.Type}}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Rounded Up8",{{"AttachmentYieldInGrams", "AttachmentYieldInKg"}}),
+				    #"Inserted Merged Column" = Table.AddColumn(#"Renamed Columns", "FarmSiteKey", each Text.Combine({Text.From([Farm]), [SiteId]}, "_"), type text),
+				    #"Added Conditional Column" = Table.AddColumn(#"Inserted Merged Column", "Attach Task Result", each if [FailureReason] = 0 then "Success" else if [FailureReason] > 0 then "Failure" else null),
+				    #"Added Conditional Column1" = Table.AddColumn(#"Added Conditional Column", "Attach Failure Reason", each if [FailureReason] = 1 then "Unknown" else if [FailureReason] = 17 then "Wrong Tool" else if [FailureReason] = 29 then "RTC Timeout" else if [FailureReason] = 30 then "User Request to Stop Task" else if [FailureReason] = 10 then "Communication Disconnection" else if [FailureReason] = 31 then "Motion Failure" else if [FailureReason] = 0 then "Success" else null),
+				    #"Added Conditional Column2" = Table.AddColumn(#"Added Conditional Column1", "Cups Location", each if [WasCupsLocationKnown] = true then "Known" else if [WasCupsLocationKnown] = false then "Unknown" else if [WasCupsLocationKnown] = null then "None" else null),
+				    #"Added Conditional Column3" = Table.AddColumn(#"Added Conditional Column2", "Udder Data", each if [WasUdderDataKnown] = true then "Known" else if [WasUdderDataKnown] = false then "Unknown" else if [WasUdderDataKnown] = null then "None" else null),
+				    #"Added Conditional Column4" = Table.AddColumn(#"Added Conditional Column3", "learn Udder End State", each if [TimeToUdderLearningEndDuration] = #duration(0, 0, 0, 0) then "Success" else if [TimeToUdderLearningEndDuration] = #duration(1, 0, 0, 0) then "Fail" else if [TimeToUdderLearningEndDuration] = null then "None" else null),
+				    #"Added Conditional Column5" = Table.AddColumn(#"Added Conditional Column4", "Type of first cupping", each if [FirstCuppingCuppingType] = 1 then "Blind" else if [FirstCuppingCuppingType] = 2 then "Directed" else if [FirstCuppingCuppingType] = 0 then "None" else null),
+				    #"Added Conditional Column6" = Table.AddColumn(#"Added Conditional Column5", "Type of second cupping ", each if [SecondCuppingCuppingType] = 0 then "None" else if [SecondCuppingCuppingType] = 1 then "Blined" else if [FirstCuppingCuppingType] = 2 then "Direced" else null),
+				    #"Added Conditional Column7" = Table.AddColumn(#"Added Conditional Column6", "Type of third cupping", each if [ThirdCuppingCuppingType] = 0 then "None" else if [ThirdCuppingCuppingType] = 1 then "Blind" else if [ThirdCuppingCuppingType] = 2 then "Directed" else null),
+				    #"Added Conditional Column8" = Table.AddColumn(#"Added Conditional Column7", "Type of fourth cupping", each if [FourthCuppingCuppingType] = 0 then "None" else if [FourthCuppingCuppingType] = 1 then "Blind" else if [FourthCuppingCuppingType] = 2 then "Direced" else null),
+				    #"Added Conditional Column9" = Table.AddColumn(#"Added Conditional Column8", "Teat of first cupping ", each if [FirstCuppingTeatQuarter] = 1 then "LR" else if [FirstCuppingTeatQuarter] = 2 then "LF" else if [FirstCuppingTeatQuarter] = 3 then "RR" else if [FirstCuppingTeatQuarter] = 4 then "RF" else null),
+				    #"Added Conditional Column10" = Table.AddColumn(#"Added Conditional Column9", "Teat of second cupping ", each if [SecondCuppingTeatQuarter] = 1 then "LR" else if [SecondCuppingTeatQuarter] = 2 then "LF" else if [SecondCuppingTeatQuarter] = 3 then "RR" else if [SecondCuppingTeatQuarter] = 4 then "RF" else null),
+				    #"Added Conditional Column11" = Table.AddColumn(#"Added Conditional Column10", "Teat of third cupping ", each if [ThirdCuppingTeatQuarter] = 1 then "LR" else if [ThirdCuppingTeatQuarter] = 2 then "LF" else if [ThirdCuppingTeatQuarter] = 3 then "RR" else if [ThirdCuppingTeatQuarter] = 4 then "RF" else null),
+				    #"Added Conditional Column12" = Table.AddColumn(#"Added Conditional Column11", "Teat of fourth cupping ", each if [FourthCuppingTeatQuarter] = 1 then "LR" else if [FourthCuppingTeatQuarter] = 2 then "LF" else if [FourthCuppingTeatQuarter] = 3 then "RR" else if [FourthCuppingTeatQuarter] = 4 then "RF" else null),
+				   #"Added Conditional Column13" = Table.AddColumn(#"Added Conditional Column12", "Fold Arm status", each if [IsFinalFoldArmSuccess] = true then "success" else if [IsFinalFoldArmSuccess] = false then "failed" else null),
+				    
+				 
+				    #"Extracted Date" = Table.TransformColumns(#"Added Conditional Column13", {{"SessionDate", DateTime.Date, type date}}), 
+				    
+				  #"Added Conditional Column14" = Table.AddColumn(#"Added Conditional Column12", "Fold Arm status", each if [IsFinalFoldArmSuccess] = true then "success" else if [IsFinalFoldArmSuccess] = false then "failed" else null),
+				    #"Replaced Value" = Table.ReplaceValue(#"Added Conditional Column14","Success",null,Replacer.ReplaceValue,{"Attach Failure Reason"}),
+				    #"Extracted Date1" = Table.TransformColumns(#"Added Conditional Column13", {{"SessionDate", DateTime.Date, type date}}), 
+				    #"Added Custom1" = Table.AddColumn(#"Extracted Date", "SessonDateAndNumberCombined", each #datetime(Date.Year([SessionDate]), Date.Month([SessionDate]), Date.Day([SessionDate]), [SessionNumber], 0, 0)),
+				    #"Changed Type2" = Table.TransformColumnTypes(#"Added Custom1", {{"SessonDateAndNumberCombined", type datetime}}),
+				    #"Replaced Value1" = Table.ReplaceValue(#"Changed Type2","Success",null,Replacer.ReplaceValue,{"Attach Task Result"})
+				    // The duplicate "FarmSiteKey" step was removed from here
+				in
+				    #"Replaced Value1"
+				```
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

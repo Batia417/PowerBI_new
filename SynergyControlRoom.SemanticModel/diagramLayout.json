@@ -1,0 +1,438 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 39534390
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 0,
+            "y": 39542097.930081725
+          },
+          "nodeIndex": "OperationsByDockingStationsAndSession",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 568,
+            "y": 39542097.930081725
+          },
+          "nodeIndex": "MilkingByLoad",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 649.58580236783177,
+            "y": 39541682.797741726
+          },
+          "nodeIndex": "MilkingBySession",
+          "nodeLineageTag": "be854081-a63a-4bea-9d0c-94edb7fe93e7",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1136,
+            "y": 39542097.930081725
+          },
+          "nodeIndex": "OperationsByRobotAndLoad",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1295.1720092643836,
+            "y": 39541668.142569318
+          },
+          "nodeIndex": "OperationsByRobotAndSession",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1704,
+            "y": 39542097.930081725
+          },
+          "nodeIndex": "OperationsByWashStationsAndSession",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1771.2329100093093,
+            "y": 39541686.887358829
+          },
+          "nodeIndex": "OperationsBySession",
+          "nodeLineageTag": "f7c21b50-b6aa-42a8-928c-2b492792d480",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1478.1039202117015,
+            "y": 39541303.381919727
+          },
+          "nodeIndex": "MilkerReplacementBySession",
+          "nodeLineageTag": "a39efb0d-dc7a-43a2-abd2-ff3164a36303",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 284,
+            "y": 39542097.930081725
+          },
+          "nodeIndex": "OperationsByMilkStallAndSession",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2339.2329100093093,
+            "y": 39448946.220987037
+          },
+          "nodeIndex": "OperationsBySessionEndSessionSelector",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2055.2329100093093,
+            "y": 39449169.858027533
+          },
+          "nodeIndex": "OperationsBySessionStartSessionSelector",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2623.2329100093093,
+            "y": 39425689.2029735
+          },
+          "nodeIndex": "OperationsByMilkStallAndSessionEndSessionSelector",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2907.2329100093093,
+            "y": 39402376.275699824
+          },
+          "nodeIndex": "OperationsByMilkStallAndSessionStartSessionSelector",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4611.2329100093093,
+            "y": 38672557.75705947
+          },
+          "nodeIndex": "MilkingByLoadEndSessionSelector",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4327.2329100093093,
+            "y": 38765406.764049172
+          },
+          "nodeIndex": "MilkingByLoadStartSessionSelector",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4043.2329100093093,
+            "y": 39170801.902122945
+          },
+          "nodeIndex": "OperationsByRobotAndSessionEndSessionSelector",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3191.2329100093093,
+            "y": 39323730.089438766
+          },
+          "nodeIndex": "OperationsByRobotAndSessionStartSessionSelector",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3475.2329100093093,
+            "y": 39288774.675843284
+          },
+          "nodeIndex": "OperationsRobotAnsSessionSelectorEnd",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 5747.2329100093093,
+            "y": 37994940.431163177
+          },
+          "nodeIndex": "OperationsByAttach",
+          "nodeLineageTag": "84bbff08-1e52-4710-af42-7f2126a7017b",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 6031.2329100093093,
+            "y": 37994940.431163177
+          },
+          "nodeIndex": "OperationsByBrush",
+          "nodeLineageTag": "6a897b84-06c7-4caa-a1c9-0525f83890c6",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 6315.2329100093093,
+            "y": 37994940.431163177
+          },
+          "nodeIndex": "OperationsByDip",
+          "nodeLineageTag": "1edfabce-dbb0-4743-a6ef-8f1c1a30a083",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 5463.2329100093093,
+            "y": 37994940.431163177
+          },
+          "nodeIndex": "OperationsByAnimalAndSession",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 6599.2329100093093,
+            "y": 37674653.429216683
+          },
+          "nodeIndex": "OperationsByAnimalAndDay",
+          "nodeLineageTag": "df3bc4c3-217f-471e-a857-e16e2dd01830",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 6883.2329100093093,
+            "y": 37287938.05448705
+          },
+          "nodeIndex": "FarmsSiteName",
+          "nodeLineageTag": "90c1c3bd-ed4d-48fb-81db-79a3b6473591",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 7167.2329100093093,
+            "y": 36023989.897764
+          },
+          "nodeIndex": "OperationsByDockingStationsAndSessionStartSessionSelector",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 7451.2329100093093,
+            "y": 35460424.928865328
+          },
+          "nodeIndex": "OperationsByDockingStationsAndSessionEndSessionSelector",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 7735.2329100093093,
+            "y": 33120653.666442093
+          },
+          "nodeIndex": "OperationsByAttachEndSessionSelector",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 8019.2329100093093,
+            "y": 32100210.416138
+          },
+          "nodeIndex": "OperationsByAttachStartSessionSelector",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 8303.2329100093084,
+            "y": 30494824.350228094
+          },
+          "nodeIndex": "OperationsByAnimalAndSessionEndSessionSelector",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 8587.2329100093084,
+            "y": 28634327.471742164
+          },
+          "nodeIndex": "OperationsByAnimalAndSessionStartSessionSelector",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 8871.2329100093084,
+            "y": 26372484.076778758
+          },
+          "nodeIndex": "OperationsByBrushEndSessionSelector",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 9155.2329100093084,
+            "y": 23645516.462193873
+          },
+          "nodeIndex": "OperationsByBrushStartSessionSelector",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 9439.2329100093084,
+            "y": 20353087.998868134
+          },
+          "nodeIndex": "OperationsByDipStartSessionSelector",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 9723.2329100093084,
+            "y": 16378917.631896172
+          },
+          "nodeIndex": "OperationsByDipEndSessionSelector",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 10,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

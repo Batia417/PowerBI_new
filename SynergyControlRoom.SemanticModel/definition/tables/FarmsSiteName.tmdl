@@ -1,0 +1,61 @@
+table FarmsSiteName
+	lineageTag: 90c1c3bd-ed4d-48fb-81db-79a3b6473591
+
+	column FarmSiteName
+		dataType: string
+		lineageTag: 26739b2c-4308-4190-b296-317061fdb401
+		summarizeBy: none
+		sourceColumn: FarmSiteName
+
+		annotation SummarizationSetBy = Automatic
+
+	column FarmSiteKey
+		dataType: string
+		lineageTag: d2cb94f3-2651-4796-b5de-3f1b27fba54f
+		summarizeBy: none
+		sourceColumn: FarmSiteKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column FarmCode
+		dataType: int64
+		formatString: 0
+		lineageTag: 12f75169-3d0b-4d61-a7e8-8f90431fd267
+		summarizeBy: none
+		sourceColumn: FarmCode
+
+		annotation SummarizationSetBy = User
+
+	column SiteId
+		dataType: string
+		lineageTag: 258e22cd-cd9d-45f3-a78a-ec6ab7ce0b1e
+		summarizeBy: none
+		sourceColumn: SiteId
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FarmsSiteName = m
+		mode: import
+		source =
+				let
+				    FarmCodeMappingCSVSource = LoadFarmCodeMappingCSV(Environment),
+				    #"Changed Type" = Table.TransformColumnTypes(FarmCodeMappingCSVSource,{{"FarmCode", Int64.Type}, {"FarmName", type text}}),
+				
+				    SynergySitesSource = LoadTableFromFolder(Environment, "SynergySites"),
+				    #"Removed Duplicates1" = Table.Distinct(SynergySitesSource, {"Farm", "SiteId"}),
+				
+				    #"Merged Queries" = Table.NestedJoin(#"Changed Type", {"FarmCode"}, #"Removed Duplicates1", {"Farm"}, "SynergySites", JoinKind.LeftOuter),
+				    #"Expanded SynergySites" = Table.ExpandTableColumn(#"Merged Queries", "SynergySites", {"Farm", "SiteId", "SiteName"}, {"SynergySites.Farm", "SynergySites.SiteId", "SynergySites.SiteName"}),
+				    #"Removed Duplicates" = Table.Distinct(#"Expanded SynergySites"),
+				    #"Filtered Rows" = Table.SelectRows(#"Removed Duplicates", each ([SynergySites.SiteName] <> null)),
+				    #"CombineFarmNameAndSiteName" = Table.AddColumn(#"Filtered Rows", "FarmSiteName", each Text.Combine({[FarmName], " - ", [SynergySites.SiteName]})),
+				    #"Removed Columns" = Table.RemoveColumns(CombineFarmNameAndSiteName,{"FarmName", "SynergySites.Farm", "SynergySites.SiteName"}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Removed Columns",{{"SynergySites.SiteId", "SiteId"}}),
+				    #"Merged Columns" = Table.AddColumn(#"Renamed Columns", "FarmSiteKey", each Text.Combine({Text.From([FarmCode]), [SiteId]}, "_"), type text)
+				in
+				    #"Merged Columns"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

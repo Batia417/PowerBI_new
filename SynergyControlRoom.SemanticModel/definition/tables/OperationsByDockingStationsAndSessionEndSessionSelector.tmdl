@@ -1,0 +1,22 @@
+table OperationsByDockingStationsAndSessionEndSessionSelector
+	lineageTag: 9669c920-aaa5-419b-8b5d-ec5bf4f1e8bf
+
+	column EndDateTime
+		formatString: dd/mm/yyyy h
+		lineageTag: 8677548f-657e-43a6-b2a8-5be139a340eb
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [EndDateTime]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	partition OperationsByDockingStationsAndSessionEndSessionSelector = calculated
+		mode: import
+		source = ```
+				DISTINCT ( SELECTCOLUMNS ( 'OperationsByDockingStationsAndSession', "EndDateTime", 'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] ) ) 
+				```
+
+	annotation PBI_Id = c04d585ae1974e0d8b2367b22465e6b9
+

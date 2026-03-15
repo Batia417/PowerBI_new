@@ -1,0 +1,171 @@
+table OperationsByWashStationsAndSession
+	lineageTag: a67aa7cc-c2e3-4e7d-a871-23dcec7e7475
+
+	column SuccessedWashOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: a7ca3134-9f3a-4872-a03e-5a4c0ec811f7
+		summarizeBy: none
+		sourceColumn: SuccessedWashOperations
+
+		annotation SummarizationSetBy = User
+
+	column TotalWashOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: eaa5cdc0-9506-4bc6-a12e-8d325f81c513
+		summarizeBy: none
+		sourceColumn: TotalWashOperations
+
+		annotation SummarizationSetBy = Automatic
+
+	column Farm
+		dataType: int64
+		formatString: 0
+		lineageTag: 84808bc9-199d-497f-bbc9-61edf734fcba
+		summarizeBy: none
+		sourceColumn: Farm
+
+		annotation SummarizationSetBy = User
+
+	column SiteId
+		dataType: string
+		lineageTag: b3cfb0ed-0ec2-4c87-8a19-cbc51aff7b69
+		summarizeBy: none
+		sourceColumn: SiteId
+
+		annotation SummarizationSetBy = Automatic
+
+	column SessionDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 07acddb3-8a14-446f-a656-78f20e51212e
+		summarizeBy: none
+		sourceColumn: SessionDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column SessionNumber
+		dataType: double
+		formatString: 0
+		lineageTag: e05e006a-017a-4e14-a206-29983bf4ecf0
+		summarizeBy: none
+		sourceColumn: SessionNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column PlatformNumber
+		dataType: int64
+		formatString: 0
+		lineageTag: 75ac5292-5bc7-49cf-ab97-53a1c594a202
+		summarizeBy: none
+		sourceColumn: PlatformNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column LocationType
+		dataType: int64
+		formatString: 0
+		lineageTag: f6f8d243-2c2f-4f94-a4f2-d83e636e9beb
+		summarizeBy: none
+		sourceColumn: LocationType
+
+		annotation SummarizationSetBy = Automatic
+
+	column LocationId
+		dataType: int64
+		formatString: 0
+		lineageTag: 54fd0da8-9e02-4867-8fda-217334b1155c
+		summarizeBy: none
+		sourceColumn: LocationId
+
+		annotation SummarizationSetBy = User
+
+	column SuccessWashOperationsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 28ec00e3-4374-4a93-a01d-0af530187988
+		summarizeBy: none
+		sourceColumn: SuccessWashOperationsPercent
+
+		annotation SummarizationSetBy = User
+
+	column SessonDateAndNumberCombined
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 71846dd5-607e-411d-a8a9-9e7bf5a8d141
+		summarizeBy: none
+		sourceColumn: SessonDateAndNumberCombined
+
+		annotation SummarizationSetBy = Automatic
+
+	column FarmSiteKey
+		dataType: string
+		lineageTag: f42661b9-31b9-447f-98ac-775711a75413
+		summarizeBy: none
+		sourceColumn: FarmSiteKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column AverageTimeOfWashDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 41c362b0-051c-4044-853a-772984b813a8
+		summarizeBy: none
+		sourceColumn: AverageTimeOfWashDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	partition OperationsByWashStationsAndSession = m
+		mode: import
+		source = ```
+				let
+				    Source = LoadTableFromFolder(Environment, "OperationsByWashStationsAndSession"),
+				    #"Filtered Rows1" = Table.SelectRows(Source, each ([Farm] <> null)),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Filtered Rows1",{{"Farm", Int64.Type}, {"SiteId", type text}, {"SessionDate", type datetime}, {"SessionNumber", Int64.Type}, {"PlatformNumber", Int64.Type}, {"LocationType", Int64.Type}, {"LocationId", Int64.Type}, {"SuccessedWashOperations", Int64.Type}, {"TotalWashOperations", Int64.Type}, {"AverageTimeOfWashInMs", Int64.Type}, {"SuccessWashOperationsPercent", Int64.Type}}),
+				    #"Added to Column" = Table.TransformColumns(#"Changed Type", {{"SessionNumber", each _ + 1, type number}}),
+				    #"Filtered Rows" = Table.SelectRows(#"Added to Column", each [Farm] <> null),
+				    #"Convert Ms Columns To Duration" = Table.TransformColumns(
+				    #"Filtered Rows",
+				    List.Transform(
+				        List.Select(
+				            Table.ColumnNames(#"Filtered Rows"),
+				            each Text.Contains(_, "Ms")        // find all columns with "Ms" in name
+				        ),
+				        each { _, 
+				            (value) => if value <> null then #duration(0,0,0, value / 1000) else null,
+				            type duration
+				        }
+				    )
+				    ),
+				    #"Rename Ms to Duration" = Table.TransformColumnNames(#"Convert Ms Columns To Duration", each Text.Replace(_, "InMs", "Duration")),
+				    #"Convert Percent Columns To Decimal" = Table.TransformColumns(
+				        #"Rename Ms to Duration",
+				        List.Transform(
+				            List.Select(
+				                Table.ColumnNames(#"Rename Ms to Duration"),
+				                each Text.Contains(_, "Percent")        // find all columns with "Ms" in name
+				            ),
+				            each { _, 
+				                (value) => if value <> null then value / 100 else null,
+				                type number
+				            }
+				        )
+				    ),
+				    #"Added Custom" = Table.AddColumn(#"Convert Percent Columns To Decimal" , "SessonDateAndNumberCombined", each #datetime(Date.Year([SessionDate]), Date.Month([SessionDate]), Date.Day([SessionDate]), [SessionNumber],0,0)),
+				    #"Changed Type2" = Table.TransformColumnTypes(#"Added Custom",{{"SessonDateAndNumberCombined", type datetime}}),
+				    #"Inserted Merged Column" = Table.AddColumn(#"Changed Type2", "FarmSiteKey", each Text.Combine({Text.From([Farm]), [SiteId]}, "_"), type text)
+				in
+				    #"Inserted Merged Column"
+				```
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

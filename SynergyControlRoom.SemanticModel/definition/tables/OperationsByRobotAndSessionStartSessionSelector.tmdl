@@ -1,0 +1,20 @@
+table OperationsByRobotAndSessionStartSessionSelector
+	lineageTag: b0f2520b-39ce-4387-ac5f-c565a3538ca7
+
+	column StartDateTime
+		formatString: dd/mm/yyyy h
+		lineageTag: df3a0016-4dca-487f-8875-e6985059937d
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [StartDateTime]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	partition OperationsByRobotAndSessionStartSessionSelector = calculated
+		mode: import
+		source = DISTINCT ( SELECTCOLUMNS ( 'OperationsByRobotAndSession', "StartDateTime", 'OperationsByRobotAndSession'[SessonDateAndNumberCombined] ) )
+
+	annotation PBI_Id = db1533650c5a48c18ec9ac20f3c6c1d5
+

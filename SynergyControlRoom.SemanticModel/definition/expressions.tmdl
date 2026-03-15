@@ -1,0 +1,123 @@
+expression DaysBack = 180 meta [IsParameterQuery=true, Type="Number", IsParameterQueryRequired=true]
+	lineageTag: 193e397e-7431-4550-9ff2-14590a6adef6
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Number
+
+expression fxMsToMinutes =
+		(msTable as table) as table =>
+		let
+		    MsColumns = List.Select(Table.ColumnNames(msTable), each Text.EndsWith(_, "Ms")),
+		    TransformList = List.Transform(MsColumns, each {_, each _ / 60000, type number}),
+		    Converted = Table.TransformColumns(msTable, TransformList)
+		in
+		    Converted
+	lineageTag: 640b1856-6331-4453-841e-ed0f7625341b
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Function
+
+expression Environment = "Dev" meta [IsParameterQuery=true, List={"Dev", "Production"}, DefaultValue="Dev", Type="Text", IsParameterQueryRequired=true]
+	lineageTag: f47e949c-f777-4049-8665-68d51443ef41
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+
+expression LoadTableFromFolder = ```
+		let
+		    LoadTableFromFolder = (env as text, folderPath as text) =>
+		        let
+		            Source = 
+		                if env = "Dev" then 
+		                        AzureStorage.DataLake("https://afimilkdatalakedev.dfs.core.windows.net/gold/")
+		                else if env = "Production" then
+		                    let
+		                        AlphaData = AzureStorage.DataLake("https://afimilkdatalakealpha.dfs.core.windows.net/gold/"),
+		                        ProductionData = AzureStorage.DataLake("https://afimilkdatalakeprod.dfs.core.windows.net/gold/")
+		                    in
+		                        Table.Combine({AlphaData, ProductionData})
+		                else 
+		                    error "Invalid environment",
+		
+		            // Filter to specified folder and .parquet files only
+		            Filtered = Table.SelectRows(Source, each 
+		                Text.Contains([Folder Path], folderPath) and 
+		                Text.EndsWith([Name], ".parquet") and
+		                [Attributes]?[Hidden]? <> true),
+		
+		            // Load Parquet files
+		            Result = 
+		                if Table.IsEmpty(Filtered) then
+		                    #table({}, {})  // Empty table if no files found
+		                else
+		                    let
+		                        // Add column with Parquet data
+		                        AddParquetData = Table.AddColumn(Filtered, "ParquetData", 
+		                            each Parquet.Document([Content])
+		                        ),
+		                        
+		                        // Combine all Parquet files into one table
+		                        CombinedData = Table.Combine(AddParquetData[ParquetData])
+		                    in
+		                        CombinedData
+		        in
+		            Result
+		in
+		    LoadTableFromFolder
+		```
+	lineageTag: e5913df1-2f12-4138-b56e-32ec6b090d5e
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Function
+
+expression LoadFarmCodeMappingCSV = ```
+		let
+		    LoadFarmCodeMappingCSV = (env as text) =>
+		        let
+		            Source = 
+		                if env = "Dev" then 
+		                        AzureStorage.DataLake("https://afimilkdatalakedev.dfs.core.windows.net/gold/FarmCodeMapping.csv")
+		                else if env = "Production" then
+		                    let
+		                        AlphaData = AzureStorage.DataLake("https://afimilkdatalakealpha.dfs.core.windows.net/gold/FarmCodeMapping.csv"),
+		                        ProductionData = AzureStorage.DataLake("https://afimilkdatalakeprod.dfs.core.windows.net/gold/FarmCodeMapping.csv")
+		                    in
+		                        Table.Combine({AlphaData, ProductionData})
+		                else 
+		                    error "Invalid environment",
+		
+		            // Load CSV files
+		            Result = 
+		                if Table.IsEmpty(Source) then
+		                    #table({}, {})
+		                else
+		                    let
+		                    // Load and process each CSV file individually
+		                    AddCSVData = Table.AddColumn(Source, "CSVData", 
+		                        each 
+		                            let
+		                                CsvData = Csv.Document([Content], [Delimiter=",", Encoding=65001]),
+		                                Promoted = Table.PromoteHeaders(CsvData, [PromoteAllScalars=true])
+		                            in
+		                                Promoted
+		                    ),
+		                    
+		                    // Combine all processed CSV files (now with headers already promoted)
+		                    CombinedData = Table.Combine(AddCSVData[CSVData])
+		                in
+		                    CombinedData
+		        in
+		            Result
+		in
+		    LoadFarmCodeMappingCSV
+		```
+	lineageTag: 7e57db72-d83e-4081-82da-cb1960e53a01
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Function
+

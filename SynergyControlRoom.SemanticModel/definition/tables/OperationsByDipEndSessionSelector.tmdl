@@ -1,0 +1,20 @@
+table OperationsByDipEndSessionSelector
+	lineageTag: 6abd527e-48a9-43a7-acec-a2ebdab92735
+
+	column 'End DateTime'
+		formatString: dd/mm/yyyy h
+		lineageTag: a06081c7-9eb0-4390-9613-e05431709d13
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [End DateTime]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	partition OperationsByDipEndSessionSelector = calculated
+		mode: import
+		source = DISTINCT ( SELECTCOLUMNS ( 'operationsbyDip', "End DateTime", 'OperationsByDip'[SessonDateAndNumberCombined] ) )
+
+	annotation PBI_Id = fe77f5eb51d44e29b71fce0ba744ca28
+

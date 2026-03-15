@@ -1,0 +1,364 @@
+table MilkingByLoad
+	lineageTag: 0729dc44-232d-406a-a670-dc28265add55
+
+	measure SlicerMilkingByLoad = ```
+			
+			VAR _start = SELECTEDVALUE('MilkingByLoadStartSessionSelector'[StartDateTime])
+			VAR _end = SELECTEDVALUE('MilkingByLoadEndSessionSelector'[EndDateTime])
+			RETURN
+			IF(
+			    ISBLANK(_start) || ISBLANK(_end),
+			    1,
+			    IF(
+			    COUNTROWS(
+			        FILTER(
+			            VALUES('MilkingByLoad'[SessonDateAndNumberCombined]),
+			            'MilkingByLoad'[SessonDateAndNumberCombined] >= _start &&
+			            'MilkingByLoad'[SessonDateAndNumberCombined] <= _end
+			        )
+			    ) > 0, 1, 0)
+			)
+			
+			
+			
+			
+			```
+		formatString: 0
+		lineageTag: 660e3a9c-d630-4011-91e9-ed5f73cbf3ff
+
+	column StartTime
+		dataType: dateTime
+		formatString: HH:nn:ss
+		lineageTag: 718ab1da-4539-4539-9da9-165817c9cfeb
+		summarizeBy: none
+		sourceColumn: StartTime
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column EndTime
+		dataType: dateTime
+		formatString: HH:mm:ss
+		lineageTag: 64314c03-fa11-4145-8bef-1627c2956172
+		summarizeBy: none
+		sourceColumn: EndTime
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column TotalMilkedCows
+		dataType: int64
+		formatString: 0
+		lineageTag: 5ebaf14d-f3e6-48e9-befd-ac1b4c8f894d
+		summarizeBy: none
+		sourceColumn: TotalMilkedCows
+
+		annotation SummarizationSetBy = User
+
+	column TotalRoboticMilkedCows
+		dataType: int64
+		formatString: 0
+		lineageTag: 4b6c88e5-34cf-444d-8881-b183a325f564
+		summarizeBy: none
+		sourceColumn: TotalRoboticMilkedCows
+
+		annotation SummarizationSetBy = User
+
+	column TotalNotForRoboticMilkingCows
+		dataType: int64
+		formatString: 0
+		lineageTag: e8415f8e-a510-42f4-a6ca-ad008afe7363
+		summarizeBy: none
+		sourceColumn: TotalNotForRoboticMilkingCows
+
+		annotation SummarizationSetBy = User
+
+	column MilkersStartTime
+		dataType: dateTime
+		formatString: HH:nn:ss
+		lineageTag: c31934c8-a826-4ecd-adc4-090c809bee5b
+		summarizeBy: none
+		sourceColumn: MilkersStartTime
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column MilkersEndTime
+		dataType: dateTime
+		formatString: HH:nn:ss
+		lineageTag: 4f42d329-292e-4013-823a-88cbd7eed4fa
+		summarizeBy: none
+		sourceColumn: MilkersEndTime
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column CowsLoadingEndTime
+		dataType: dateTime
+		formatString: HH:mm:ss
+		lineageTag: c6775d4c-6d10-461e-8e68-3b907d531f1a
+		summarizeBy: none
+		sourceColumn: CowsLoadingEndTime
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column TotalRejectedMilkingCows
+		dataType: int64
+		formatString: 0
+		lineageTag: eda3b29f-153f-430c-94c7-1fefe31410da
+		summarizeBy: none
+		sourceColumn: TotalRejectedMilkingCows
+
+		annotation SummarizationSetBy = User
+
+	column TotalEligibleCows
+		dataType: int64
+		formatString: 0
+		lineageTag: 01c8918e-08bb-4547-8e9e-dfc43b18c633
+		summarizeBy: none
+		sourceColumn: TotalEligibleCows
+
+		annotation SummarizationSetBy = User
+
+	column Farm
+		dataType: int64
+		formatString: 0
+		lineageTag: 3a9bc644-57db-460a-bfae-06646edaf20f
+		summarizeBy: none
+		sourceColumn: Farm
+
+		annotation SummarizationSetBy = User
+
+	column SiteId
+		dataType: string
+		lineageTag: 3c911ecc-1dd2-49d6-9ef8-33e713b07a88
+		summarizeBy: none
+		sourceColumn: SiteId
+
+		annotation SummarizationSetBy = Automatic
+
+	column SessionDate
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 86cb572c-d898-4b3d-8175-7e3ff10a28c1
+		summarizeBy: none
+		sourceColumn: SessionDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column SessionNumber
+		dataType: int64
+		formatString: 0
+		lineageTag: 5172154d-56ad-465d-afee-d10208be01a6
+		summarizeBy: none
+		sourceColumn: SessionNumber
+
+		annotation SummarizationSetBy = User
+
+	column PlatformNumber
+		dataType: int64
+		formatString: 0
+		lineageTag: ae289839-db6b-46ca-87c4-6ef81134c582
+		summarizeBy: none
+		sourceColumn: PlatformNumber
+
+		annotation SummarizationSetBy = User
+
+	column LoadNumber
+		dataType: int64
+		formatString: 0
+		lineageTag: d11a573a-dd0a-41b7-b2e5-cffd52c1d5c7
+		summarizeBy: none
+		sourceColumn: LoadNumber
+
+		annotation SummarizationSetBy = User
+
+	column TotalRoboticFirstAttach
+		dataType: int64
+		formatString: 0
+		lineageTag: 8daa219f-7d4d-49cc-bf2f-682970918e83
+		summarizeBy: none
+		sourceColumn: TotalRoboticFirstAttach
+
+		annotation SummarizationSetBy = User
+
+	column TotalRoboticAnyAttach
+		dataType: int64
+		formatString: 0
+		lineageTag: 84fe63ca-99a1-46c2-a1b5-e6ab4b7d0bde
+		summarizeBy: none
+		sourceColumn: TotalRoboticAnyAttach
+
+		annotation SummarizationSetBy = User
+
+	column RoboticFirstAttachPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 48b6fbbe-4c0c-4adf-9fc3-ddc0c085bf5a
+		summarizeBy: none
+		sourceColumn: RoboticFirstAttachPercent
+
+		annotation SummarizationSetBy = User
+
+	column RoboticAnyAttachPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 007ed9c2-5ce8-46df-84e5-1d9e77f86657
+		summarizeBy: none
+		sourceColumn: RoboticAnyAttachPercent
+
+		annotation SummarizationSetBy = User
+
+	column AutomationPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 1b2a0995-c49d-47e5-9619-fa56a249d0b1
+		summarizeBy: none
+		sourceColumn: AutomationPercent
+
+		annotation SummarizationSetBy = User
+
+	column MilkersEfficiencyPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 4e362e14-f8a1-45b1-be55-160b25b41464
+		summarizeBy: none
+		sourceColumn: MilkersEfficiencyPercent
+
+		annotation SummarizationSetBy = User
+
+	column SessonDateAndNumberCombined
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 7d7d9b3b-1a1d-4164-b97c-aadd35b955a3
+		summarizeBy: none
+		sourceColumn: SessonDateAndNumberCombined
+
+		annotation SummarizationSetBy = Automatic
+
+	column FarmSiteKey
+		dataType: string
+		lineageTag: 9557458e-d9eb-4f4e-87a1-a8fe3e3fc7f4
+		summarizeBy: none
+		sourceColumn: FarmSiteKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsFullLoad
+		dataType: int64
+		formatString: 0
+		lineageTag: 09f47281-c684-48c0-ae0e-acec4c975c18
+		summarizeBy: none
+		sourceColumn: IsFullLoad
+
+		annotation SummarizationSetBy = User
+
+	column 'Is Load Full'
+		dataType: string
+		lineageTag: 0f2eeb91-deb8-45e3-b40b-bf85ce99cebd
+		summarizeBy: none
+		sourceColumn: Is Load Full
+
+		annotation SummarizationSetBy = Automatic
+
+	column MilkingTimeDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 3f2b5d04-9cec-444f-93fb-4524e76dffb0
+		summarizeBy: none
+		sourceColumn: MilkingTimeDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MilkersTimeDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 7848960d-7c49-4812-8fcf-40ca71043b47
+		summarizeBy: none
+		sourceColumn: MilkersTimeDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column CowsLoadingTimeDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: dd62c853-7081-4b71-9f6e-38fde90c52df
+		summarizeBy: none
+		sourceColumn: CowsLoadingTimeDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	partition MilkingByLoad = m
+		mode: import
+		source = ```
+				let
+				    Source = LoadTableFromFolder(Environment, "MilkingByLoad"),
+				    #"Changed Type1" = Table.TransformColumnTypes(Source, {{"Farm", Int64.Type}, {"SiteId", type text}, {"SessionDate", type datetime}, {"SessionNumber", Int64.Type}, {"PlatformNumber", Int64.Type}, {"LoadNumber", Int64.Type}, {"StartTime", type datetime}, {"EndTime", type datetime}, {"MilkersStartTime", type datetime}, {"MilkersEndTime", type datetime}, {"CowsLoadingEndTime", type datetime}, {"TotalMilkedCows", Int64.Type}, {"TotalRoboticMilkedCows", Int64.Type}, {"TotalNotForRoboticMilkingCows", Int64.Type}, {"TotalRejectedMilkingCows", Int64.Type}, {"TotalRoboticFirstAttach", Int64.Type}, {"TotalRoboticAnyAttach", Int64.Type}, {"TotalEligibleCows", Int64.Type}, {"MilkingTimeInMs", Int64.Type}, {"MilkersTimeInMs", Int64.Type}, {"CowsLoadingTimeInMs", Int64.Type}, {"RoboticFirstAttachPercent", Int64.Type}, {"RoboticAnyAttachPercent", Int64.Type}, {"AutomationPercent", type number}, {"MilkersEfficiencyPercent", type number}, {"IsFullLoad", Int64.Type}}),
+				    #"Filtered Rows1" = Table.SelectRows(#"Changed Type1", each ([Farm] <> null)),
+				    #"Added to Column" = Table.TransformColumns(#"Filtered Rows1", {{"SessionNumber", each _ + 1, Int64.Type}}),
+				    #"Filtered Rows" = Table.SelectRows(#"Added to Column", each [Farm] <> null),
+				    #"Convert Ms Columns To Duration" = Table.TransformColumns(
+				        #"Filtered Rows",
+				        List.Transform(
+				            List.Select(
+				                Table.ColumnNames(#"Filtered Rows"),
+				                each Text.Contains(_, "Ms")        // find all columns with "Ms" in name
+				            ),
+				            each { _, 
+				                (value) => if value <> null then #duration(0,0,0, value / 1000) else null,
+				                type duration
+				            }
+				        )
+				    ),
+				    #"Rename Ms to Duration" = Table.TransformColumnNames(#"Convert Ms Columns To Duration", each Text.Replace(_, "InMs", "Duration")),
+				    #"Convert Percent Columns To Decimal" = Table.TransformColumns(
+				        #"Rename Ms to Duration",
+				        List.Transform(
+				            List.Select(
+				                Table.ColumnNames(#"Rename Ms to Duration"),
+				                each Text.Contains(_, "Percent")        // find all columns with "Ms" in name
+				            ),
+				            each { _, 
+				                (value) => if value <> null then value / 100 else null,
+				                type number
+				            }
+				        )
+				    ),
+				    #"Added Custom" = Table.AddColumn(#"Convert Percent Columns To Decimal", "SessonDateAndNumberCombined", each #datetime(Date.Year([SessionDate]), Date.Month([SessionDate]), Date.Day([SessionDate]), [SessionNumber],0,0)),
+				    #"Changed Type2" = Table.TransformColumnTypes(#"Added Custom",{{"SessonDateAndNumberCombined", type datetime}}),
+				    #"Inserted Merged Column" = Table.AddColumn(#"Changed Type2", "FarmSiteKey", each Text.Combine({Text.From([Farm]), [SiteId]}, "_"), type text),
+				    #"Added Conditional Column" = Table.AddColumn(#"Inserted Merged Column", "Is Load Full", each if [IsFullLoad] = 1 then "Yes" else if [IsFullLoad] = 0 then "No" else null)
+				in
+				    #"Added Conditional Column"
+				```
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

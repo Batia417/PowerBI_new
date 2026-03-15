@@ -1,0 +1,22 @@
+table OperationsByBrushEndSessionSelector
+	lineageTag: 81077b73-0356-44d8-8746-b64362e2cffd
+
+	column EndDateTime
+		formatString: dd/mm/yyyy h
+		lineageTag: e8e2b976-bcbf-4f59-93e5-3032970d7844
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [EndDateTime]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	partition OperationsByBrushEndSessionSelector = calculated
+		mode: import
+		source = ```
+				DISTINCT ( SELECTCOLUMNS ( 'OperationsByBrush', "EndDateTime", 'OperationsByBrush'[SessonDateAndNumberCombined] ) ) 
+				```
+
+	annotation PBI_Id = a18e095bebe242aa9c471871ee3c3089
+

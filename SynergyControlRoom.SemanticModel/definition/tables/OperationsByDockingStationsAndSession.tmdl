@@ -1,0 +1,588 @@
+table OperationsByDockingStationsAndSession
+	lineageTag: 5e0e42b9-35a2-4fe8-afd4-60ffab856017
+
+	measure MeasureTotalTakeOperationWithFilter = ```
+			
+			 VAR _start = MIN ( 'OperationsByDockingStationsAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByDockingStationsAndSessionEndSessionSelector'[EndDateTime] )
+			RETURN
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        SUM ('OperationsByDockingStationsAndSession'[TotalTakeOperations]),
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    SUM ('OperationsByDockingStationsAndSession'[TotalTakeOperations])
+			)
+			```
+		formatString: 0
+		lineageTag: 0b720113-b469-45ba-ba27-f99d512ebb37
+
+	measure MeasureTotalReturnOperationWithFilter = ```
+			
+			 VAR _start = MIN ( 'OperationsByDockingStationsAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByDockingStationsAndSessionEndSessionSelector'[EndDateTime] )
+			RETURN
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        SUM ( 'OperationsByDockingStationsAndSession'[TotalReturnOperations] ),
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    SUM ('OperationsByDockingStationsAndSession'[TotalReturnOperations])
+			)
+			```
+		formatString: 0
+		lineageTag: 594d1666-c91b-4499-8f97-fd916de2c76b
+
+	measure MeasureTakeSuccessPercentAverageWithFilter = ```
+			
+			 VAR _start = MIN ( 'OperationsByDockingStationsAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByDockingStationsAndSessionEndSessionSelector'[EndDateTime] )
+			RETURN
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        SUM ('OperationsByDockingStationsAndSession'[SuccessedTakeOperations]) / SUM ('OperationsByDockingStationsAndSession'[TotalTakeOperations]),
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    SUM ('OperationsByDockingStationsAndSession'[SuccessedTakeOperations]) / SUM ('OperationsByDockingStationsAndSession'[TotalTakeOperations])
+			)
+			```
+		formatString: 0%;-0%;0%
+		lineageTag: 7beabdb4-226e-4cb9-9224-b4d5e0a52c25
+
+	measure MeasureReturnSuccessPercentAverageWithFilter = ```
+			
+			 VAR _start = MIN ( 'OperationsByDockingStationsAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByDockingStationsAndSessionEndSessionSelector'[EndDateTime] )
+			RETURN
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        SUM ('OperationsByDockingStationsAndSession'[SuccessedReturnOperations]) / SUM ('OperationsByDockingStationsAndSession'[TotalReturnOperations]),
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    SUM ('OperationsByDockingStationsAndSession'[SuccessedReturnOperations]) / SUM ('OperationsByDockingStationsAndSession'[TotalReturnOperations])
+			)
+			```
+		formatString: 0%;-0%;0%
+		lineageTag: d7c69df1-f5f8-4638-9f8e-3ef55775bf47
+
+	measure MeasureTakeTimeAverageWithFilter =
+			
+			VAR _start = MIN ( 'OperationsByDockingStationsAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByDockingStationsAndSessionEndSessionSelector'[EndDateTime] )
+			Var _avgTime =
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        AVERAGE('OperationsByDockingStationsAndSession'[AverageTimeOfTakeOperationsDuration]),
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    AVERAGE('OperationsByDockingStationsAndSession'[AverageTimeOfTakeOperationsDuration])
+			)
+			RETURN
+			FORMAT(_avgTime, "nn:ss")
+		lineageTag: f4238aca-6e6a-44ba-9e92-29658b03f79d
+
+	measure MeasureReturnTimeAverageWithFilter =
+			
+			VAR _start = MIN ( 'OperationsByDockingStationsAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByDockingStationsAndSessionEndSessionSelector'[EndDateTime] )
+			Var _avgTime =
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        AVERAGE('OperationsByDockingStationsAndSession'[AverageTimeOfReturnOperationsDuration]),
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    AVERAGE('OperationsByDockingStationsAndSession'[AverageTimeOfReturnOperationsDuration])
+			)
+			RETURN
+			FORMAT(_avgTime, "nn:ss")
+		lineageTag: 07326559-cbcb-4057-b085-b952abb6d9ce
+
+	measure MeasureMaxTakeTimeWithFilter =
+			
+			VAR _start = MIN ( 'OperationsByDockingStationsAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByDockingStationsAndSessionEndSessionSelector'[EndDateTime] )
+			Var _avgTime =
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        MAX('OperationsByDockingStationsAndSession'[MaxTimeOfTakeOperationsDuration]),
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    MAX('OperationsByDockingStationsAndSession'[MaxTimeOfTakeOperationsDuration])
+			)
+			RETURN
+			FORMAT(_avgTime, "nn:ss")
+		lineageTag: 3b127593-28f0-4404-a58c-d767a24a349c
+
+	measure MeasureMaxReturnTimeWithFilter =
+			
+			VAR _start = MIN ( 'OperationsByDockingStationsAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByDockingStationsAndSessionEndSessionSelector'[EndDateTime] )
+			Var _avgTime =
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        MAX('OperationsByDockingStationsAndSession'[MaxTimeOfReturnOperationsDuration]),
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    MAX('OperationsByDockingStationsAndSession'[MaxTimeOfReturnOperationsDuration])
+			)
+			RETURN
+			FORMAT(_avgTime, "nn:ss")
+		lineageTag: bf3c64df-b250-4f16-993d-4d59667e17d0
+
+	measure MeasureMinTakeTimeWithFilter =
+			
+			VAR _start = MIN ( 'OperationsByDockingStationsAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByDockingStationsAndSessionEndSessionSelector'[EndDateTime] )
+			Var _avgTime =
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        MIN('OperationsByDockingStationsAndSession'[MinTimeOfTakeOperationsDuration]),
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    MIN('OperationsByDockingStationsAndSession'[MinTimeOfTakeOperationsDuration])
+			)
+			RETURN
+			FORMAT(_avgTime, "nn:ss")
+		lineageTag: c3b911e3-0263-4519-af93-4f1d02fcf2ad
+
+	measure MeasureMinReturnTimeWithFilter =
+			
+			VAR _start = MIN ( 'OperationsByDockingStationsAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByDockingStationsAndSessionEndSessionSelector'[EndDateTime] )
+			Var _avgTime =
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        MIN('OperationsByDockingStationsAndSession'[MinTimeOfReturnOperationsDuration]),
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    MIN('OperationsByDockingStationsAndSession'[MinTimeOfReturnOperationsDuration])
+			)
+			RETURN
+			FORMAT(_avgTime, "nn:ss")
+		lineageTag: fdd38e0b-4ab4-41af-b950-6c9384304958
+
+	measure SlicerOperationsByDockingStationsAndSession = ```
+			
+			VAR _start = SELECTEDVALUE('OperationsByDockingStationsAndSessionStartSessionSelector'[StartDateTime])
+			VAR _end = SELECTEDVALUE('OperationsByDockingStationsAndSessionEndSessionSelector'[EndDateTime])
+			RETURN
+			IF(
+			    ISBLANK(_start) || ISBLANK(_end),
+			    1,
+			    IF(
+			    COUNTROWS(
+			        FILTER(
+			            VALUES('OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined]),
+			            'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] >= _start &&
+			            'OperationsByDockingStationsAndSession'[SessonDateAndNumberCombined] <= _end
+			        )
+			    ) > 0, 1, 0)
+			)
+			
+			
+			
+			
+			```
+		formatString: #,0
+		lineageTag: 8ca5d0d4-6c34-4558-8ec3-4c607acb839a
+
+	measure StationCapacityFilter =
+			
+			VAR CurrentStation = SELECTEDVALUE('OperationsByDockingStationsAndSession'[StationName])
+			VAR SelectedSite = SELECTEDVALUE('FarmsSiteName'[FarmSiteName])
+			
+			RETURN
+			IF(
+			    ISBLANK(CurrentStation) || ISBLANK(SelectedSite),
+			    1,
+			    CALCULATE(
+			        COUNTROWS('OperationsByDockingStationsAndSession'),
+			        REMOVEFILTERS('OperationsByDockingStationsAndSession'),
+			        -- This forces the measure to look ONLY at the farm selected in your slicer
+			        'FarmsSiteName'[FarmSiteName] = SelectedSite,
+			        'OperationsByDockingStationsAndSession'[StationName] = CurrentStation
+			    )
+			)
+		formatString: 0
+		lineageTag: 08e31ce7-33ec-4ecc-ba66-3d9830dab68a
+
+	measure DataCheck = ```
+			
+			IF(
+			    ISBLANK([MeasureTotalTakeOperationWithFilter]), 
+			    0, 
+			    1
+			)
+			```
+		formatString: 0
+		lineageTag: ec429e22-372a-4b9c-950b-d3395705566f
+
+	column SuccessedTakeOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: b9f5a7f9-8b98-4d07-86a9-f4a887206ac1
+		summarizeBy: none
+		sourceColumn: SuccessedTakeOperations
+
+		annotation SummarizationSetBy = User
+
+	column TotalTakeOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 2cb801b7-b9c2-4c21-8a16-24e28b228f94
+		summarizeBy: none
+		sourceColumn: TotalTakeOperations
+
+		annotation SummarizationSetBy = User
+
+	column SuccessedReturnOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: ea19acfd-6f50-42e6-a21a-0ce4ea417b02
+		summarizeBy: none
+		sourceColumn: SuccessedReturnOperations
+
+		annotation SummarizationSetBy = User
+
+	column TotalReturnOperations
+		dataType: int64
+		formatString: 0
+		lineageTag: 68a786f5-a10f-4a98-93cb-d0a33c3d4ce9
+		summarizeBy: none
+		sourceColumn: TotalReturnOperations
+
+		annotation SummarizationSetBy = User
+
+	column StationName
+		dataType: string
+		lineageTag: 361e66e4-2b9a-4dc7-94df-e7f8325487f4
+		summarizeBy: none
+		sourceColumn: StationName
+
+		annotation SummarizationSetBy = Automatic
+
+	column SuccessedToolsTakeAndReturn
+		dataType: int64
+		formatString: 0
+		lineageTag: 8a0676c3-a2bf-4a6b-af72-3c322a6f19a3
+		summarizeBy: none
+		sourceColumn: SuccessedToolsTakeAndReturn
+
+		annotation SummarizationSetBy = User
+
+	column TotalToolsTakeAndReturn
+		dataType: int64
+		formatString: 0
+		lineageTag: 14382581-40dd-43ea-9ba9-c78be9e12447
+		summarizeBy: none
+		sourceColumn: TotalToolsTakeAndReturn
+
+		annotation SummarizationSetBy = User
+
+	column Farm
+		dataType: int64
+		formatString: 0
+		lineageTag: 0504330e-98aa-47bd-aa5a-cf5a57473ab5
+		summarizeBy: none
+		sourceColumn: Farm
+
+		annotation SummarizationSetBy = User
+
+	column SiteId
+		dataType: string
+		lineageTag: 66b69304-f837-4a9f-a30c-8e3139fca482
+		summarizeBy: none
+		sourceColumn: SiteId
+
+		annotation SummarizationSetBy = Automatic
+
+	column SessionDate
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 3d8fe036-e5a7-4949-8756-ac99d60fb9a7
+		summarizeBy: none
+		sourceColumn: SessionDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column SessionNumber
+		dataType: double
+		formatString: 0
+		lineageTag: 235b1439-162c-490f-9796-8bf6379cef2a
+		summarizeBy: none
+		sourceColumn: SessionNumber
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = User
+
+	column PlatformNumber
+		dataType: int64
+		formatString: 0
+		lineageTag: 8974a5cd-8c5f-47e7-99db-410ee22f9e12
+		summarizeBy: none
+		sourceColumn: PlatformNumber
+
+		annotation SummarizationSetBy = User
+
+	column LocationType
+		dataType: int64
+		formatString: 0
+		lineageTag: e2fe63ee-3257-48b5-acf1-c151b77a47a2
+		summarizeBy: none
+		sourceColumn: LocationType
+
+		annotation SummarizationSetBy = User
+
+	column LocationId
+		dataType: int64
+		formatString: 0
+		lineageTag: 2bb27fa9-c85e-4401-9ffc-1ae4587db292
+		summarizeBy: none
+		sourceColumn: LocationId
+
+		annotation SummarizationSetBy = User
+
+	column SuccessTakeOperationsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 4b30c3e7-3a06-4527-a0bd-fe1c5c686175
+		summarizeBy: none
+		sourceColumn: SuccessTakeOperationsPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessReturnOperationsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: baae52a7-6b4d-4ceb-b07c-3e3745cf1443
+		summarizeBy: none
+		sourceColumn: SuccessReturnOperationsPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessToolTakeAndReturnPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: df8f6c54-aa7a-47bd-a2f9-cf53e77f946f
+		summarizeBy: none
+		sourceColumn: SuccessToolTakeAndReturnPercent
+
+		annotation SummarizationSetBy = User
+
+	column FarmSiteKey
+		dataType: string
+		lineageTag: 445347fa-8317-4d51-b471-703006a5e46c
+		summarizeBy: none
+		sourceColumn: FarmSiteKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column AverageTimeOfTakeOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 7999fbd7-dd72-424a-aeef-425cb5bf067c
+		summarizeBy: none
+		sourceColumn: AverageTimeOfTakeOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MinTimeOfTakeOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 9211e52b-a729-4ced-a6d5-36515176226e
+		summarizeBy: none
+		sourceColumn: MinTimeOfTakeOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MaxTimeOfTakeOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 03d416ba-791a-4bbe-9b77-6567e6bb5847
+		summarizeBy: none
+		sourceColumn: MaxTimeOfTakeOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column AverageTimeOfReturnOperationsDuration
+		dataType: double
+		lineageTag: 0e296e8a-0605-49cd-93b4-6f5726e8d2b2
+		summarizeBy: none
+		sourceColumn: AverageTimeOfReturnOperationsDuration
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column MinTimeOfReturnOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 53fd4c25-63d1-4211-91d5-ff56f547bbee
+		summarizeBy: none
+		sourceColumn: MinTimeOfReturnOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MaxTimeOfReturnOperationsDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: d8514ad3-c4ac-4e45-95f4-0debde642a39
+		summarizeBy: none
+		sourceColumn: MaxTimeOfReturnOperationsDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column AverageTimeOfToolsTakeAndReturnDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 09f23615-14f0-4483-a587-2069314bc184
+		summarizeBy: none
+		sourceColumn: AverageTimeOfToolsTakeAndReturnDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MinTimeOfToolsTakeAndReturnDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 63e42851-8899-4178-a38b-164ad9622100
+		summarizeBy: none
+		sourceColumn: MinTimeOfToolsTakeAndReturnDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MaxTimeOfToolsTakeAndReturnDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 3747c25d-6b72-4959-b8fb-4d7860e70c01
+		summarizeBy: none
+		sourceColumn: MaxTimeOfToolsTakeAndReturnDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column SessonDateAndNumberCombined
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: bb384a3a-a169-44a3-a9b5-4fcacb00a4ee
+		summarizeBy: none
+		sourceColumn: SessonDateAndNumberCombined
+
+		annotation SummarizationSetBy = Automatic
+
+	partition OperationsByDockingStationsAndSession = m
+		mode: import
+		source = ```
+				let
+				    Source = LoadTableFromFolder(Environment, "OperationsByDockingStationsAndSession"),
+				    #"Filtered Rows" = Table.SelectRows(Source, each ([Farm] <> null)),
+				    #"Added to Column" = Table.TransformColumns(#"Filtered Rows", {{"SessionNumber", each _ + 1, type number}}),
+				    #"Convert Ms Columns To Duration" = Table.TransformColumns(
+				        #"Added to Column",
+				        List.Transform(
+				            List.Select(
+				                Table.ColumnNames(#"Added to Column"),
+				                each Text.Contains(_, "Ms")        // find all columns with "Ms" in name
+				            ),
+				            each { _, 
+				                (value) => if value <> null then #duration(0,0,0, value / 1000) else null,
+				                type duration
+				            }
+				        )
+				    ),
+				    #"Rename Ms to Duration" = Table.TransformColumnNames(#"Convert Ms Columns To Duration", each Text.Replace(_, "InMs", "Duration")),
+				    #"Convert Percent Columns To Decimal" = Table.TransformColumns(
+				        #"Rename Ms to Duration",
+				        List.Transform(
+				            List.Select(
+				                Table.ColumnNames(#"Rename Ms to Duration"),
+				                each Text.Contains(_, "Percent")        // find all columns with "Ms" in name
+				            ),
+				            each { _, 
+				                (value) => if value <> null then value / 100 else null,
+				                type number
+				            }
+				        )
+				    ),
+				    #"Extracted Date" = Table.TransformColumns(#"Convert Percent Columns To Decimal",{{"SessionDate", DateTime.Date, type date}}),
+				    #"Added Custom" = Table.AddColumn(#"Extracted Date", "SessonDateAndNumberCombined", each #datetime(Date.Year([SessionDate]), Date.Month([SessionDate]), Date.Day([SessionDate]), [SessionNumber],0,0)),
+				    #"Changed Type2" = Table.TransformColumnTypes(#"Added Custom",{{"SessonDateAndNumberCombined", type datetime}}),
+				    #"Inserted Merged Column" = Table.AddColumn(#"Changed Type2", "FarmSiteKey", each Text.Combine({Text.From([Farm]), [SiteId]}, "_"), type text),
+				    #"Renamed Columns" = Table.RenameColumns(#"Inserted Merged Column",{{"AverageTimeOfTakeOperationsDuration", "AverageTimeOfTakeOperationsDuration"}})
+				in
+				    #"Renamed Columns"
+				```
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Exception
+

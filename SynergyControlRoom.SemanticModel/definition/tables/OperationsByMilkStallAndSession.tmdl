@@ -1,0 +1,633 @@
+table OperationsByMilkStallAndSession
+	lineageTag: 50e2e12c-2127-48ff-bdd6-0f5cbb9889f2
+
+	measure SlicerSessionFilterByMilkStallAndSession = ```
+			
+			VAR _start = SELECTEDVALUE('OperationsByMilkStallAndSessionStartSessionSelector'[StartDateTime])
+			VAR _end = SELECTEDVALUE('OperationsByMilkStallAndSessionEndSessionSelector'[EndDateTime])
+			RETURN
+			IF(
+			    ISBLANK(_start) || ISBLANK(_end),
+			    1,
+			    IF(
+			    COUNTROWS(
+			        FILTER(
+			            VALUES('OperationsByMilkStallAndSession'[SessonDateAndNumberCombined]),
+			            'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] >= _start &&
+			            'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] <= _end
+			        )
+			    ) > 0, 1, 0)
+			)
+			
+			
+			
+			
+			```
+		formatString: 0
+		lineageTag: 046d4567-a8a4-486d-807a-7b87bc5d6fbb
+
+	measure MeasureTotalBrushOperationWithFilter = ```
+			
+			 VAR _start = MIN ( 'OperationsByMilkStallAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByMilkStallAndSessionEndSessionSelector'[EndDateTime] )
+			RETURN
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        SUM ( 'OperationsByMilkStallAndSession'[TotalBrushes]),
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    SUM ('OperationsByMilkStallAndSession'[TotalBrushes])
+			)
+			```
+		formatString: 0
+		lineageTag: b32baf94-22cb-47f8-a1b3-6b00c9719c90
+
+	measure MeasureTotalAttachOperationWithFilter = ```
+			
+			 VAR _start = MIN ( 'OperationsByMilkStallAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByMilkStallAndSessionEndSessionSelector'[EndDateTime] )
+			RETURN
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        SUM ( 'OperationsByMilkStallAndSession'[TotalAttachments]),
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    SUM ('OperationsByMilkStallAndSession'[TotalAttachments])
+			)
+			```
+		formatString: 0
+		lineageTag: edf0d81a-e973-4988-aa39-52b60f2d8dbd
+
+	measure MeasureTotalDipOperationWithFilter = ```
+			
+			 VAR _start = MIN ( 'OperationsByMilkStallAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByMilkStallAndSessionEndSessionSelector'[EndDateTime] )
+			RETURN
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        SUM ( 'OperationsByMilkStallAndSession'[TotalDips]),
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    SUM ('OperationsByMilkStallAndSession'[TotalDips])
+			)
+			```
+		formatString: 0
+		lineageTag: 69002bfd-cb53-480d-bf35-2005d845309d
+
+	measure MeasureBrushAverageWithFilter =
+			
+			VAR _start = MIN ( 'OperationsByMilkStallAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByMilkStallAndSessionEndSessionSelector'[EndDateTime] )
+			Var _avgTime =
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        AVERAGE('OperationsByMilkStallAndSession'[AverageTimeOfBrushDuration]),
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    AVERAGE('OperationsByMilkStallAndSession'[AverageTimeOfBrushDuration])
+			)
+			RETURN
+			FORMAT(_avgTime, "nn:ss")
+		lineageTag: 55b0e85c-de1b-4534-b07c-1606aae23058
+
+	measure MeasureAttachAverageWithFilter =
+			
+			VAR _start = MIN ( 'OperationsByMilkStallAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByMilkStallAndSessionEndSessionSelector'[EndDateTime] )
+			Var _avgTime =
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        AVERAGE('OperationsByMilkStallAndSession'[AverageTimeOfAttachDuration]),
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    AVERAGE('OperationsByMilkStallAndSession'[AverageTimeOfAttachDuration])
+			)
+			RETURN
+			FORMAT(_avgTime, "nn:ss")
+		lineageTag: e5b4577a-d77d-4103-97a7-28c48f54a24a
+
+	measure MeasureDipAverageWithFilter =
+			
+			VAR _start = MIN ( 'OperationsByMilkStallAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByMilkStallAndSessionEndSessionSelector'[EndDateTime] )
+			Var _avgTime =
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        AVERAGE('OperationsByMilkStallAndSession'[AverageTimeOfDipDuration]),
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    AVERAGE('OperationsByMilkStallAndSession'[AverageTimeOfDipDuration])
+			)
+			RETURN
+			FORMAT(_avgTime, "nn:ss")
+		lineageTag: ff98221e-a44d-4b37-bc2e-75c87a54abfa
+
+	measure MeasureMaxTimeOfAttachWithFilter =
+			
+			VAR _start = MIN ( 'OperationsByMilkStallAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByMilkStallAndSessionEndSessionSelector'[EndDateTime] )
+			Var _avgTime =
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        MAX('OperationsByMilkStallAndSession'[MaxTimeOfAttachDuration]),
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    MAX('OperationsByMilkStallAndSession'[MaxTimeOfAttachDuration])
+			)
+			RETURN
+			FORMAT(_avgTime, "nn:ss")
+		lineageTag: e1f03324-f069-4feb-97e5-2d361c5df8b7
+
+	measure MeasureMaxTimeOfBrushWithFilter =
+			
+			VAR _start = MIN ( 'OperationsByMilkStallAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByMilkStallAndSessionEndSessionSelector'[EndDateTime] )
+			Var _avgTime =
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        MAX('OperationsByMilkStallAndSession'[MaxTimeOfBrushDuration]),
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    MAX('OperationsByMilkStallAndSession'[MaxTimeOfBrushDuration])
+			)
+			RETURN
+			FORMAT(_avgTime, "nn:ss")
+		lineageTag: cac740cc-f515-4b6f-98df-89d3ba4c269d
+
+	measure MeasureMaxTimeOfDipWithFilter =
+			
+			VAR _start = MIN ( 'OperationsByMilkStallAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByMilkStallAndSessionEndSessionSelector'[EndDateTime] )
+			Var _avgTime =
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        MAX('OperationsByMilkStallAndSession'[MaxTimeOfDipDuration]),
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    MAX('OperationsByMilkStallAndSession'[MaxTimeOfDipDuration])
+			)
+			RETURN
+			FORMAT(_avgTime, "nn:ss")
+		lineageTag: e3e189ba-3330-4cd5-a135-e40c338b2fb8
+
+	measure MeasureMinTimeOfBrushWithFilter =
+			
+			VAR _start = MIN ( 'OperationsByMilkStallAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByMilkStallAndSessionEndSessionSelector'[EndDateTime] )
+			Var _avgTime =
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        MIN('OperationsByMilkStallAndSession'[MinTimeOfBrushDuration]),
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    MIN('OperationsByMilkStallAndSession'[MinTimeOfBrushDuration])
+			)
+			RETURN
+			FORMAT(_avgTime, "nn:ss")
+		lineageTag: ce9a6da5-7785-44b8-a8e5-f572f6515987
+
+	measure MeasureMinTimeOfAttachWithFilter =
+			
+			VAR _start = MIN ( 'OperationsByMilkStallAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByMilkStallAndSessionEndSessionSelector'[EndDateTime] )
+			Var _avgTime =
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        MIN('OperationsByMilkStallAndSession'[MinTimeOfAttachDuration]),
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    MIN('OperationsByMilkStallAndSession'[MinTimeOfAttachDuration])
+			)
+			RETURN
+			FORMAT(_avgTime, "nn:ss")
+		lineageTag: b6bf7b23-363b-4ecc-a238-b1bd89a70f00
+
+	measure MeasureMinTimeOfDipWithFilter =
+			
+			VAR _start = MIN ( 'OperationsByMilkStallAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByMilkStallAndSessionEndSessionSelector'[EndDateTime] )
+			Var _avgTime =
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        MIN('OperationsByMilkStallAndSession'[MinTimeOfDipDuration]),
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    MIN('OperationsByMilkStallAndSession'[MinTimeOfDipDuration])
+			)
+			RETURN
+			FORMAT(_avgTime, "nn:ss")
+		lineageTag: d0c8502a-ddc8-4331-a8e2-7a3d7893a03f
+
+	measure MeasureSuccessPercenteOfAttachWithFilter = ```
+			
+			 VAR _start = MIN ( 'OperationsByMilkStallAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByMilkStallAndSessionEndSessionSelector'[EndDateTime] )
+			RETURN
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        SUM ('OperationsByMilkStallAndSession'[SuccessedAttachments]) / SUM ('OperationsByMilkStallAndSession'[TotalAttachments]),
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    SUM ('OperationsByMilkStallAndSession'[SuccessedAttachments]) / SUM ('OperationsByRobotAndSession'[TotalAttachments])
+			)
+			```
+		formatString: 0%;-0%;0%
+		lineageTag: 94b65255-9465-4168-a4f7-e559502ce8f6
+
+	measure MeasureSuccessPercenteOfBrushWithFilter = ```
+			
+			 VAR _start = MIN ( 'OperationsByMilkStallAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByMilkStallAndSessionEndSessionSelector'[EndDateTime] )
+			RETURN
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        SUM ('OperationsByMilkStallAndSession'[SuccessedBrushes]) / SUM ('OperationsByMilkStallAndSession'[TotalBrushes]),
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    SUM ('OperationsByMilkStallAndSession'[SuccessedBrushes]) / SUM ('OperationsByRobotAndSession'[TotalBrushes])
+			)
+			```
+		formatString: 0%;-0%;0%
+		lineageTag: b37ae98b-6357-41cc-a3b1-bcaf05fe7430
+
+	measure MeasureSuccessPercenteOfDipWithFilter = ```
+			
+			 VAR _start = MIN ( 'OperationsByMilkStallAndSessionStartSessionSelector'[StartDateTime] )
+			VAR _end = MAX ( 'OperationsByMilkStallAndSessionEndSessionSelector'[EndDateTime] )
+			RETURN
+			IF (
+			    NOT ( ISBLANK ( _start ) || ISBLANK ( _end ) ),
+			    CALCULATE (
+			        SUM ('OperationsByMilkStallAndSession'[SuccessedDips]) / SUM ('OperationsByMilkStallAndSession'[TotalDips]),
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] >= _start,
+			        'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] <= _end
+			    ),
+			    SUM ('OperationsByMilkStallAndSession'[SuccessedDips]) / SUM ('OperationsByRobotAndSession'[TotalDips])
+			)
+			```
+		formatString: 0%;-0%;0%
+		lineageTag: 77fc00df-d217-4cf2-bde3-c7574023a8eb
+
+	column SuccessedBrushes
+		dataType: int64
+		formatString: 0
+		lineageTag: 4b0f8d44-878a-4f15-b1d5-d2bd1b24df00
+		summarizeBy: none
+		sourceColumn: SuccessedBrushes
+
+		annotation SummarizationSetBy = User
+
+	column TotalBrushes
+		dataType: int64
+		formatString: 0
+		lineageTag: b4066021-2bd6-492b-b416-6d2c84e2e2bf
+		summarizeBy: none
+		sourceColumn: TotalBrushes
+
+		annotation SummarizationSetBy = User
+
+	column SuccessedAttachments
+		dataType: int64
+		formatString: 0
+		lineageTag: e188a525-e1be-48ae-a4dc-18f04fb6a105
+		summarizeBy: none
+		sourceColumn: SuccessedAttachments
+
+		annotation SummarizationSetBy = User
+
+	column TotalAttachments
+		dataType: int64
+		formatString: 0
+		lineageTag: 8e1e84e0-8819-449c-bd5f-e9905a73dd35
+		summarizeBy: none
+		sourceColumn: TotalAttachments
+
+		annotation SummarizationSetBy = User
+
+	column SuccessedDips
+		dataType: int64
+		formatString: 0
+		lineageTag: f0976996-6e3f-4526-b62e-08549f84847a
+		summarizeBy: none
+		sourceColumn: SuccessedDips
+
+		annotation SummarizationSetBy = User
+
+	column TotalDips
+		dataType: int64
+		formatString: 0
+		lineageTag: 8ea15ef3-fef0-4aac-a3b8-1d41c099bb71
+		summarizeBy: none
+		sourceColumn: TotalDips
+
+		annotation SummarizationSetBy = User
+
+	column Farm
+		dataType: int64
+		formatString: 0
+		lineageTag: f1663939-48e2-4c08-b8c1-2cace6661294
+		summarizeBy: none
+		sourceColumn: Farm
+
+		annotation SummarizationSetBy = User
+
+	column SiteId
+		dataType: string
+		lineageTag: 305db8ed-57c8-4e08-ae71-e4e761c393e2
+		summarizeBy: none
+		sourceColumn: SiteId
+
+		annotation SummarizationSetBy = Automatic
+
+	column LocationId
+		dataType: int64
+		formatString: 0
+		lineageTag: aaf90201-e51a-4d23-a13d-53485bb2507e
+		summarizeBy: none
+		sourceColumn: LocationId
+
+		annotation SummarizationSetBy = User
+
+	column SessionDate
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 143102ba-f062-43e3-951f-49c7031d2162
+		summarizeBy: none
+		sourceColumn: SessionDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	column SessionNumber
+		dataType: double
+		formatString: 0
+		lineageTag: feb959db-6458-464d-ba44-d451c416a12b
+		summarizeBy: none
+		sourceColumn: SessionNumber
+
+		annotation SummarizationSetBy = User
+
+	column PlatformNumber
+		dataType: int64
+		formatString: 0
+		lineageTag: 2ab8824a-78e9-40f3-9d08-aeba4ceade18
+		summarizeBy: none
+		sourceColumn: PlatformNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column SuccessBrushesPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 121fc08f-915b-4bec-a70a-1ecf11e23899
+		summarizeBy: none
+		sourceColumn: SuccessBrushesPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessAttachmentsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 0220d8b9-d608-4bde-9355-47b9a4d988c5
+		summarizeBy: none
+		sourceColumn: SuccessAttachmentsPercent
+
+		annotation SummarizationSetBy = User
+
+	column SuccessDipsPercent
+		dataType: double
+		formatString: 0%;-0%;0%
+		lineageTag: 317acee5-1a36-4dcf-a0a5-f9095e9d535e
+		summarizeBy: none
+		sourceColumn: SuccessDipsPercent
+
+		annotation SummarizationSetBy = User
+
+	column SessonDateAndNumberCombined
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 3fdccc42-e589-4ad1-aa75-ba244372646e
+		summarizeBy: none
+		sourceColumn: SessonDateAndNumberCombined
+
+		annotation SummarizationSetBy = Automatic
+
+	column FarmSiteKey
+		dataType: string
+		lineageTag: ce2490be-38a1-4e96-b6dd-67433abe582a
+		summarizeBy: none
+		sourceColumn: FarmSiteKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column AverageTimeOfBrushDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 6fdbb220-2ab1-4fa7-a44e-0114c4cf1614
+		summarizeBy: none
+		sourceColumn: AverageTimeOfBrushDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MinTimeOfBrushDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: a3440cca-df25-458b-a8f9-2f114f5a058f
+		summarizeBy: none
+		sourceColumn: MinTimeOfBrushDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MaxTimeOfBrushDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: b4f55bc4-0b6d-4abb-85bc-76bc053b998e
+		summarizeBy: none
+		sourceColumn: MaxTimeOfBrushDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column AverageTimeOfAttachDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: b6b33b7e-4b81-4b56-a575-82f71e10f2a1
+		summarizeBy: none
+		sourceColumn: AverageTimeOfAttachDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MinTimeOfAttachDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 5b1636b8-8ad1-4ec9-96de-d7f241c792c6
+		summarizeBy: none
+		sourceColumn: MinTimeOfAttachDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MaxTimeOfAttachDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 21074b74-f2c2-4f52-9db1-69d72afadaf3
+		summarizeBy: none
+		sourceColumn: MaxTimeOfAttachDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column AverageTimeOfDipDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 497d7d71-f1d7-4237-870a-df8bd9ec21fa
+		summarizeBy: none
+		sourceColumn: AverageTimeOfDipDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MinTimeOfDipDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: 103d2ae3-13fe-46b9-9a3b-695dce243b35
+		summarizeBy: none
+		sourceColumn: MinTimeOfDipDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column MaxTimeOfDipDuration
+		dataType: dateTime
+		formatString: nn:ss
+		lineageTag: a248cd38-957f-4426-b3df-ad6df216b1b7
+		summarizeBy: none
+		sourceColumn: MaxTimeOfDipDuration
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	partition OperationsByMilkStallAndSession = m
+		mode: import
+		source = ```
+				let
+				    Source = LoadTableFromFolder(Environment, "OperationsByMilkStallAndSession"),
+				    #"Filtered Rows1" = Table.SelectRows(Source, each ([Farm] <> null)),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Filtered Rows1",{{"Farm", Int64.Type}, {"SiteId", type text}, {"LocationId", Int64.Type}, {"SessionDate", type datetime}, {"SessionNumber", Int64.Type}, {"PlatformNumber", Int64.Type}, {"SuccessedBrushes", Int64.Type}, {"TotalBrushes", Int64.Type}, {"AverageTimeOfBrushInMs", Int64.Type}, {"MinTimeOfBrushInMs", Int64.Type}, {"MaxTimeOfBrushInMs", Int64.Type}, {"SuccessBrushesPercent", type number}, {"SuccessedAttachments", Int64.Type}, {"TotalAttachments", Int64.Type}, {"AverageTimeOfAttachInMs", Int64.Type}, {"MinTimeOfAttachInMs", Int64.Type}, {"MaxTimeOfAttachInMs", Int64.Type}, {"SuccessAttachmentsPercent", type number}, {"SuccessedDips", Int64.Type}, {"TotalDips", Int64.Type}, {"AverageTimeOfDipInMs", Int64.Type}, {"MinTimeOfDipInMs", Int64.Type}, {"MaxTimeOfDipInMs", Int64.Type}, {"SuccessDipsPercent", type number}}),
+				    #"Added to Column" = Table.TransformColumns(#"Changed Type", {{"SessionNumber", each _ + 1, type number}}),
+				    #"Filtered Rows" = Table.SelectRows(#"Added to Column", each [Farm] <> null),
+				    #"Convert Ms Columns To Duration" = Table.TransformColumns(
+				        #"Filtered Rows",
+				        List.Transform(
+				            List.Select(
+				                Table.ColumnNames(#"Filtered Rows"),
+				                each Text.Contains(_, "Ms")        // find all columns with "Ms" in name
+				            ),
+				            each { _, 
+				                (value) => if value <> null then #duration(0,0,0, value / 1000) else null,
+				                type duration
+				            }
+				        )
+				    ),
+				    #"Rename Ms to Duration" = Table.TransformColumnNames(#"Convert Ms Columns To Duration", each Text.Replace(_, "InMs", "Duration")),
+				    #"Convert Percent Columns To Decimal" = Table.TransformColumns(
+				        #"Rename Ms to Duration",
+				        List.Transform(
+				            List.Select(
+				                Table.ColumnNames(#"Rename Ms to Duration"),
+				                each Text.Contains(_, "Percent")        // find all columns with "Ms" in name
+				            ),
+				            each { _, 
+				                (value) => if value <> null then value / 100 else null,
+				                type number
+				            }
+				        )
+				    ),
+				    #"Added Custom" = Table.AddColumn(#"Convert Percent Columns To Decimal", "SessonDateAndNumberCombined", each #datetime(Date.Year([SessionDate]), Date.Month([SessionDate]), Date.Day([SessionDate]), [SessionNumber],0,0)),
+				    #"Changed Type2" = Table.TransformColumnTypes(#"Added Custom",{{"SessonDateAndNumberCombined", type datetime}}),
+				    #"Inserted Merged Column" = Table.AddColumn(#"Changed Type2", "FarmSiteKey", each Text.Combine({Text.From([Farm]), [SiteId]}, "_"), type text)
+				in
+				    #"Inserted Merged Column"
+				```
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

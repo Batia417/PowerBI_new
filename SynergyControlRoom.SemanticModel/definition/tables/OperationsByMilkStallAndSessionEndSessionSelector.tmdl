@@ -1,0 +1,23 @@
+table OperationsByMilkStallAndSessionEndSessionSelector
+	lineageTag: 2ff46b15-7592-4904-afd1-f7fd94b91526
+
+	column EndDateTime
+		formatString: dd/mm/yyyy h
+		lineageTag: adc80c60-66ed-4ab0-b85d-9dcb7b17ae18
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [EndDateTime]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	partition OperationsByMilkStallAndSessionEndSessionSelector = calculated
+		mode: import
+		source = ```
+				DISTINCT ( SELECTCOLUMNS ( 'OperationsByMilkStallAndSession', "EndDateTime", 'OperationsByMilkStallAndSession'[SessonDateAndNumberCombined] ) ) 
+				
+				```
+
+	annotation PBI_Id = 4e6df3916f2d4f02ab307b95ff62d6ff
+

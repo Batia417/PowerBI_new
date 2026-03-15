@@ -1,0 +1,52 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-IL
+	dataAccessOptions
+		fastCombine
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DaysBack","OperationsByDockingStationsAndSession","OperationsByMilkStallAndSession","MilkingByLoad","MilkingBySession","OperationsByRobotAndLoad","OperationsByRobotAndSession","OperationsByWashStationsAndSession","OperationsBySession","MilkerReplacementBySession","fxMsToMinutes","OperationsByAttach","OperationsByBrush","OperationsByDip","OperationsByAnimalAndSession","OperationsByAnimalAndDay","Environment","LoadTableFromFolder","LoadFarmCodeMappingCSV","FarmsSiteName"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table OperationsByDockingStationsAndSession
+ref table OperationsByMilkStallAndSession
+ref table MilkingByLoad
+ref table MilkingBySession
+ref table OperationsByRobotAndLoad
+ref table OperationsByRobotAndSession
+ref table OperationsByWashStationsAndSession
+ref table OperationsBySession
+ref table MilkerReplacementBySession
+ref table OperationsBySessionStartSessionSelector
+ref table OperationsBySessionEndSessionSelector
+ref table OperationsByMilkStallAndSessionEndSessionSelector
+ref table OperationsByMilkStallAndSessionStartSessionSelector
+ref table OperationsByRobotAndSessionStartSessionSelector
+ref table OperationsRobotAnsSessionSelectorEnd
+ref table OperationsByRobotAndSessionEndSessionSelector
+ref table MilkingByLoadStartSessionSelector
+ref table MilkingByLoadEndSessionSelector
+ref table OperationsByAttach
+ref table OperationsByBrush
+ref table OperationsByDip
+ref table OperationsByAnimalAndSession
+ref table OperationsByAnimalAndDay
+ref table FarmsSiteName
+ref table OperationsByDockingStationsAndSessionStartSessionSelector
+ref table OperationsByDockingStationsAndSessionEndSessionSelector
+ref table OperationsByAttachEndSessionSelector
+ref table OperationsByAttachStartSessionSelector
+ref table OperationsByAnimalAndSessionEndSessionSelector
+ref table OperationsByAnimalAndSessionStartSessionSelector
+ref table OperationsByBrushEndSessionSelector
+ref table OperationsByBrushStartSessionSelector
+ref table OperationsByDipStartSessionSelector
+ref table OperationsByDipEndSessionSelector
+
+ref cultureInfo en-US
+

@@ -1,0 +1,20 @@
+table OperationsByBrushStartSessionSelector
+	lineageTag: 68242890-0a9b-4d3a-8217-a883289a070c
+
+	column StartDateTime
+		formatString: dd/mm/yyyy h
+		lineageTag: 16597435-5fb7-47ed-82f3-f55c4a625b2c
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [StartDateTime]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	partition OperationsByBrushStartSessionSelector = calculated
+		mode: import
+		source = DISTINCT ( SELECTCOLUMNS ( 'operationsbyBrush', "StartDateTime", 'OperationsByBrush'[SessonDateAndNumberCombined] ) )
+
+	annotation PBI_Id = 2f3a788f5ec94d4f9a09ee89ace1aef3
+
